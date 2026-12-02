@@ -19,3 +19,6 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - English: https://habboubah.github.io/privacy-policy/fuelapp/
   - Deutsch: https://habboubah.github.io/privacy-policy/fuelapp/de/
   - Support: https://habboubah.github.io/privacy-policy/fuelapp/support/
+- Mdheft AI: Notes & Markdown / Mdheft KI: Notizen & Markdown (code name markdown-app)
+  - English: https://habboubah.github.io/privacy-policy/markdown-app/
+  - Deutsch: https://habboubah.github.io/privacy-policy/markdown-app/de/
