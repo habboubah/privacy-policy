@@ -22,7 +22,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
 - Mdheft AI: Notes & Markdown / Mdheft KI: Notizen & Markdown (code name markdown-app)
   - English: https://habboubah.github.io/privacy-policy/markdown-app/
   - Deutsch: https://habboubah.github.io/privacy-policy/markdown-app/de/
-- Pageclip (code name pdf-scanner)
-  - English: https://habboubah.github.io/privacy-policy/pdf-scanner/
-  - Deutsch: https://habboubah.github.io/privacy-policy/pdf-scanner/de/
-  - العربية: https://habboubah.github.io/privacy-policy/pdf-scanner/ar/
+- ImageScan PDF (code name pdf-scanner)
+  - English: https://habboubah.github.io/privacy-policy/imagescan-pdf/
+  - Deutsch: https://habboubah.github.io/privacy-policy/imagescan-pdf/de/
+  - العربية: https://habboubah.github.io/privacy-policy/imagescan-pdf/ar/
