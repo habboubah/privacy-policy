@@ -28,7 +28,7 @@
 <p>Ahmad Habboubah hat „Mdheft KI: Notizen &amp; Markdown“ entwickelt, eine App, die Markdown-Notizen (.md) und Textdateien (.txt) auf deinem iPhone oder Android-Telefon öffnet, liest und bearbeitet, mit KI-Hilfe beim Schreiben, Diktieren, Abschreiben, Scannen und Vorlesen. Diese Seite erklärt, wie die App mit Informationen umgeht.</p>
 
 <h2>Zusammenfassung</h2>
-<p>Mdheft hat kein Konto, keinen Server, keine Analyse, keine Werbung und kein Tracking. Deine Notizen, Aufnahmen, Scans und Einstellungen bleiben auf deinem Telefon, und jede KI-Funktion läuft auf deinem Telefon. Der Entwickler erhält nichts und kann nichts davon sehen. Die App geht nur in den Fällen online, die unter „Wann die App online geht“ aufgeführt sind, jeweils nach deinem Tippen, und sie sendet nie deine Notizen oder etwas über dich.</p>
+<p>Mdheft hat kein Konto, keinen Server, keine Analyse, keine Werbung und kein Tracking. Deine Notizen, Aufnahmen, Scans und Einstellungen bleiben auf deinem Telefon, und jede KI-Funktion läuft auf deinem Telefon. Der Entwickler erhält nichts und kann nichts davon sehen. Die App geht nur in den Fällen online, die unter „Wann die App online geht“ aufgeführt sind (die Update-Prüfung der iPhone-App beim Öffnen, sonst nur nach deinem Tippen), sie lädt nichts herunter, und sie sendet nie deine Notizen oder etwas über dich.</p>
 
 <h2>Deine Notizen und Dateien</h2>
 <p>Mdheft liest und speichert deine Notizen dort, wo sie liegen: im eigenen Bibliotheksordner auf deinem Telefon oder in iCloud Drive bzw. an einem anderen Ort, den du in der Dateiauswahl deines Telefons gewählt hast. Die App lädt deine Dateien nie auf einen Server des Entwicklers hoch und synchronisiert oder sichert sie dort nicht. Wenn du Notizen in iCloud Drive oder einem anderen Cloud-Ordner aufbewahrst, synchronisiert dieser Dienst sie nach seiner eigenen Datenschutzerklärung, wie bei jeder App.</p>
@@ -36,9 +36,9 @@
 
 <h2>KI-Funktionen, auf deinem Telefon</h2>
 <ul>
-<li><strong>Schreibassistent (✨):</strong> korrigieren, klarer, kürzer, freundlicher oder förmlicher formulieren, zusammenfassen, Kernpunkte oder Aufgaben auflisten, einen Titel vorschlagen, übersetzen. Er nutzt das eigene Sprachmodell deines Telefons: Apple Intelligence auf unterstützten iPhones, Gemini Nano auf unterstützten Android-Telefonen. Der Text, den du auswählst, wird auf deinem Telefon verarbeitet und weder an den Entwickler noch an Apple, Google oder sonst jemanden gesendet. Du siehst das Ergebnis zuerst und entscheidest, ob du es übernimmst.</li>
+<li><strong>Schreibassistent (✨):</strong> korrigieren, klarer, kürzer, freundlicher oder förmlicher formulieren, zusammenfassen, Kernpunkte oder Aufgaben auflisten, einen Titel vorschlagen, übersetzen. Er nutzt das eigene Sprachmodell deines Telefons: Apple Intelligence auf unterstützten iPhones, Gemini Nano auf unterstützten Android-Telefonen; auf anderen Telefonen erscheint ✨ nicht. Der Text, den du auswählst, wird auf deinem Telefon verarbeitet und weder an den Entwickler noch an Apple, Google oder sonst jemanden gesendet. Du siehst das Ergebnis zuerst und entscheidest, ob du es übernimmst.</li>
 <li><strong>Vorschläge beim Tippen:</strong> Vorschläge für das nächste Wort und den Rest des Satzes stammen aus Wort- und Satzzählungen, die die App aus deinen eigenen Notizen bildet und nur auf deinem Telefon speichert; auf unterstützten iPhones hilft zusätzlich Apples Modell auf dem Gerät. Die Rechtschreibprüfung nutzt die deines Telefons. Grammatikhinweise und das Erkennen, in welcher Sprache ein Absatz geschrieben ist, erledigt die App selbst.</li>
-<li><strong>Diktat und Abschriften:</strong> Sprache wird nur auf deinem Telefon in Text umgewandelt, mit der Spracherkennung deines Telefons auf dem Gerät; die App nutzt nicht die Online-Erkennung von Apple oder Google. Diktate werden nicht aufgenommen. Für mehr Sprachen, auch Arabisch, kannst du einmal das Whisper-Modell laden (siehe unten); es schreibt deine Sprachnotizen dann auf deinem Telefon ab.</li>
+<li><strong>Diktat und Abschriften:</strong> Sprache wird nur auf deinem Telefon in Text umgewandelt, mit der Spracherkennung deines Telefons auf dem Gerät; die App nutzt nicht die Online-Erkennung von Apple oder Google. Diktate werden nicht aufgenommen. Die App lädt weder ein Sprachmodell noch ein KI-Modell herunter und lässt auch dein Telefon keines laden.</li>
 <li><strong>Vorlesen:</strong> nutzt die auf deinem Telefon installierten Stimmen, auf dem Gerät.</li>
 <li><strong>Scan:</strong> Das Kamerabild wird auf deinem Telefon verarbeitet, auf dem iPhone mit Apples Vision-Framework und auf Android mit der Texterkennung von Google ML Kit, die in die App eingebaut ist.</li>
 </ul>
@@ -49,21 +49,19 @@
 <h2>Wann die App online geht</h2>
 <p>Mdheft funktioniert offline. Nur in diesen Fällen verbindet sich dein Telefon wegen der App mit dem Internet:</p>
 <ul>
-<li><strong>Laden des Whisper-Modells.</strong> Nur wenn du es laden möchtest (die Größe wird vorher angezeigt), lädt die App die Dateien des Modells von Hugging Face (huggingface.co). Das ist ein einfacher Datei-Download: Hugging Face erhält, was jede Website bei einem Download erhält, etwa deine IP-Adresse und welche Datei angefordert wurde, gemäß der <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Hugging Face</a>. Es wird nichts über dich oder deine Notizen gesendet. Die Dateien werden geprüft, im eigenen Speicher der App abgelegt, von Gerätesicherungen ausgenommen, und du kannst das Modell jederzeit in der App entfernen.</li>
-<li><strong>Modelle, die dein Telefon selbst lädt.</strong> Auf Android lädt der AICore-Dienst von Android Gemini Nano, wenn du auf „Modell laden“ tippst. Auf iPhones mit iOS 26 lädt iOS Apples neueres Sprachmodell, wenn du auf „Sprachmodell laden“ tippst. Google und Apple wickeln diese Downloads nach ihren eigenen Datenschutzerklärungen ab; das Modell läuft danach auf deinem Telefon.</li>
+<li><strong>Suche nach einer neuen Version.</strong> Wenn du die App öffnest, fragt die iPhone-App den App Store von Apple (itunes.apple.com), welche Version von Mdheft verfügbar ist, um dir ein Update anzubieten. Gesendet werden nur die Kennung der App und die Region deines Telefons; Apple erhält, was jede Website erhält, etwa deine IP-Adresse, gemäß Apples Datenschutzerklärung. Es wird nichts über dich oder deine Notizen gesendet. Auf Android sucht und lädt Google Play auf deinem Telefon die Updates; die App selbst sendet nichts.</li>
 <li><strong>Bilder aus dem Web in einem Dokument.</strong> Ein Bild mit einer Webadresse wird erst geladen, nachdem du für dieses Dokument auf „Bilder anzeigen“ getippt hast. Dann fragt dein Telefon wie ein Browser beim Server des Bildes danach. Ohne diesen Tipp wird nichts kontaktiert.</li>
 <li><strong>Links</strong> in einem Dokument, die Datenschutzerklärung und „Feedback senden“ öffnen sich erst nach deinem Tippen in deinem Browser oder deiner Mail-App. Die App selbst lädt nichts.</li>
 </ul>
 
 <h2>Google ML Kit auf Android</h2>
-<p>Auf Android nutzen die Texterkennung beim Scannen und der Gemini-Nano-Assistent Google ML Kit. ML Kit verarbeitet deine Bilder und Texte vollständig auf deinem Telefon und sendet weder sie noch die Ergebnisse an Google. Laut den <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML-Kit-Bedingungen von Google</a> kann es Google technische Informationen über seine eigene Nutzung senden (etwa Telefonmodell und Android-Version, Name und Version der App sowie Leistungswerte), um Fehler zu analysieren, und Updates wie Fehlerbehebungen laden. Google verarbeitet dies nach seiner eigenen Datenschutzerklärung; der Entwickler erhält nichts davon.</p>
+<p>Auf Android nutzen die Texterkennung beim Scannen und der Gemini-Nano-Assistent Google ML Kit. ML Kit verarbeitet deine Bilder und Texte vollständig auf deinem Telefon und sendet weder sie noch die Ergebnisse an Google. Laut den <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML-Kit-Bedingungen von Google</a> kann es Google technische Informationen über seine eigene Nutzung senden (etwa Telefonmodell und Android-Version, Name und Version der App, Leistungswerte und, für den Gemini-Nano-Assistenten, eine Kennung dieser Installation der App), um Fehler zu analysieren, und Updates wie Fehlerbehebungen laden. Google verarbeitet dies nach seiner eigenen Datenschutzerklärung; der Entwickler erhält nichts davon.</p>
 
 <h2>Was die App auf deinem Telefon speichert</h2>
 <ul>
 <li><strong>Deine Notizen</strong> und ihre Anhänge, im Bibliotheksordner oder dort, wo du sie aufbewahrst.</li>
 <li><strong>Einstellungen:</strong> Sprache, Darstellung und Design, Textgröße und Schrift, Kartenansicht, Sortierung, Favoriten, zuletzt geöffnete Dateien, Leseposition sowie Vorlesetempo und Stimme für jede Sprache. Außerdem ungesicherte Entwürfe.</li>
 <li><strong>Die Wort- und Satzzählungen</strong> für die Vorschläge.</li>
-<li><strong>Geladene KI-Modelle</strong>, die nicht in Gerätesicherungen enthalten sind.</li>
 <li><strong>Datum und Version deiner ersten Installation</strong>, damit, falls einige Funktionen einmal kostenpflichtig werden, alle, die früher installiert haben, sie weiter kostenlos behalten.</li>
 </ul>
 <p>Wenn die Sicherung deines Telefons (iCloud-Backup oder Google-Sicherung) eingeschaltet ist, können deine Notizen und Einstellungen darin enthalten sein, wie die Daten anderer Apps.</p>
@@ -73,20 +71,23 @@
 
 <h2>Dienste Dritter</h2>
 <p>Die App enthält keine Bibliotheken für Analyse, Tracking, Werbung oder Absturzberichte und kein Firebase. Abgesehen von ML Kit auf Android (siehe oben) können das Betriebssystem deines Telefons und der Store, aus dem du die App hast, übliche Installations- und Diagnosedaten nach ihren eigenen Datenschutzerklärungen erheben, auf die diese App keinen Einfluss hat:</p>
-<ul><li><a href="https://www.apple.com/de/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></li><li><a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a></li><li><a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Hugging Face</a> (nur wenn du das Whisper-Modell lädst)</li></ul>
+<ul>
+<li><a href="https://www.apple.com/de/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></li>
+<li><a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a></li>
+</ul>
 
 <h2>Feedback</h2>
 <p>„Feedback senden“ öffnet eine neue Mail in deiner eigenen Mail-App, mit der Version der App im Betreff. Es wird nichts gesendet, außer du sendest diese Mail selbst.</p>
 
 <h2>Löschen von Daten</h2>
-<p>Wenn du die App deinstallierst, wird alles gelöscht, was sie auf deinem Telefon gespeichert hat, auch die Notizen in ihrem eigenen Bibliotheksordner. Verschiebe oder exportiere daher vorher alle Notizen, die du behalten möchtest. Dateien, die du aus iCloud Drive oder von einem anderen Ort geöffnet hast, bleiben dort. Ein geladenes KI-Modell kannst du jederzeit in der App entfernen. Der Entwickler speichert nichts über dich, daher gibt es anderswo nichts zu löschen.</p>
+<p>Wenn du die App deinstallierst, wird alles gelöscht, was sie auf deinem Telefon gespeichert hat, auch die Notizen in ihrem eigenen Bibliotheksordner. Verschiebe oder exportiere daher vorher alle Notizen, die du behalten möchtest. Dateien, die du aus iCloud Drive oder von einem anderen Ort geöffnet hast, bleiben dort. Der Entwickler speichert nichts über dich, daher gibt es anderswo nichts zu löschen.</p>
 
 <h2>Datenschutz von Kindern</h2>
 <p>Die App erhebt von niemandem Daten, auch nicht von Kindern.</p>
 
 <h2>Änderungen dieser Datenschutzerklärung</h2>
 <p>Ich kann diese Erklärung aktualisieren, zum Beispiel wenn sich die Funktionen der App oder der Umgang mit Daten ändern. Änderungen werden auf dieser Seite mit neuem Datum veröffentlicht.</p>
-<p>Diese Erklärung gilt ab dem 02.12.2026.</p>
+<p>Diese Erklärung gilt ab dem 06.12.2026.</p>
 
 <h2>Kontakt</h2>
 <p>Bei Fragen zu dieser Erklärung oder zur App erreichst du mich unter <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
