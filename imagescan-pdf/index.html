@@ -28,39 +28,47 @@
 <p>Ahmad Habboubah built “ImageScan PDF”, a document scanner for iPhone and Android phones: scan paper with the camera or pick photos, fix the pages and make one PDF to share, save or print. This page explains how the app handles information.</p>
 
 <h2>Summary</h2>
-<p>ImageScan PDF collects no data. It has no account, no server, no ads, no analytics and no tracking. Your scans, photos, PDFs and signatures stay on your phone, and everything the app does with them, text recognition included, runs on your phone. The developer receives nothing and has no way to see any of it. The only time the app goes online on its own is a short check for a newer version, which sends nothing about you or your documents.</p>
+<p>The developer collects no data. ImageScan PDF has no account, no server, no ads, no analytics and no tracking. Your scans, photos, PDFs and signatures stay on your phone, and everything the app does with them, text recognition, translation and read aloud included, runs on your phone. The developer receives nothing and has no way to see any of it. On its own, the app only goes online for a short check for a newer version, which sends nothing about you or your documents. On Android, Google components built into the app also send Google technical usage data, and Translate downloads a language from Google only after you agree (see below).</p>
 
 <h2>Your Scans, Photos and PDFs</h2>
-<p>Pages you scan, photos you pick and PDFs you make or open are stored only in the app's own storage on your phone. The app never uploads them and never sends them to a server. They leave the app only when you share, save, print or export them yourself, to the place you choose in your phone's own share sheet, Files or print dialog. The PDFs the app makes carry no watermark and no hidden app text.</p>
+<p>Pages you scan, photos you pick and PDFs you make or open are stored only in the app's own storage on your phone. The app never uploads them and never sends them to a server. They leave the app only when you share, save, print or export them yourself, to the place you choose in your phone's own share sheet, Files or print dialog. The PDFs the app makes carry no watermark and no hidden app text. Markup, filled-in forms, tags and the text used for search are made and kept on your phone too.</p>
 
 <h2>Camera and Photos</h2>
-<p>The <strong>camera</strong> is used only to scan your pages (and, if you choose, to photograph a QR code), on your phone. On iPhone this is Apple's document camera; on Android it is Google's document scanner, which runs on the phone through Google Play services. The camera permission is asked the first time you scan; if you refuse, you can still make PDFs from photos, and you can turn the camera on or off at any time in your phone's settings.</p>
+<p>The <strong>camera</strong> is used only to scan your pages (and, if you choose, to photograph a QR code), on your phone. On iPhone the app uses its own camera screen, which finds the page's edges on the phone (Apple's document camera takes over if it can't run), and asks for the camera permission the first time you scan; if you refuse, you can still make PDFs from photos, and you can turn the camera on or off at any time in Settings. On Android the app asks for no camera permission: scanning uses Google's document scanner, which runs on the phone through Google Play services.</p>
 <p><strong>Photos</strong> come through the system photo picker, so the app sees only the photos you choose. It never asks for access to your whole photo library. On iPhone it asks to add to your photos only if you choose to save an image there.</p>
 
 <h2>Text Recognition and QR Codes</h2>
 <p>Text recognition (searchable PDFs, Copy text) uses your phone's own engine: Apple's Vision framework on iPhone, and Google's ML Kit text recognition, which is built into the app, on Android. Reading a QR code is done by the app itself. The pictures and the recognised text are processed on your phone and are not sent anywhere. A web link found in a QR code opens in your browser only after you tap “Open link”.</p>
 
+<h2>Translate and Read Aloud</h2>
+<p><strong>Translate</strong> turns a document's text into another language on your phone. On iPhone this is Apple's own translation (iOS 17.4 or later), and iOS manages its language packs itself. On Android it is Google's ML Kit translation: each language you pick (about 30 MB) is downloaded from Google once, only after you agree in the app, and translating then works offline. The text you translate is never sent anywhere.</p>
+<p><strong>Read aloud</strong> speaks a document's text with your phone's own voices. The app downloads nothing for it and sends the text nowhere.</p>
+
 <h2>Files from Other Apps</h2>
 <p>When you share a PDF or photos to ImageScan PDF from another app, or open a PDF with it, the app copies the file into its own storage on your phone. Nothing is uploaded.</p>
 
+<h2>Backups and Copies to a Folder</h2>
+<p>A <strong>backup</strong> puts all your documents, with their names, folders and tags, in one file that you save wherever you choose through your phone's save dialog, for example Files, iCloud Drive or Google Drive. If you turn on <strong>Copy to a folder</strong>, you pick the folder once with your phone's folder picker, and each new PDF is copied there when you save it. The app remembers only its permission to use that folder. The app has no server and sends nothing itself: if the place you chose belongs to a cloud service, that service's own app syncs the file under its own privacy policy.</p>
+
 <h2>Signatures and App Lock</h2>
-<p>A signature you draw is kept only on your phone, so you can place it again. If you turn on the app lock, the PIN is stored on your phone only as a salted hash, never as the PIN itself. A password you use to protect a PDF is never stored.</p>
+<p>A signature you draw is kept only on your phone, so you can place it again. If you turn on the app lock, the PIN is stored on your phone only as a salted hash, never as the PIN itself. You can also open the lock with Face ID, Touch ID or your fingerprint. Your phone does this check itself: the app only learns whether it succeeded and never sees your face or fingerprint data, and the PIN always stays as the other way in. A password you use to protect a PDF is never stored.</p>
 
 <h2>When the App Goes Online</h2>
 <p>ImageScan PDF works fully offline. These are the only cases in which your phone connects to the internet because of the app:</p>
 <ul>
 <li><strong>The update check.</strong> When the app opens, it checks whether a newer version is in the store, so it can offer the update. On iPhone the app asks Apple's lookup service (itunes.apple.com) for the store's version of ImageScan PDF, sending only the app's identifier and your phone's region. On Android, Google Play's in-app update service on your phone does this. Nothing about you or your documents is sent.</li>
+<li><strong>Translate on Android.</strong> The first time you translate from or into a language, the app asks before it downloads that language's model from Google (about 30 MB). Only the model is downloaded; your text is not sent.</li>
 <li><strong>Links</strong>, such as the privacy policy, the store page or a link from a QR code, open in your browser only after your tap. The app itself fetches nothing.</li>
 </ul>
 
 <h2>Google Services on Android</h2>
-<p>On Android, the document scanner and the update check work through Google Play services, and text recognition uses Google's ML Kit. Your pages and their text are processed on your phone and are not sent to Google. According to <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Google's ML Kit terms</a>, these components may send Google technical information about their own use (such as the phone model, Android version, the app's name and version, and performance figures) for diagnostics, and may fetch updates. Google handles this under its own privacy policy; the developer receives none of it.</p>
+<p>On Android, the document scanner and the update check work through Google Play services, and text recognition and translation use Google's ML Kit. Your pages and their text are processed on your phone and are not sent to Google. According to <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Google's ML Kit terms</a>, these components may send Google technical information about their own use (such as the phone model, Android version, the app's name and version, device identifiers, performance figures and error codes) for diagnostics and usage statistics, and may fetch updates and the translation models you agree to. Google describes this in its <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit data disclosure</a>. Google handles this under its own privacy policy; the developer receives none of it.</p>
 
 <h2>What the App Stores on Your Phone</h2>
 <ul>
-<li><strong>Your documents:</strong> PDFs, their names and folders, the Bin, and the pages of a scan in progress, so it survives if the app closes.</li>
-<li><strong>Your signature</strong>, if you drew one, and the app lock's PIN hash, if you set one.</li>
-<li><strong>Settings:</strong> language, appearance, and whether you have seen the tour and an update message.</li>
+<li><strong>Your documents:</strong> PDFs, their names, folders and tags, the text of your documents for search, the Bin, and the pages of a scan in progress, so it survives if the app closes.</li>
+<li><strong>Your signature</strong>, if you drew one, and the app lock's PIN hash, if you set one, and whether Face ID or fingerprint is on.</li>
+<li><strong>Settings:</strong> language, appearance, sort order, camera mode (Manual or Auto), markup tool settings, the folder you chose for copies, and whether you have seen the tour and an update message.</li>
 <li><strong>The date and version of your first install</strong>, so that if some extras ever become paid, people who installed earlier keep them for free.</li>
 </ul>
 <p>If your phone's own backup (iCloud Backup or Google's backup) is on, this data may be included in it, as with other apps' data.</p>
@@ -80,7 +88,7 @@
 
 <h2>Changes to This Privacy Policy</h2>
 <p>I may update this policy, for example if the app's features or data practices change. Any changes will be posted on this page with a new date.</p>
-<p>This policy is effective as of 2026-12-06.</p>
+<p>This policy is effective as of 2026-12-08.</p>
 
 <h2>Contact</h2>
 <p>If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>

@@ -28,39 +28,47 @@
 <p>Ahmad Habboubah hat „ImageScan PDF“ entwickelt, einen Dokumentenscanner für iPhone und Android-Telefone: Papier mit der Kamera scannen oder Fotos auswählen, die Seiten zurechtmachen und ein PDF zum Teilen, Sichern oder Drucken erstellen. Diese Seite erklärt, wie die App mit Informationen umgeht.</p>
 
 <h2>Zusammenfassung</h2>
-<p>ImageScan PDF sammelt keine Daten. Es gibt kein Konto, keinen Server, keine Werbung, keine Analyse und kein Tracking. Deine Scans, Fotos, PDFs und Unterschriften bleiben auf deinem Telefon, und alles, was die App damit macht, auch die Texterkennung, läuft auf deinem Telefon. Der Entwickler erhält nichts und kann nichts davon sehen. Von sich aus geht die App nur für eine kurze Prüfung auf eine neuere Version online, und dabei sendet sie nichts über dich oder deine Dokumente.</p>
+<p>Der Entwickler sammelt keine Daten. ImageScan PDF hat kein Konto, keinen Server, keine Werbung, keine Analyse und kein Tracking. Deine Scans, Fotos, PDFs und Unterschriften bleiben auf deinem Telefon, und alles, was die App damit macht, auch Texterkennung, Übersetzen und Vorlesen, läuft auf deinem Telefon. Der Entwickler erhält nichts und kann nichts davon sehen. Von sich aus geht die App nur für eine kurze Prüfung auf eine neuere Version online, und dabei sendet sie nichts über dich oder deine Dokumente. Auf Android senden in die App eingebaute Google-Komponenten außerdem technische Nutzungsdaten an Google, und Übersetzen lädt eine Sprache erst von Google, nachdem du zugestimmt hast (siehe unten).</p>
 
 <h2>Deine Scans, Fotos und PDFs</h2>
-<p>Gescannte Seiten, ausgewählte Fotos und PDFs, die du erstellst oder öffnest, liegen nur im eigenen Speicher der App auf deinem Telefon. Die App lädt sie nie hoch und schickt sie nie an einen Server. Sie verlassen die App nur, wenn du sie selbst teilst, sicherst, druckst oder exportierst, und zwar an den Ort, den du im Teilen-, Dateien- oder Druckdialog deines Telefons wählst. Die PDFs der App tragen kein Wasserzeichen und keinen versteckten App-Text.</p>
+<p>Gescannte Seiten, ausgewählte Fotos und PDFs, die du erstellst oder öffnest, liegen nur im eigenen Speicher der App auf deinem Telefon. Die App lädt sie nie hoch und schickt sie nie an einen Server. Sie verlassen die App nur, wenn du sie selbst teilst, sicherst, druckst oder exportierst, und zwar an den Ort, den du im Teilen-, Dateien- oder Druckdialog deines Telefons wählst. Die PDFs der App tragen kein Wasserzeichen und keinen versteckten App-Text. Markierungen, ausgefüllte Formulare, Tags und der Text für die Suche entstehen und bleiben ebenfalls auf deinem Telefon.</p>
 
 <h2>Kamera und Fotos</h2>
-<p>Die <strong>Kamera</strong> dient nur dazu, deine Seiten auf deinem Telefon zu scannen (und, wenn du willst, einen QR-Code zu fotografieren). Auf dem iPhone ist das die Dokumentenkamera von Apple, auf Android der Dokumentenscanner von Google, der über die Google Play-Dienste auf dem Telefon läuft. Die Kameraerlaubnis wird beim ersten Scan erfragt; lehnst du ab, kannst du weiterhin aus Fotos PDFs machen, und du kannst die Kamera jederzeit in den Einstellungen deines Telefons erlauben oder sperren.</p>
+<p>Die <strong>Kamera</strong> dient nur dazu, deine Seiten auf deinem Telefon zu scannen (und, wenn du willst, einen QR-Code zu fotografieren). Auf dem iPhone nutzt die App ihren eigenen Kamerabildschirm, der die Ränder der Seite auf dem Telefon findet (kann er nicht laufen, übernimmt Apples Dokumentenkamera), und fragt beim ersten Scan nach der Kameraerlaubnis; lehnst du ab, kannst du weiterhin aus Fotos PDFs machen, und du kannst die Kamera jederzeit in den Einstellungen erlauben oder sperren. Auf Android fragt die App nach keiner Kameraerlaubnis: Gescannt wird mit dem Dokumentenscanner von Google, der über die Google Play-Dienste auf dem Telefon läuft.</p>
 <p><strong>Fotos</strong> kommen über die Fotoauswahl des Systems, die App sieht also nur die Fotos, die du auswählst. Sie bittet nie um Zugriff auf deine ganze Fotomediathek. Auf dem iPhone fragt sie nur dann nach dem Hinzufügen zu deinen Fotos, wenn du ein Bild dort sichern möchtest.</p>
 
 <h2>Texterkennung und QR-Codes</h2>
 <p>Die Texterkennung (durchsuchbare PDFs, Text kopieren) nutzt die eigene Erkennung deines Telefons: Apples Vision-Framework auf dem iPhone und auf Android die Texterkennung von Googles ML Kit, die in die App eingebaut ist. QR-Codes liest die App selbst. Die Bilder und der erkannte Text werden auf deinem Telefon verarbeitet und nirgendwohin gesendet. Ein Weblink aus einem QR-Code öffnet sich erst in deinem Browser, wenn du auf „Link öffnen“ tippst.</p>
 
+<h2>Übersetzen und Vorlesen</h2>
+<p><strong>Übersetzen</strong> überträgt den Text eines Dokuments auf deinem Telefon in eine andere Sprache. Auf dem iPhone ist das Apples eigene Übersetzung (ab iOS 17.4), und iOS verwaltet seine Sprachpakete selbst. Auf Android ist es die Übersetzung von Googles ML Kit: Jede Sprache, die du wählst (etwa 30 MB), wird einmal von Google geladen, und zwar erst, nachdem du in der App zugestimmt hast; danach funktioniert das Übersetzen offline. Der Text, den du übersetzt, wird nie gesendet.</p>
+<p><strong>Vorlesen</strong> spricht den Text eines Dokuments mit den eigenen Stimmen deines Telefons. Die App lädt dafür nichts und sendet den Text nirgendwohin.</p>
+
 <h2>Dateien aus anderen Apps</h2>
 <p>Wenn du ein PDF oder Fotos aus einer anderen App mit ImageScan PDF teilst oder ein PDF damit öffnest, kopiert die App die Datei in ihren eigenen Speicher auf deinem Telefon. Nichts wird hochgeladen.</p>
 
+<h2>Sicherungen und Kopien in einen Ordner</h2>
+<p>Eine <strong>Sicherung</strong> packt alle deine Dokumente mit Namen, Ordnern und Tags in eine Datei, die du über den Speichern-Dialog deines Telefons ablegst, wo du willst, zum Beispiel in Dateien, iCloud Drive oder Google Drive. Wenn du <strong>In einen Ordner kopieren</strong> einschaltest, wählst du den Ordner einmal mit der Ordnerauswahl deines Telefons, und jedes neue PDF wird beim Sichern dorthin kopiert. Die App merkt sich nur ihre Berechtigung für diesen Ordner. Die App hat keinen Server und sendet selbst nichts: Gehört der gewählte Ort zu einem Cloud-Dienst, synchronisiert dessen eigene App die Datei nach dessen Datenschutzerklärung.</p>
+
 <h2>Unterschriften und App-Sperre</h2>
-<p>Eine Unterschrift, die du zeichnest, wird nur auf deinem Telefon aufbewahrt, damit du sie wieder einsetzen kannst. Wenn du die App-Sperre einschaltest, wird die PIN auf deinem Telefon nur als gesalzener Hash gespeichert, nie die PIN selbst. Ein Passwort, mit dem du ein PDF schützt, wird nie gespeichert.</p>
+<p>Eine Unterschrift, die du zeichnest, wird nur auf deinem Telefon aufbewahrt, damit du sie wieder einsetzen kannst. Wenn du die App-Sperre einschaltest, wird die PIN auf deinem Telefon nur als gesalzener Hash gespeichert, nie die PIN selbst. Du kannst die Sperre auch mit Face ID, Touch ID oder deinem Fingerabdruck öffnen. Diese Prüfung macht dein Telefon selbst: Die App erfährt nur, ob sie geklappt hat, und sieht nie Daten deines Gesichts oder Fingerabdrucks; die PIN bleibt immer als zweiter Weg. Ein Passwort, mit dem du ein PDF schützt, wird nie gespeichert.</p>
 
 <h2>Wann die App online geht</h2>
 <p>ImageScan PDF funktioniert vollständig offline. Nur in diesen Fällen verbindet sich dein Telefon wegen der App mit dem Internet:</p>
 <ul>
 <li><strong>Die Update-Prüfung.</strong> Beim Öffnen prüft die App, ob im Store eine neuere Version liegt, damit sie das Update anbieten kann. Auf dem iPhone fragt die App den Suchdienst von Apple (itunes.apple.com) nach der Store-Version von ImageScan PDF und sendet nur die Kennung der App und die Region deines Telefons. Auf Android erledigt das der In-App-Update-Dienst von Google Play auf deinem Telefon. Nichts über dich oder deine Dokumente wird gesendet.</li>
+<li><strong>Übersetzen auf Android.</strong> Wenn du zum ersten Mal aus einer oder in eine Sprache übersetzt, fragt die App, bevor sie das Sprachmodell von Google lädt (etwa 30 MB). Geladen wird nur das Modell; dein Text wird nicht gesendet.</li>
 <li><strong>Links</strong>, etwa die Datenschutzerklärung, die Store-Seite oder ein Link aus einem QR-Code, öffnen sich erst nach deinem Tippen in deinem Browser. Die App selbst lädt nichts.</li>
 </ul>
 
 <h2>Google-Dienste auf Android</h2>
-<p>Auf Android arbeiten der Dokumentenscanner und die Update-Prüfung über die Google Play-Dienste, und die Texterkennung nutzt Googles ML Kit. Deine Seiten und ihr Text werden auf deinem Telefon verarbeitet und nicht an Google gesendet. Laut den <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit-Bedingungen von Google</a> können diese Komponenten technische Informationen über ihre eigene Nutzung (etwa Telefonmodell, Android-Version, Name und Version der App sowie Leistungswerte) zur Diagnose an Google senden und Updates laden. Google verarbeitet das nach seiner eigenen Datenschutzerklärung; der Entwickler erhält davon nichts.</p>
+<p>Auf Android arbeiten der Dokumentenscanner und die Update-Prüfung über die Google Play-Dienste, und Texterkennung und Übersetzen nutzen Googles ML Kit. Deine Seiten und ihr Text werden auf deinem Telefon verarbeitet und nicht an Google gesendet. Laut den <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit-Bedingungen von Google</a> können diese Komponenten technische Informationen über ihre eigene Nutzung (etwa Telefonmodell, Android-Version, Name und Version der App, Gerätekennungen, Leistungswerte und Fehlercodes) zur Diagnose und für Nutzungsstatistiken an Google senden und Updates sowie die Übersetzungsmodelle laden, denen du zustimmst. Google beschreibt das in seiner <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit-Datenoffenlegung</a>. Google verarbeitet das nach seiner eigenen Datenschutzerklärung; der Entwickler erhält davon nichts.</p>
 
 <h2>Was die App auf deinem Telefon speichert</h2>
 <ul>
-<li><strong>Deine Dokumente:</strong> PDFs, ihre Namen und Ordner, den Papierkorb und die Seiten eines laufenden Scans, damit er erhalten bleibt, falls die App geschlossen wird.</li>
-<li><strong>Deine Unterschrift</strong>, falls du eine gezeichnet hast, und den PIN-Hash der App-Sperre, falls du eine eingerichtet hast.</li>
-<li><strong>Einstellungen:</strong> Sprache, Erscheinungsbild und ob du die Einführung und einen Update-Hinweis schon gesehen hast.</li>
+<li><strong>Deine Dokumente:</strong> PDFs, ihre Namen, Ordner und Tags, den Text deiner Dokumente für die Suche, den Papierkorb und die Seiten eines laufenden Scans, damit er erhalten bleibt, falls die App geschlossen wird.</li>
+<li><strong>Deine Unterschrift</strong>, falls du eine gezeichnet hast, und den PIN-Hash der App-Sperre, falls du eine eingerichtet hast, und ob Face ID oder Fingerabdruck eingeschaltet ist.</li>
+<li><strong>Einstellungen:</strong> Sprache, Erscheinungsbild, Sortierung, Kameramodus (Manuell oder Auto), Einstellungen der Markierungswerkzeuge, den gewählten Ordner für Kopien und ob du die Einführung und einen Update-Hinweis schon gesehen hast.</li>
 <li><strong>Datum und Version deiner ersten Installation</strong>, damit frühere Nutzer Extras kostenlos behalten, falls diese je kostenpflichtig werden.</li>
 </ul>
 <p>Wenn die Sicherung deines Telefons (iCloud-Backup oder Googles Sicherung) eingeschaltet ist, können diese Daten darin enthalten sein, wie bei anderen Apps auch.</p>
@@ -80,7 +88,7 @@
 
 <h2>Änderungen dieser Datenschutzerklärung</h2>
 <p>Ich kann diese Erklärung aktualisieren, zum Beispiel wenn sich die Funktionen der App oder der Umgang mit Daten ändern. Änderungen werden auf dieser Seite mit neuem Datum veröffentlicht.</p>
-<p>Diese Erklärung gilt ab dem 6. Dezember 2026.</p>
+<p>Diese Erklärung gilt ab dem 8. Dezember 2026.</p>
 
 <h2>Kontakt</h2>
 <p>Bei Fragen zu dieser Erklärung oder wenn du Hilfe mit der App brauchst, schreib mir an <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
