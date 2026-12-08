@@ -26,3 +26,8 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - English: https://habboubah.github.io/privacy-policy/imagescan-pdf/
   - Deutsch: https://habboubah.github.io/privacy-policy/imagescan-pdf/de/
   - العربية: https://habboubah.github.io/privacy-policy/imagescan-pdf/ar/
+- KeeHaven, KeePass password manager (code name password-app)
+  - English: https://habboubah.github.io/privacy-policy/password-app/
+  - Deutsch: https://habboubah.github.io/privacy-policy/password-app/de/
+  - Terms: https://habboubah.github.io/privacy-policy/password-app/terms/
+  - Nutzungsbedingungen: https://habboubah.github.io/privacy-policy/password-app/de/terms/
