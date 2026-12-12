@@ -20,10 +20,12 @@
 <p>If you turn on quick unlock, your master password is stored in the iOS Keychain or the Android Keystore, protected by your biometrics. The app never sees your face or fingerprint; the operating system does the check and only tells the app yes or no. Turn quick unlock off and the stored password is deleted.</p>
 <h2>Clipboard</h2>
 <p>When you copy a password, it is cleared from the clipboard after the time you set (30 seconds by default). On iPhone it is not shared with other devices through Universal Clipboard.</p>
+<h2>Camera and photos</h2>
+<p>When you add a two-factor code to an entry, you can scan its setup QR code with the camera, or pick a photo or screenshot that shows it. The app asks for camera or photo access only then. The picture is read on your device for the QR code and then discarded: no image is stored, and nothing is sent anywhere. Only the code's setup text is saved, inside your encrypted database.</p>
 <h2>Network</h2>
-<p>The app works fully offline and makes no network requests of its own: no update checks, no analytics. It goes online only when you tap one of these two features:</p>
+<p>The app works fully offline and makes no network requests of its own: no update checks, no analytics. It goes online only for these two features, and only after you use them:</p>
 <ul>
-<li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, the app downloads that icon directly from the entry's website. No cookies or referrer are sent, and nothing else about the entry leaves your device.</li>
+<li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, or type a website into an entry that has no icon of its own, the app downloads that icon directly from the entry's website. No cookies or referrer are sent, and nothing else about the entry leaves your device.</li>
 <li><strong>Breach check:</strong> "Check a password" and "Check for data breaches" send only the first 5 characters of a SHA-1 hash of the password to Have I Been Pwned (api.pwnedpasswords.com). The password itself and the rest of the hash never leave your device, and the check happens on your device.</li>
 </ul>
 <p>Links, such as to this page, open in your browser only when you tap them.</p>
