@@ -31,3 +31,4 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - Deutsch: https://habboubah.github.io/privacy-policy/password-app/de/
   - Terms: https://habboubah.github.io/privacy-policy/password-app/terms/
   - Nutzungsbedingungen: https://habboubah.github.io/privacy-policy/password-app/de/terms/
+  - Support: https://habboubah.github.io/privacy-policy/password-app/support/ (+ /de/, /ar/)

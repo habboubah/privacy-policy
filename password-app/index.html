@@ -7,9 +7,9 @@
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem}h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:1.6rem}</style>
 </head>
 <body>
-<p><a href="de/">Deutsch</a> · <a href="terms/">Terms of use</a></p>
+<p><a href="de/">Deutsch</a> · <a href="terms/">Terms of use</a> · <a href="support/">Support</a></p>
 <h1>Privacy policy</h1>
-<p>Last updated: 30 November 2026. App: KeeHaven, a KeePass password manager for iPhone and Android.</p>
+<p>Last updated: 12 December 2026. App: KeeHaven, a KeePass password manager for iPhone and Android.</p>
 <h2>In short</h2>
 <p>The app collects no data. Nothing leaves your device. There is no account, no analytics, no crash reporting, no advertising and no tracking.</p>
 <h2>Your database</h2>
@@ -21,10 +21,15 @@
 <h2>Clipboard</h2>
 <p>When you copy a password, it is cleared from the clipboard after the time you set (30 seconds by default). On iPhone it is not shared with other devices through Universal Clipboard.</p>
 <h2>Network</h2>
-<p>The app makes no network requests: no update checks, no favicon downloads, no breach lookups. It works fully offline. The only link, to this page, opens in your browser when you tap it.</p>
+<p>The app works fully offline and makes no network requests of its own: no update checks, no analytics. It goes online only when you tap one of these two features:</p>
+<ul>
+<li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, the app downloads that icon directly from the entry's website. No cookies or referrer are sent, and nothing else about the entry leaves your device.</li>
+<li><strong>Breach check:</strong> "Check a password" and "Check for data breaches" send only the first 5 characters of a SHA-1 hash of the password to Have I Been Pwned (api.pwnedpasswords.com). The password itself and the rest of the hash never leave your device, and the check happens on your device.</li>
+</ul>
+<p>Links, such as to this page, open in your browser only when you tap them.</p>
 <h2>Children</h2>
 <p>The app collects no data from anyone, including children.</p>
 <h2>Contact</h2>
-<p>Ahmad Habboubah — questions: open an issue at <a href="https://github.com/habboubah/privacy-policy/issues">github.com/habboubah/privacy-policy</a>.</p>
+<p>Ahmad Habboubah — <a href="support/">support page</a>, email <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>, or open an issue at <a href="https://github.com/habboubah/privacy-policy/issues">github.com/habboubah/privacy-policy</a>.</p>
 </body>
 </html>
