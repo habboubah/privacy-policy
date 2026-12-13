@@ -32,6 +32,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - Terms: https://habboubah.github.io/privacy-policy/password-app/terms/
   - Nutzungsbedingungen: https://habboubah.github.io/privacy-policy/password-app/de/terms/
   - Support: https://habboubah.github.io/privacy-policy/password-app/support/ (+ /de/, /ar/)
-- Briefwerk, German letters app (German only, so German is the main page)
+- Briefwerk, German letters app (app in German, English and Arabic; German is the main page)
   - Deutsch: https://habboubah.github.io/privacy-policy/briefwerk/
   - English: https://habboubah.github.io/privacy-policy/briefwerk/en/
+  - العربية: https://habboubah.github.io/privacy-policy/briefwerk/ar/
