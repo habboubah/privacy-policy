@@ -36,3 +36,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - Deutsch: https://habboubah.github.io/privacy-policy/briefwerk/
   - English: https://habboubah.github.io/privacy-policy/briefwerk/en/
   - العربية: https://habboubah.github.io/privacy-policy/briefwerk/ar/
+- Roomwise: Storage Analyser (code name storage-analyzer; English, German and Arabic on one page)
+  - https://habboubah.github.io/privacy-policy/storage-analyser/
+  - Deutsch: https://habboubah.github.io/privacy-policy/storage-analyser/#de
+  - العربية: https://habboubah.github.io/privacy-policy/storage-analyser/#ar
