@@ -40,3 +40,6 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - https://habboubah.github.io/privacy-policy/storage-analyser/
   - Deutsch: https://habboubah.github.io/privacy-policy/storage-analyser/#de
   - العربية: https://habboubah.github.io/privacy-policy/storage-analyser/#ar
+- U-Kalender, U-Heft check-ups and vaccinations (German, English and Arabic on one page; German first)
+  - Privacy: https://habboubah.github.io/privacy-policy/u-kalender/
+  - Support: https://habboubah.github.io/privacy-policy/u-kalender/support/
