@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Einkaufsliste · Korb</title>
+</head>
+<body>
+  <p><a id="open" href="../../shopping-list/share/">Einkaufsliste öffnen · Open list · فتح القائمة</a></p>
+  <script>
+    // The old Korb app put its list after the hash. Never carry query parameters forward.
+    const link = document.getElementById('open');
+    link.hash = location.hash;
+    location.replace(link.href);
+  </script>
+</body>
+</html>
