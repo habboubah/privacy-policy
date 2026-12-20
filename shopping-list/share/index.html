@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
-<title>Die einfache Einkaufsliste</title>
+<title>Einkaufsliste – ganz einfach</title>
 <!--
-  The share page of Die einfache Einkaufsliste (code name Korb). Published at https://habboubah.github.io/privacy-policy/shopping-list/share/
+  The share page of Einkaufsliste – ganz einfach (code name shoppinglist). Published at https://habboubah.github.io/privacy-policy/shopping-list/share/
   (copy this file to shopping-list/share/index.html in the privacy-policy repo).
 
   The list itself is in the link after the "#" (see src/share.ts). Browsers
@@ -32,7 +33,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
     -webkit-text-size-adjust: 100%;
   }
-  main { max-width: 560px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top)) 16px calc(140px + env(safe-area-inset-bottom)); }
+  main { max-width: 560px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top)) 16px calc(185px + env(safe-area-inset-bottom)); }
   .brand { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); margin: 0 4px 18px; }
   [dir="rtl"] .brand { letter-spacing: 0; }
   .head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
@@ -63,11 +64,22 @@
   .app-icon { width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0; }
   .app-tile img { width: 100%; height: 100%; border-radius: inherit; }
   [hidden] { display: none !important; }
+
+  .get {margin:18px 0 0;padding:16px;border:1px solid var(--hairline);border-radius:18px;background:var(--surface);}
+  .get details {margin-top:16px}
+  .get summary {font-size:15px;cursor:pointer;padding:9px 0;font-weight:650}
+  #copy-link {width:100%;padding:6px}
+  #manual {scroll-margin-bottom:175px}
+  .get strong {font-size:18px}
+  .get p {font-size:15px;margin:6px 0 14px}
+  .get div {display:flex;flex-wrap:wrap;gap:8px}
+  .get a {flex:1;min-width:110px;text-align:center;padding:11px 6px;border-radius:12px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:650;}
 </style>
+<meta name="referrer" content="no-referrer">
 </head>
 <body>
 <main>
-  <p class="brand"><img class="app-icon" id="app-icon" src="data:image/jpeg;base64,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" alt="" width="28" height="28"> <span id="brand">Die einfache Einkaufsliste</span></p>
+  <p class="brand"><img class="app-icon" id="app-icon" src="data:image/jpeg;base64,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" alt="" width="28" height="28"> <span id="brand">Einkaufsliste – ganz einfach</span></p>
 
   <section id="list" hidden>
     <div class="head">
@@ -80,6 +92,22 @@
     <ul id="open"></ul>
     <p class="label" id="doneLabel" hidden></p>
     <ul id="done" hidden></ul>
+    <section class="get">
+      <strong id="newTitle"></strong><p id="returnInfo"></p>
+      <div>
+        <a id="ios" rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/id6829094492">App Store</a>
+        <a id="play" rel="noopener noreferrer" target="_blank" href="https://play.google.com/store/apps/details?id=com.habboubah.korb&amp;referrer=utm_source%3Dshared_list%26utm_campaign%3Dcopy_v1">Google Play</a>
+      </div>
+      <details>
+        <summary id="trouble"></summary>
+        <p id="pasteSteps"></p>
+        <button id="copy-link" type="button" class="btn secondary" aria-live="polite"></button>
+      </details>
+    </section>
+    <div id="fallback" hidden>
+      <label id="manualLabel" for="manual"></label>
+      <textarea id="manual" readonly rows="6" style="width:100%;font:inherit"></textarea>
+    </div>
     <p class="hint" id="hint"></p>
   </section>
 
@@ -107,15 +135,15 @@
   var copy = icon.cloneNode(); copy.removeAttribute('id');
   document.querySelector('.app-tile').appendChild(copy);
   var T = {
-    de: { brand: 'Die einfache Einkaufsliste', title: 'Geteilte Einkaufsliste', count: '{n} Artikel', open: 'In der App öffnen', copy: 'Liste kopieren', copied: 'Kopiert ✓',
+    de: { brand: 'Einkaufsliste – ganz einfach', title: 'Geteilte Einkaufsliste', count: '{n} Artikel', open: 'In der App öffnen', copy: 'Liste kopieren', copied: 'Kopiert ✓',
           inBasket: 'Schon im Korb', hint: '„In der App öffnen“ speichert die Liste als Kopie in der App. Die Liste steckt im Link selbst – sie wurde an keinen Server geschickt.',
           invalid: 'Dieser Link enthält keine Liste. Vielleicht wurde er beim Kopieren abgeschnitten?',
           units: { pcs: 'Stk', kg: 'kg', g: 'g', l: 'l', ml: 'ml', pack: 'Pck' }, locale: 'de-DE' },
-    en: { brand: 'The Simple Shopping List', title: 'Shared shopping list', count: '{n} items', open: 'Open in the app', copy: 'Copy list', copied: 'Copied ✓',
+    en: { brand: 'Shopping List – Nice & Easy', title: 'Shared shopping list', count: '{n} items', open: 'Open in the app', copy: 'Copy list', copied: 'Copied ✓',
           inBasket: 'Already in the basket', hint: '“Open in the app” saves the list as a copy in the app. The list is inside the link itself – it was not sent to any server.',
           invalid: 'This link has no list in it. Perhaps it was cut off when it was copied?',
           units: { pcs: 'pcs', kg: 'kg', g: 'g', l: 'l', ml: 'ml', pack: 'pack' }, locale: 'en-GB' },
-    ar: { brand: 'قائمة التسوق البسيطة', title: 'قائمة مشتريات مُشارَكة', count: 'عدد الأغراض: {n}', open: 'افتح في التطبيق', copy: 'نسخ القائمة', copied: 'تم النسخ ✓',
+    ar: { brand: 'قائمة مشتريات التسوق البسيطة', title: 'قائمة مشتريات مُشارَكة', count: 'عدد الأغراض: {n}', open: 'افتح في التطبيق', copy: 'نسخ القائمة', copied: 'تم النسخ ✓',
           inBasket: 'في السلة', hint: '«افتح في التطبيق» يحفظ نسخة من القائمة في التطبيق. القائمة موجودة داخل الرابط نفسه – ولم تُرسل إلى أي خادم.',
           invalid: 'هذا الرابط لا يحتوي على قائمة. ربما انقطع عند نسخه؟',
           units: { pcs: 'حبة', kg: 'كغ', g: 'غ', l: 'ل', ml: 'مل', pack: 'علبة' }, locale: 'ar-u-nu-latn' }
@@ -131,7 +159,8 @@
 
   // Same format as src/share.ts: "1." + base64url(UTF-8 JSON).
   function decode(hash) {
-    var p = decodeURIComponent(hash.replace(/^#/, ''));
+    var p;
+    try { p = decodeURIComponent(hash.replace(/^#/, '')); } catch { return null; }
     if (!/^1\.[A-Za-z0-9_-]+$/.test(p) || p.length > 60000) return null;
     try {
       var b64 = p.slice(2).replace(/-/g, '+').replace(/_/g, '/');
@@ -143,7 +172,7 @@
       var str = function (v, max) { return typeof v === 'string' && v.trim() ? v.slice(0, max) : ''; };
       var items = w.i.slice(0, 300).filter(function (x) { return x && str(x.n, 80); }).map(function (x) {
         return { n: str(x.n, 80), e: str(x.e, 16), o: str(x.o, 200), q: typeof x.q === 'number' && x.q > 0 && x.q < 100000 ? x.q : 0,
-                 u: t.units.hasOwnProperty(x.u) ? x.u : '', d: x.d === 1 };
+                 u: typeof x.u === 'string' && Object.prototype.hasOwnProperty.call(t.units, x.u) ? x.u : '', d: x.d === 1 };
       });
       return { payload: p, name: str(w.n, 60), emoji: str(w.e, 16) || '🧺', items: items };
     } catch (e) { return null; }
@@ -168,8 +197,9 @@
     return li;
   }
 
+  window.addEventListener('hashchange', function () { location.reload(); });
   var list = decode(location.hash || '');
-  document.title = (list ? list.name + ' – ' : '') + t.title;
+  document.title = t.title;
   if (!list) { $('invalidText').textContent = t.invalid; $('invalid').hidden = false; return; }
 
   $('emoji').textContent = list.emoji;
@@ -182,22 +212,79 @@
     $('doneLabel').textContent = t.inBasket + ' · ' + done.length; $('doneLabel').hidden = false;
     done.forEach(function (i) { $('done').appendChild(row(i)); }); $('done').hidden = false;
   }
-  $('hint').textContent = t.hint;
+  const explain={
+    de:['Noch keine App?','Installiere die App und öffne danach diesen Link erneut. Tippe auf „In der App öffnen“, um eine eigene Kopie zu speichern. Änderungen werden nicht synchronisiert.'],
+    en:['New to the app?','Install the app, then return to this link. Tap “Open in the app” to save your own copy. Changes do not sync.'],
+    ar:['لم تثبّت التطبيق بعد؟','ثبّت التطبيق ثم ارجع إلى هذا الرابط واضغط على «افتح في التطبيق» لحفظ نسخة خاصة بك. لا تتم مزامنة التغييرات.']
+  }[document.documentElement.lang];
+  // Keep the install path discoverable on longer lists, without blocking the list.
+  if (list.items.length>6) {
+    var jump = document.createElement('button');
+    jump.type = 'button';
+    jump.textContent = {de:'App installieren',en:'Get the app',ar:'تثبيت التطبيق'}[document.documentElement.lang];
+    jump.className='btn secondary';
+    jump.style.cssText='width:100%;margin-bottom:14px';
+    jump.addEventListener('click',function(){document.querySelector('.get').scrollIntoView({block:'center'});$('ios').focus({preventScroll:true});});
+    $('open').before(jump);
+  }
+  $('newTitle').textContent=explain[0];
+  $('returnInfo').textContent=explain[1];
+  $('hint').textContent = {de:'Wer den Link hat, kann die Liste lesen. Teile ihn nur mit den gewünschten Personen.',en:'Anyone with this link can read the list. Only share it with the intended recipients.',ar:'يمكن لكل من لديه الرابط قراءة القائمة. شاركه فقط مع الأشخاص المعنيين.'}[document.documentElement.lang];
   $('list').hidden = false;
 
   var app = $('open-app');
   app.textContent = t.open;
+  // Preserve the established receiver scheme for earlier installations.
   app.href = 'korb://share#' + list.payload;
+  if (location.search === '?from=menu') {
+    $('play').href = 'https://play.google.com/store/apps/details?id=com.habboubah.korb&referrer=utm_source%3Ddinner_menu%26utm_campaign%3Dcopy_v1';
+  }
 
+  var help = {
+    de:['Die App öffnet sich nicht?', 'Kopiere den Link. Tippe in der App auf „Neue Liste“ und dann auf „Geteilte Liste einfügen“, falls verfügbar. Füge den Link ein und speichere die Liste.', 'Link zur Liste kopieren'],
+    en:['App won’t open?', 'Copy the link. In the app, tap “New list”, then “Paste shared list” if available. Paste the link and save the list.', 'Copy list link'],
+    ar:['لم يفتح التطبيق؟', 'انسخ الرابط. في التطبيق اضغط على «قائمة جديدة» ثم «لصق قائمة مُشارَكة» إذا كان الخيار متاحًا. ألصق الرابط واحفظ القائمة.', 'نسخ رابط القائمة']
+  }[document.documentElement.lang];
+  $('trouble').textContent = help[0];
+  $('pasteSteps').textContent = help[1];
+  var linkButton = $('copy-link');
+  linkButton.textContent = help[2];
+  linkButton.addEventListener('click', function () {
+    copyValue(linkButton, help[2], 'https://habboubah.github.io/privacy-policy/shopping-list/share/#' + list.payload, true);
+  });
   var copy = $('copy');
   copy.textContent = t.copy;
   copy.addEventListener('click', function () {
     var text = [list.name, ''].concat(open.concat(done).map(function (i) {
       var q = qty(i); return (i.d ? '✓ ' : '• ') + (q ? q + ' ' : '') + i.n + (i.o ? ' (' + i.o + ')' : '');
     })).join('\n');
-    var ok = function () { copy.textContent = t.copied; setTimeout(function () { copy.textContent = t.copy; }, 1800); };
-    if (navigator.clipboard) navigator.clipboard.writeText(text).then(ok, function () {});
+    copyValue(copy, t.copy, text, false);
   });
+  var sequence = 0;
+  function copyValue(button, label, text, isLink) {
+    var request = ++sequence;
+    $('fallback').hidden = true;
+    $('manual').value = '';
+    function ok() {
+      if (request !== sequence) return;
+      button.textContent = t.copied;
+      setTimeout(function () { button.textContent = label; }, 1800);
+    }
+    function manual(){
+      if (request !== sequence) return;
+      $('manual').dir = isLink ? 'ltr' : 'auto';
+      $('manualLabel').textContent = {de:'Text zum Kopieren',en:'Copy this text',ar:'انسخ هذا النص'}[document.documentElement.lang];
+      $('manual').value = text;
+      $('fallback').hidden = false;
+      $('manual').focus();
+      $('manual').select();
+      if ($('manual').scrollIntoView) $('manual').scrollIntoView({block:'center'});
+    }
+    try {
+      if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok,manual);
+      else manual();
+    } catch { manual(); }
+  }
   $('dock').hidden = false;
 })();
 </script>
