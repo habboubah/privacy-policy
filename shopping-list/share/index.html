@@ -95,7 +95,7 @@
     <section class="get">
       <strong id="newTitle"></strong><p id="returnInfo"></p>
       <div>
-        <a id="ios" rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/id6829094492">App Store</a>
+        <a id="ios" rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/apple-store/id6829094492?pt=129131888&amp;ct=shared_list_copy_v1&amp;mt=8">App Store</a>
         <a id="play" rel="noopener noreferrer" target="_blank" href="https://play.google.com/store/apps/details?id=com.habboubah.korb&amp;referrer=utm_source%3Dshared_list%26utm_campaign%3Dcopy_v1">Google Play</a>
       </div>
       <details>
@@ -236,7 +236,9 @@
   app.textContent = t.open;
   // Preserve the established receiver scheme for earlier installations.
   app.href = 'korb://share#' + list.payload;
+  // Only the fixed menu source selects the second campaign. Never pass list data to stores.
   if (location.search === '?from=menu') {
+    $('ios').href = 'https://apps.apple.com/app/apple-store/id6829094492?pt=129131888&ct=dinner_menu_copy_v1&mt=8';
     $('play').href = 'https://play.google.com/store/apps/details?id=com.habboubah.korb&referrer=utm_source%3Ddinner_menu%26utm_campaign%3Dcopy_v1';
   }
 
