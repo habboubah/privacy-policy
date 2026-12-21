@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting-Protokoll als Markdown – kostenlose Vorlage | Mdheft</title>
+<meta name="description" content="Kostenlose Markdown-Vorlage für Besprechungen. Halte Entscheidungen, Aufgaben und Fristen fest und lade dein Protokoll als .md-Datei herunter.">
+<link rel="canonical" href="https://habboubah.github.io/privacy-policy/markdown-app/meeting-protokoll/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;--ink:#31264f;--paper:#f6f3fb;--mark:#ead9ff;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{width:min(1060px,91%);margin:auto;padding:28px 0}
+header,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding-bottom:18px;border-bottom:1px solid #0002;font-size:.92rem}
+header b{font-size:1.28rem;letter-spacing:-.04em}
+.grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;margin:48px 0}
+h1,h2,p{margin:0 0 16px}
+h1{font-size:clamp(2rem,4.6vw,3.55rem);line-height:1.05;letter-spacing:-.045em;overflow-wrap:anywhere}
+h2{font-size:1.28rem;line-height:1.35}
+ol{padding-left:22px;margin:12px 0 22px}
+li{padding:4px 0 4px 5px}
+li::marker{font-weight:bold}
+.card{background:white;padding:clamp(15px,3vw,30px);box-shadow:0 15px 40px #18284410;border-radius:20px;min-width:0}
+a,button{color:inherit;font:inherit;font-weight:650;cursor:pointer}
+.cta{display:inline-block;border:0;border-radius:11px;background:var(--ink);color:white;padding:13px 18px;text-decoration:none}
+.cta:hover{filter:brightness(1.35)}
+:focus-visible{outline:3px solid #cf740f;outline-offset:3px}
+footer{padding:26px;background:var(--ink);color:white;border-radius:20px}
+footer p{max-width:620px;margin:0}
+footer .cta{color:var(--ink);background:var(--mark)}
+footer h2{color:var(--mark);margin-bottom:5px}
+small{display:block;font-size:.91rem;margin-top:12px}
+textarea{width:100%;height:370px;resize:vertical;font:16px/1.5 ui-monospace,monospace;background:var(--paper);color:inherit;border:1px solid #0002;padding:14px;border-radius:10px;margin:10px 0}
+button{border:none;background:none;padding:6px 0}
+.sheet{padding:20px;background:var(--ink);color:white;margin:-8px -8px 24px;border-radius:12px}
+.sheet b{font-size:1.55rem;display:block}
+.line{padding:10px 0 20px;border-bottom:1px solid #91a1b7;margin-bottom:12px}
+.sign{font:italic 35px Georgia,serif;color:#2864ad;transform:rotate(-4deg);display:block;text-align:center}
+@media(max-width:800px){.grid{grid-template-columns:1fr;gap:22px;margin:26px 0}footer{padding:20px}textarea{height:310px}}
+</style>
+</head>
+<body><main>
+<header><b>Mdheft</b> Kostenlose Vorlage</header>
+<div class="grid"><section><h1>Meeting-Protokoll als Markdown</h1><p>Kostenlose Markdown-Vorlage für Besprechungen. Halte Entscheidungen, Aufgaben und Fristen fest und lade dein Protokoll als .md-Datei herunter.</p>
+<h2>Wer macht was bis wann?</h2>
+<p>Schreibe pro Aufgabe eine Zeile. So kannst du beim nächsten Treffen offene Punkte direkt abhaken.</p>
+<p><code>- [ ] Lea prüft den Entwurf bis Freitag</code></p>
+<small>Die Bearbeitung läuft lokal im Browser. Lade deine Notiz vor dem Schließen herunter. Die Seite speichert sie nicht dauerhaft.</small></section>
+<section class="card"><label for="note"><b>Dein Protokoll</b></label>
+<textarea spellcheck="false" id="note"># Besprechung – [Thema]
+
+Datum: [Datum]
+Teilnehmende: [Namen]
+
+## Entscheidungen
+- [Was haben wir beschlossen?]
+
+## Aufgaben
+- [ ] [Wer] erledigt [Was] bis [Wann]
+- [ ] [Wer] prüft [Ergebnis] bis [Wann]
+
+## Offene Fragen
+- [Was ist noch unklar?]
+
+## Nächster Termin
+[Datum und Uhrzeit]</textarea>
+<div class="actions"><a class="cta" id="save" download="meeting-protokoll.md" href="meeting-protokoll.md">.md herunterladen ↓</a><button type="button" id="copy">Text kopieren</button></div>
+<small role="status" id="status"></small>
+<script>
+const note=document.getElementById('note'),save=document.getElementById('save'),statusText=document.getElementById('status');
+let previous;
+save.addEventListener('click',e=>{
+  if(!note.value.trim()){e.preventDefault();statusText.textContent='Bitte gib zuerst Text ein.';return}
+  if(previous)URL.revokeObjectURL(previous);
+  previous=URL.createObjectURL(new Blob([note.value],{type:'text/markdown;charset=utf-8'}));
+  save.href=previous;
+});
+note.addEventListener('input',()=>{statusText.textContent=''});
+document.getElementById('copy').onclick=async()=>{
+  if(!note.value.trim()){statusText.textContent='Bitte gib zuerst Text ein.';return}
+  try{await navigator.clipboard.writeText(note.value);statusText.textContent='Text kopiert.'}
+  catch{note.select();statusText.textContent='Text markiert. Wähle „Kopieren“.'}
+};
+</script></section>
+</div>
+<footer><div><h2>Notizen in Mdheft weiterbearbeiten</h2><p>Speichere deine Vorlage in „Dateien“ und nutze Mdheft für deine Markdown-Notizen auf dem iPhone.</p></div>
+<a class="cta" rel="noreferrer" href="https://apps.apple.com/app/apple-store/id6841935810?pt=129131888&amp;ct=md_meeting_v1&amp;mt=8">Mdheft im App Store ↗</a></footer>
+</main></body></html>
