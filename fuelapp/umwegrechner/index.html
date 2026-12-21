@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lohnt sich der Umweg zum Tanken? Spritkostenrechner | Tankenblick</title>
+<meta name="description" content="Vergleiche zwei Spritpreise und berechne, wie viele zusätzliche Kilometer sich für eine günstigere Tankstelle lohnen. Ohne Anmeldung und Standort.">
+<link rel="canonical" href="https://habboubah.github.io/privacy-policy/fuelapp/umwegrechner/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fb;color:#192d4a;font:17px/1.5 system-ui,sans-serif}
+main{width:min(1030px,92%);margin:auto;padding:28px 0 56px}
+header,.row,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c9cfc5;padding-bottom:20px;font-size:.92rem}
+.brand{font-size:1.28rem;font-weight:850;letter-spacing:-.05em;gap:8px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.09;letter-spacing:-.05em;margin:36px 0 12px}
+h2{font-size:1.28rem;letter-spacing:-.03em}
+.grid,.fields{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;margin:26px 0}
+.panel,aside{border-radius:22px;padding:clamp(18px,3vw,32px)}
+.panel{background:white;border:1px solid #dcded5}
+.fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin:18px 0}
+label{display:flex;flex-direction:column;justify-content:space-between}label,button,small{font-size:.9rem;font-weight:600}
+input{display:block;width:100%;margin-top:5px;border:1px solid #abb8b2;border-radius:10px;color:inherit;background:#fcfcf9;padding:10px;font:600 1.15rem system-ui}
+input[aria-invalid=true]{border:2px solid #b73217}
+:focus-visible{outline:3px solid #df7715;outline-offset:3px}
+button{color:#196043;cursor:pointer;background:none;padding:6px 0;border:none;text-decoration:underline;text-underline-offset:4px}
+small,.hint{color:#54665e;font-weight:450;font-size:.9rem}
+aside{background:#152e51;color:white;position:relative;overflow:hidden}
+strong,aside b{overflow-wrap:anywhere}aside svg{position:absolute;right:0;top:0;width:33%;pointer-events:none}
+strong{display:block;font-size:clamp(2.7rem,6vw,4rem);line-height:1.2;color:#ffda7c;letter-spacing:-.04em;margin:8px 0}
+aside .row{padding:10px 0;border-top:1px solid #ffffff36;font-size:1rem}
+aside p{font-size:.9rem;color:#c5ded5;margin:6px 0 20px}
+.promo{background:#dfeaf9;border-radius:18px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.promo div:first-child{max-width:530px}
+.promo p{font-size:1rem;margin-top:6px}
+.links a{background:#152e51;color:white;padding:12px 18px;font-size:.96rem;font-weight:650;border-radius:50px;text-decoration:none}
+.links a:hover{background:#246050}
+details{border-bottom:1px solid #c9cfc5;padding:18px 0}
+summary{font-weight:700;cursor:pointer}
+details p{max-width:75ch;margin-top:10px}
+#error{color:#a12908}
+@media(max-width:780px){.grid{grid-template-columns:1fr}aside{padding:20px}main{padding-top:16px}h1{margin-top:22px}.fields{gap:12px}.panel{padding:16px}.promo{padding:16px}.links{gap:8px}.links a{padding:11px 13px}label{font-size:.84rem}}
+@media(max-width:390px){label{display:flex;flex-direction:column;justify-content:space-between}}
+aside h2{max-width:100%} strong{font-size:clamp(2rem,4vw,3.2rem)} .fields label:last-child{grid-column:1/-1}</style>
+</head>
+<body>
+<main>
+<header><div class="brand">Tankenblick</div>Umwegrechner</header>
+<h1>Lohnt sich der Umweg zum Tanken?</h1>
+<p>Wie viel bleibt vom Preisvorteil übrig, wenn du für den günstigeren Liter weiter fahren musst?</p>
+<div class="grid"><section class="panel">
+<div class="row"><h2>Dein Vergleich</h2><button id="reset">Beispiel laden</button></div>
+<p class="hint" id="mode">Fiktive Beispielpreise · zum Ändern antippen</p>
+<div class="fields">
+<label>Auf der Route (€/l)<input inputmode="decimal" maxlength="8" value="1,799"></label>
+<label>Mit Umweg (€/l)<input inputmode="decimal" maxlength="8" value="1,749"></label>
+<label>Tankmenge (l)<input inputmode="decimal" maxlength="8" value="40"></label>
+<label>Verbrauch (l/100 km)<input inputmode="decimal" maxlength="8" value="7"></label>
+<label>Zusätzliche Kilometer insgesamt<input inputmode="decimal" maxlength="8" value="8"></label>
+</div><p id="error" role="alert"></p>
+<small>Zähle nur die Mehrstrecke. Fährst du 4 km von deiner Route weg und dieselben 4 km zurück, gib 8 ein.</small>
+</section>
+<aside aria-live="polite" aria-atomic="true">
+<h2 id="label">Dein Ergebnis</h2><strong id="amount">–</strong><p>Nur Kraftstoffkosten, ohne Zeit und Verschleiß</p>
+<div class="row">Preisvorteil beim Tanken<b id="saving">–</b></div>
+<div class="row">Sprit für den Umweg<b id="cost">–</b></div>
+<div class="row">Gewinnschwelle<b id="distance">–</b></div>
+<p id="tip"></p></aside></div>
+<noscript>Bitte aktiviere JavaScript zum Rechnen.</noscript>
+<section class="promo"><div><h2>Spritpreise in deiner Nähe vergleichen</h2><p>Mit Tankenblick findest du Tankstellen für E5, E10 und Diesel in Deutschland. Übertrage zwei Preise in den Rechner, um den Umweg zu prüfen.</p></div>
+<div class="links"><a href="https://apps.apple.com/app/apple-store/id6838515880?pt=129131888&amp;ct=tank_umweg_v1&amp;mt=8" rel="noreferrer">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.habboubah.fuelapp&amp;referrer=utm_source%3Dumwegrechner%26utm_campaign%3Dumweg_v1" rel="noreferrer">Google Play ↗</a></div></section>
+<details open><summary>Wie weit darf ich für 5 Cent weniger fahren?</summary><p>Bei 40 Litern sparst du an der Zapfsäule 2 €. Für 8 zusätzliche Kilometer brauchst du bei 7 l/100 km rund 0,56 Liter. Bei 1,749 €/l kostet das etwa 0,98 €. Es bleiben rund 1,02 €. Bei rund 16,3 zusätzlichen Kilometern ist der Preisvorteil aufgebraucht.</p></details>
+<details><summary>Wie wird gerechnet?</summary><p>Die Preisdifferenz pro Liter mal Tankmenge ergibt den Preisvorteil. Davon ziehen wir die zusätzlichen Kilometer mal Verbrauch je 100 km geteilt durch 100 mal Literpreis am Umweg ab. Alle Beträge werden erst für die Anzeige gerundet.</p></details>
+<details><summary>Woher kommen die Preise?</summary><p>Die Beispielwerte sind frei erfunden. Der Rechner nutzt nur deine Eingaben im Browser und fragt weder Livepreise noch deinen Standort ab. Die App verwendet Daten von <a href="https://www.tankerkoenig.de/" rel="noreferrer">Tankerkönig</a> (CC BY 4.0).</p></details>
+</main><script>
+const el=id=>document.getElementById(id);
+const fields=Array.from(document.querySelectorAll('input'));
+const euro=new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'});
+function compare([route,away,litres,usage,km]){
+ const saving=(route-away)*litres,perKm=away*usage/100,cost=perKm*km;
+ return {saving,cost,delta:saving-cost,limit:saving>0?saving/perKm:0};
+}
+function update(){
+ const values=fields.map((f,i)=>{
+ const raw=f.value.trim(),v=/^\d{1,4}([.,]\d{1,3})?$/.test(raw)?Number(raw.replace(',','.')):NaN;
+ const valid=Number.isFinite(v)&&(i===4||v>0);
+ f.setAttribute('aria-invalid',String(!valid));return valid?v:NaN;
+ });
+ const bad=values.some(Number.isNaN);
+ el('error').textContent=bad?'Gib positive Zahlen mit bis zu vier Vor- und drei Nachkommastellen ein. Die Mehrstrecke darf 0 sein.':'';
+ if(bad){for(const id of ['amount','saving','cost','distance'])el(id).textContent='–';el('tip').textContent='';el('label').textContent='Angaben prüfen';return}
+ const {saving,cost,delta,limit}=compare(values);
+ const cents=Math.round(Math.abs(delta)*100+1e-8);
+ el('label').textContent=cents===0?'Auf Cent gerundet gleich teuer':delta>0?'Du sparst mit dem Umweg':'Mehrkosten mit dem Umweg';
+ el('amount').textContent=euro.format(cents/100);
+ el('saving').textContent=euro.format(saving);
+ el('cost').textContent=euro.format(cost);
+ el('distance').textContent=limit?'≈ '+limit.toLocaleString('de-DE',{maximumFractionDigits:2})+' km':'–';
+ el('tip').textContent=limit?'Ab dieser Mehrstrecke ist der Preisvorteil aufgebraucht.':'Der Liter ist am Umweg gleich teuer oder teurer.';
+}
+fields.forEach(f=>f.oninput=()=>{el('mode').textContent='Deine Eingaben · automatisch berechnet';update()});
+el('reset').onclick=()=>{fields.forEach(f=>f.value=f.defaultValue);el('mode').textContent='Fiktive Beispielpreise · zum Ändern antippen';update()};
+update();
+</script></body></html>
