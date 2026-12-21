@@ -5,7 +5,12 @@
 <title>رسالة إلى المؤجر بالألمانية عن عطل التدفئة | Briefwerk</title>
 <meta name="description" content="اختر الغرفة ونوع العطل لتحصل على رسالة ألمانية جاهزة للنسخ مع شرح بالعربية. نموذج مجاني دون تسجيل لإبلاغ المؤجر بمشكلة التدفئة في ألمانيا.">
 <link rel="canonical" href="https://habboubah.github.io/privacy-policy/briefwerk/heizung-ar/">
+<meta property="og:title" content="تعطّلت التدفئة؟ اكتب للمؤجّر بالألمانية">
+<meta property="og:description" content="اختر الغرفة والعطل بالعربية وانسخ رسالة ألمانية جاهزة مجانًا، دون تسجيل.">
+<meta property="og:url" content="https://habboubah.github.io/privacy-policy/briefwerk/heizung-ar/">
+<meta property="og:type" content="website">
 <style>
+#sharing{margin-top:16px}#sharing button{margin:4px 0 4px 8px}#manual{overflow-wrap:anywhere;user-select:all}
 *{box-sizing:border-box}[hidden]{display:none}body{margin:0;background:#f6f4ec;color:#152f34;font:18px/1.75 system-ui,sans-serif}
 main{width:min(94%,940px);margin:2rem auto}header,section,footer{padding:clamp(16px,3vw,32px)}
 header{border-top:5px solid #126258}strong,a{color:#09594f}h1,h2,p{margin:0 0 .65em}h1{font-size:clamp(28px,5vw,43px);line-height:1.45}h2{font-size:22px}
@@ -47,6 +52,14 @@ Mit freundlichen Grüßen</pre>
 <p>في تطبيق Briefwerk اختر «السكن» ثم «إبلاغ المؤجر بعيب». أدخل عنوان الشقة وتاريخ ملاحظة العطل، واستخدم الجملة الأولى من الرسالة لوصف المشكلة. راجع الخطاب ووقّعه ثم شاركه بصيغة PDF أو اطبعه.</p>
 <p>التطبيق مجاني للآيفون في متجر ألمانيا. الواجهة متاحة بالعربية والخطاب بالألمانية. لا تنتقل اختياراتك إلى التطبيق تلقائيًا.</p>
 <a class="link" rel="noreferrer" href="https://apps.apple.com/de/app/id6846479613?pt=129131888&amp;ct=brief_heizung_ar_v1&amp;mt=8">تحميل Briefwerk من متجر آبل ↗</a></aside>
+<section id="sharing" aria-labelledby="shareTitle">
+<h2 id="shareTitle">هل تعرف من يحتاج إلى هذا النموذج؟</h2>
+<p>شارك رابط الصفحة فقط. تبقى رسالتك واختياراتك في متصفحك.</p>
+<button id="shareGuide" hidden>مشاركة النموذج</button>
+<button id="copyGuide" hidden>نسخ رابط الصفحة</button>
+<output id="shareResult" role="status"></output>
+<p id="manual" hidden dir="ltr"></p>
+</section>
 <footer>هذا مثال لغوي. لا ترسل هذه الصفحة أي رسالة.　<a href="../ar/">خصوصية التطبيق</a></footer>
 </main>
 <script>
@@ -72,5 +85,29 @@ copy.onclick=async()=>{
  try{await navigator.clipboard.writeText(letter.textContent);result.textContent='تم النسخ. أضف عنوان الشقة واسمك قبل الإرسال.'}
  catch{window.getSelection().selectAllChildren(letter);result.textContent='اختر «نسخ» من القائمة لنسخ النص المحدد.'}
 };
+const guideURL=document.querySelector('link[rel="canonical"]').href;
+const shareResult=el('shareResult'), manual=el('manual');
+el('copyGuide').hidden=false;
+el('copyGuide').onclick=async()=>{
+ manual.hidden=true;
+ try{
+  await navigator.clipboard.writeText(guideURL);
+  shareResult.textContent='تم نسخ رابط الصفحة فقط.';
+ }catch{
+  manual.textContent=guideURL;
+  manual.hidden=false;
+  window.getSelection().selectAllChildren(manual);
+  shareResult.textContent='انسخ الرابط المحدد من القائمة.';
+ }
+};
+if(typeof navigator.share==='function'){
+ el('shareGuide').hidden=false;
+ el('shareGuide').onclick=async()=>{
+  manual.hidden=true;
+  shareResult.textContent='';
+  try{await navigator.share({title:document.title,url:guideURL})}
+  catch(err){if(err.name!=='AbortError')shareResult.textContent='تعذّرت المشاركة. يمكنك نسخ رابط الصفحة بدلًا من ذلك.'}
+ };
+}
 </script>
 </html>
