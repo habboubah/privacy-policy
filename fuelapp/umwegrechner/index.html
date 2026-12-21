@@ -68,6 +68,14 @@ aside h2{max-width:100%} strong{font-size:clamp(2rem,4vw,3.2rem)} .fields label:
 <div class="row">Gewinnschwelle<b id="distance">–</b></div>
 <p id="tip"></p></aside></div>
 <noscript>Bitte aktiviere JavaScript zum Rechnen.</noscript>
+<section class="panel" id="aufgabe" style="margin-bottom:24px">
+<h2>Mathe im Alltag · Welcher Umweg lohnt sich?</h2>
+<p>Eine Tankstelle auf der Route verlangt 1,85 €/l, die andere 1,80 €/l. Dein Auto braucht 6 l auf 100 km. Der Umweg beträgt insgesamt 12 km. Du möchtest 30 Liter tanken.</p>
+<ol><li>Schätze zuerst, ob du Geld sparst.</li><li>Berechne den Preisvorteil und die Kosten für die zusätzlichen 12 km.</li><li>Was ändert sich, wenn du nur 15 Liter tankst? Ab welcher Tankmenge lohnt sich der Umweg?</li></ol>
+<button type="button" id="exercise">Aufgabenwerte in den Rechner übernehmen</button>
+<details><summary>Lösung mit Rechenweg</summary>
+<p>Der Umweg verbraucht 12 × 6 ÷ 100 = 0,72 Liter. Das kostet 0,72 × 1,80 € = 1,296 €. Bei 30 Litern sparst du an der Zapfsäule 30 × 0,05 € = 1,50 €. Nach Abzug bleiben rund 0,20 €.</p>
+<p>Bei 15 Litern beträgt der Vorteil nur 0,75 €. Du zahlst rund 0,55 € mehr. Bei 1,296 ÷ 0,05 = 25,92 Litern gleichen sich die Kosten aus. Erst darüber sparst du Geld. Zeit und Verschleiß bleiben hier unberücksichtigt.</p></details></section>
 <section class="promo"><div><h2>Spritpreise in deiner Nähe vergleichen</h2><p>Mit Tankenblick findest du Tankstellen für E5, E10 und Diesel in Deutschland. Übertrage zwei Preise in den Rechner, um den Umweg zu prüfen.</p></div>
 <div class="links"><a href="https://apps.apple.com/app/apple-store/id6838515880?pt=129131888&amp;ct=tank_umweg_v1&amp;mt=8" rel="noreferrer">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.habboubah.fuelapp&amp;referrer=utm_source%3Dumwegrechner%26utm_campaign%3Dumweg_v1" rel="noreferrer">Google Play ↗</a></div></section>
 <details open><summary>Wie weit darf ich für 5 Cent weniger fahren?</summary><p>Bei 40 Litern sparst du an der Zapfsäule 2 €. Für 8 zusätzliche Kilometer brauchst du bei 7 l/100 km rund 0,56 Liter. Bei 1,749 €/l kostet das etwa 0,98 €. Es bleiben rund 1,02 €. Bei rund 16,3 zusätzlichen Kilometern ist der Preisvorteil aufgebraucht.</p></details>
@@ -100,6 +108,14 @@ function update(){
  el('tip').textContent=limit?'Ab dieser Mehrstrecke ist der Preisvorteil aufgebraucht.':'Der Liter ist am Umweg gleich teuer oder teurer.';
 }
 fields.forEach(f=>f.oninput=()=>{el('mode').textContent='Deine Eingaben · automatisch berechnet';update()});
+el('exercise').onclick=()=>{
+ const exercise=['1,85','1,80','30','6','12'];
+ fields.forEach((f,i)=>f.value=exercise[i]);
+ el('mode').textContent='Übungsaufgabe · Ändere die Tankmenge auf 15 Liter';
+ update();
+ document.querySelector('.grid').scrollIntoView({block:'start'});
+ fields[2].focus({preventScroll:true});
+};
 el('reset').onclick=()=>{fields.forEach(f=>f.value=f.defaultValue);el('mode').textContent='Fiktive Beispielpreise · zum Ändern antippen';update()};
 update();
 </script></body></html>
