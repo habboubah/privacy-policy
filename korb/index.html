@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Einkaufsliste zum Abhaken und Ausdrucken | Einkaufsliste – ganz einfach</title>
+  <meta name="description" content="Kostenlose Einkaufsliste für Supermarkt und Drogerie: Artikel abhaken, eigene Einträge ergänzen, offene Artikel kopieren oder die Vorlage ausdrucken.">
+  <link rel="canonical" href="https://habboubah.github.io/privacy-policy/korb/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Einkaufsliste zum Abhaken und Ausdrucken">
+  <meta property="og:description" content="Eine einfache, kostenlose Einkaufsvorlage für Supermarkt und Drogerie. Direkt im Browser ausprobieren.">
+  <meta property="og:url" content="https://habboubah.github.io/privacy-policy/korb/">
+  <meta name="theme-color" content="#f8f6ee">
+  <style>
+    :root{color-scheme:light;--bg:#f8f6ee;--ink:#172e25;--muted:#526257;--green:#226347;--line:#d7ded2;--paper:#fffefa;--soft:#e6eee0;--accent:#f4d492}
+    *{box-sizing:border-box}[hidden]{display:none!important}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    header,main,footer{width:min(100% - 40px,1020px);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em}
+    .mark{display:grid;place-items:center;width:34px;height:34px;background:var(--green);color:white;border-radius:11px;font-size:23px}
+    nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700}
+    a{color:var(--green);text-underline-offset:3px}
+    h1,h2,h3,p{margin:0}
+    h1{max-width:740px;font:600 clamp(2.35rem,5.5vw,4.2rem)/1.07 Georgia,serif;letter-spacing:-.047em}
+    h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.15;letter-spacing:-.035em}
+    h3{font-size:1.05rem;letter-spacing:-.015em}
+    .hero{padding:42px 0 30px}
+    .hero p{max-width:660px;color:var(--muted);margin:14px 0 20px;font-size:1.04rem}
+    .hero a{font-weight:750}
+    .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .button,button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;padding:10px 16px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid var(--green);background:var(--green);color:#fff}
+    .button.secondary,button.secondary{color:var(--green);background:var(--paper)}
+    button:disabled{opacity:.55;cursor:not-allowed}
+    a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a35416;outline-offset:3px}
+    .list{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,30px);margin:0 0 26px}
+    .list-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+    #count{color:var(--green);font-size:.92rem;font-weight:750}
+    .progress{height:8px;background:var(--soft);border-radius:10px;overflow:hidden;margin-bottom:22px}
+    #bar{width:0;height:100%;background:var(--green);border-radius:10px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    fieldset{margin:0;border:1px solid var(--line);padding:11px 14px 5px;border-radius:16px;min-width:0}
+    legend{padding:0 6px;font-weight:750;color:var(--green)}
+    .item{display:flex;align-items:center;gap:12px;min-height:46px;padding:5px 0;border-bottom:1px solid #ecefe7}
+    .item:last-child{border-bottom:0}
+    label{display:flex;align-items:center;gap:12px;cursor:pointer;min-height:44px;min-width:0;flex:1}
+    label span{overflow-wrap:anywhere}
+    input[type=checkbox]{width:22px;height:22px;accent-color:var(--green);flex:none;margin:0}
+    input:checked+span{color:var(--muted);text-decoration:line-through}
+    #extra{margin:18px 0 0}
+    .remove{padding:5px 9px;min-height:36px;font-size:.82rem;background:transparent;color:var(--muted);border:1px solid var(--line);margin-left:auto}
+    .add{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin:20px 0 16px}
+    .add label{display:block;font-weight:700;flex:1 1 200px}
+    .add input{display:block;width:100%;min-height:44px;margin-top:4px;padding:9px 10px;border:1px solid #8e9f91;border-radius:10px;font:inherit;color:var(--ink);background:white}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .privacy-note{color:var(--muted);font-size:.85rem;margin-top:14px}
+    #feedback{margin-top:8px;font-size:.88rem;color:var(--green)}
+    textarea{width:100%;padding:10px;margin-top:8px;font:inherit;border:1px solid var(--line);border-radius:10px;resize:vertical}
+    .app{background:#153b2d;color:white;border-radius:24px;padding:clamp(22px,4vw,36px);margin-bottom:26px}
+    .app p{max-width:760px;margin:12px 0;color:#e3eae1}
+    .app ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:20px 0}
+    .app li{border:1px solid #638374;border-radius:12px;padding:13px;font-size:.94rem}
+    .app a.button{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+    .app a.button.secondary{background:transparent;color:white;border-color:#a1b9a7}
+    .app a:not(.button){color:white}
+    footer{border-top:1px solid var(--line);padding:22px 0 34px;font-size:.87rem;color:var(--muted)}
+    footer a{display:inline-block;margin:5px 15px 0 0}
+    @media(max-width:650px){header,main,footer{width:min(100% - 28px,1020px)}header{align-items:flex-start;flex-direction:column;padding:17px 0}nav{gap:16px}.hero{padding:28px 0 22px}.grid,.app ul{grid-template-columns:1fr}.actions button{flex:1 1 135px}}
+    @media(max-width:360px){.list{padding:14px}.links .button{width:100%}.add button{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{body{background:white;color:black;font:13pt/1.3 system-ui}header,.hero,.app,footer,.add,.actions,.privacy-note,#feedback,textarea,.progress,.remove,#count,noscript{display:none!important}main{width:100%}.list{padding:0;margin:0;border:0}.grid{grid-template-columns:1fr 1fr}.item,label{min-height:26px}fieldset{break-inside:avoid;border:1px solid #aaa}legend{color:black}input:checked+span{color:black}h2{font-size:18pt}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true">✓</span> Einkaufsliste – ganz einfach</div>
+  <nav aria-label="Seitennavigation"><a href="#vorlage">Vorlage</a><a href="#app">App laden</a><a href="../shopping-list/de/">Datenschutz</a></nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="headline">
+    <h1 id="headline">Deine Einkaufsliste zum Abhaken.</h1>
+    <p>Für den nächsten Supermarkt- oder Drogeriebesuch. Hake ab, was schon im Korb liegt, ergänze eigene Artikel und kopiere oder drucke die Liste kostenlos aus.</p>
+    <div class="links"><a class="button" href="#vorlage">Vorlage ausprobieren</a><a class="button secondary" href="#app">Einkaufsliste als App</a></div>
+  </section>
+  <section id="vorlage" class="list" aria-labelledby="list-title">
+    <div class="list-head"><h2 id="list-title">Einkaufsvorlage</h2><output id="count" aria-live="polite">16 offene Artikel</output></div>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <div class="grid">
+      <fieldset><legend>Obst &amp; Gemüse</legend>
+        <div class="item"><label><input type="checkbox"><span>Äpfel</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Bananen</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Gurken</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Tomaten</span></label></div>
+      </fieldset>
+      <fieldset><legend>Kühlregal</legend>
+        <div class="item"><label><input type="checkbox"><span>Milch</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Joghurt</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Käse</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Eier</span></label></div>
+      </fieldset>
+      <fieldset><legend>Brot &amp; Vorrat</legend>
+        <div class="item"><label><input type="checkbox"><span>Brot</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Nudeln</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Reis</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Haferflocken</span></label></div>
+      </fieldset>
+      <fieldset><legend>Haushalt &amp; Drogerie</legend>
+        <div class="item"><label><input type="checkbox"><span>Toilettenpapier</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Spülmittel</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Zahnpasta</span></label></div>
+        <div class="item"><label><input type="checkbox"><span>Seife</span></label></div>
+      </fieldset>
+    </div>
+    <fieldset id="extra" hidden><legend>Eigene Artikel</legend><div id="custom"></div></fieldset>
+    <form class="add" id="add-form" hidden>
+      <label for="item">Eigener Artikel<input id="item" type="text" maxlength="80" autocomplete="off" placeholder="z. B. 2 Packungen Tee" required></label>
+      <button type="submit">Hinzufügen</button>
+    </form>
+    <div class="actions" id="actions" hidden>
+      <button type="button" id="copy">Offene Artikel kopieren</button>
+      <button type="button" id="print" class="secondary">Drucken</button>
+      <button type="button" id="reset" class="secondary">Häkchen zurücksetzen</button>
+    </div>
+    <p id="feedback" role="status"></p><textarea id="manual" hidden readonly rows="5" aria-label="Offene Artikel zum Kopieren"></textarea>
+    <p class="privacy-note">Deine Änderungen bleiben auf dieser Seite und gehen beim Neuladen verloren. Die Vorlage ist nicht mit der App synchronisiert.</p>
+    <noscript><p>Du kannst die Artikel abhaken und über das Browsermenü ausdrucken. Zum Ergänzen oder Kopieren aktiviere JavaScript.</p></noscript>
+  </section>
+  <section id="app" class="app" aria-labelledby="app-title">
+    <h2 id="app-title">Deine eigenen Listen immer dabei</h2>
+    <p>Mit „Einkaufsliste – ganz einfach“ (Shopping List – Nice &amp; Easy) erstellst du eigene Einkaufszettel für verschiedene Läden. Kostenlos und ohne Anmeldung.</p>
+    <ul><li>Artikel nach Laden und Regal organisieren</li><li>Mengen ergänzen und beim Einkauf abhaken</li><li>Eine Liste als Link teilen, damit andere eine eigene Kopie speichern können</li></ul>
+    <div class="links">
+      <a class="button" href="https://apps.apple.com/app/apple-store/id6829094492?pt=129131888&amp;ct=korb_website_v1&amp;mt=8" rel="noreferrer">Im App Store laden</a>
+      <a class="button secondary" href="https://play.google.com/store/apps/details?id=com.habboubah.korb&amp;referrer=utm_source%3Dkorb_website%26utm_campaign%3Dlanding_v1" rel="noreferrer">Bei Google Play laden</a>
+    </div>
+    <p class="privacy-note">Die App speichert Listen auf deinem Gerät. Informationen zu optionalen Nutzungsstatistiken findest du in der <a href="../shopping-list/de/">Datenschutzerklärung</a>.</p>
+  </section>
+</main>
+<footer>Entwickelt von Ahmad Habboubah.<br><a href="../shopping-list/de/">Datenschutz und Kontakt · Deutsch</a><a href="../shopping-list/">Privacy policy · English</a><a href="../shopping-list/ar/" lang="ar">العربية</a><a href="../">Weitere kostenlose Werkzeuge</a></footer>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const list=byId('vorlage'), count=byId('count'), bar=byId('bar'), copy=byId('copy'), feedback=byId('feedback'), manual=byId('manual'), custom=byId('custom'), extra=byId('extra'), input=byId('item');
+const boxes=()=>Array.from(list.querySelectorAll('input[type="checkbox"]'));
+function refresh(){
+  const all=boxes(), done=all.filter(b=>b.checked).length, open=all.length-done;
+  count.textContent=open===0?'Alles erledigt!':open+' '+(open===1?'offener Artikel':'offene Artikel');
+  bar.style.width=(all.length?100*done/all.length:0)+'%';
+  copy.disabled=open===0;
+  extra.hidden=custom.childElementCount===0;
+  feedback.textContent=''; manual.hidden=true; manual.value='';
+}
+list.addEventListener('change',e=>{if(e.target.matches('input[type="checkbox"]'))refresh()});
+byId('add-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const text=input.value.trim();if(!text)return;
+  const row=document.createElement('div'), label=document.createElement('label'), box=document.createElement('input'), span=document.createElement('span'), remove=document.createElement('button');
+  row.className='item';box.type='checkbox';span.textContent=text;label.append(box,span);
+  remove.type='button';remove.className='remove';remove.textContent='Entfernen';remove.setAttribute('aria-label',text+' entfernen');
+  remove.addEventListener('click',()=>{row.remove();refresh();input.focus()});
+  row.append(label,remove);custom.append(row);input.value='';refresh();input.focus();
+});
+function openText(){
+  const groups=[];
+  for(const field of list.querySelectorAll('fieldset')){
+    const names=Array.from(field.querySelectorAll('input[type="checkbox"]:not(:checked)')).map(b=>b.nextElementSibling.textContent);
+    if(names.length)groups.push(field.querySelector('legend').textContent+'\n'+names.map(x=>'□ '+x).join('\n'));
+  }
+  return groups.length?'Einkaufsliste\n\n'+groups.join('\n\n'):'';
+}
+copy.addEventListener('click',async()=>{
+  const text=openText();if(!text)return;
+  try{await navigator.clipboard.writeText(text);if(openText()===text)feedback.textContent='Offene Artikel kopiert.'}
+  catch{if(openText()!==text)return;manual.hidden=false;manual.value=text;manual.focus();manual.select();feedback.textContent='Markierten Text kopieren.'}
+});
+byId('reset').addEventListener('click',()=>{for(const box of boxes())box.checked=false;refresh()});
+byId('print').addEventListener('click',()=>window.print());
+byId('add-form').hidden=false;byId('actions').hidden=false;refresh();
+</script>
+</body>
+</html>
