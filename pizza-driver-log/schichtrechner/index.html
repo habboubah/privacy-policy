@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdienst als Lieferfahrer berechnen | Fahrtwerk Schichtrechner</title>
+<meta name="description" content="Wie viel verdienst du pro Stunde mit Trinkgeld und nach Fahrtkosten? Kostenloser Schichtrechner für Lieferfahrer und Kuriere. Ohne Anmeldung.">
+<link rel="canonical" href="https://habboubah.github.io/privacy-policy/pizza-driver-log/schichtrechner/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ee;color:#192f2a;font:17px/1.5 system-ui,sans-serif}
+main{width:min(1030px,92%);margin:auto;padding:28px 0 56px}
+header,.row,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c9cfc5;padding-bottom:20px;font-size:.92rem}
+.brand{font-size:1.28rem;font-weight:850;letter-spacing:-.05em;gap:8px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.09;letter-spacing:-.05em;margin:36px 0 12px}
+h2{font-size:1.28rem;letter-spacing:-.03em}
+.grid,.fields{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;margin:26px 0}
+.panel,aside{border-radius:22px;padding:clamp(18px,3vw,32px)}
+.panel{background:white;border:1px solid #dcded5}
+.fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin:18px 0}
+label{display:flex;flex-direction:column;justify-content:space-between}label,button,small{font-size:.9rem;font-weight:600}
+input{display:block;width:100%;margin-top:5px;border:1px solid #abb8b2;border-radius:10px;color:inherit;background:#fcfcf9;padding:10px;font:600 1.15rem system-ui}
+input[aria-invalid=true]{border:2px solid #b73217}
+:focus-visible{outline:3px solid #df7715;outline-offset:3px}
+button{color:#196043;cursor:pointer;background:none;padding:6px 0;border:none;text-decoration:underline;text-underline-offset:4px}
+small,.hint{color:#54665e;font-weight:450;font-size:.9rem}
+aside{background:#123d34;color:white;position:relative;overflow:hidden}
+strong,aside b{overflow-wrap:anywhere}aside svg{position:absolute;right:0;top:0;width:33%;pointer-events:none}
+strong{display:block;font-size:clamp(2.7rem,6vw,4rem);line-height:1.2;color:#deff81;letter-spacing:-.04em;margin:8px 0}
+aside .row{padding:10px 0;border-top:1px solid #ffffff36;font-size:1rem}
+aside p{font-size:.9rem;color:#c5ded5;margin:6px 0 20px}
+.promo{background:#e2edda;border-radius:18px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.promo div:first-child{max-width:530px}
+.promo p{font-size:1rem;margin-top:6px}
+.links a{background:#153c34;color:white;padding:12px 18px;font-size:.96rem;font-weight:650;border-radius:50px;text-decoration:none}
+.links a:hover{background:#246050}
+details{border-bottom:1px solid #c9cfc5;padding:18px 0}
+summary{font-weight:700;cursor:pointer}
+details p{max-width:75ch;margin-top:10px}
+#error{color:#a12908}
+@media(max-width:780px){.grid{grid-template-columns:1fr}aside{padding:20px}main{padding-top:16px}h1{margin-top:22px}.fields{gap:12px}.panel{padding:16px}.promo{padding:16px}.links{gap:8px}.links a{padding:11px 13px}label{font-size:.84rem}}
+@media(max-width:390px){label{display:flex;flex-direction:column;justify-content:space-between}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#123d34"/><path d="M6 24 13 10H30L27 15H17L16 18H24L21 23H13L11 27Z" fill="#deff81"/></svg>Fahrtwerk</div>Schichtrechner</header>
+<h1>Was bleibt dir pro Stunde?</h1>
+<p>Berechne deinen Verdienst als Lieferfahrer mit Trinkgeld und Fahrtkosten.</p>
+<div class="grid">
+<section class="panel">
+<div class="row"><h2>Deine Schicht</h2><button id="reset">Beispiel laden</button></div>
+<p class="hint" id="mode">Beispielwerte · zum Ändern antippen</p>
+<div class="fields">
+<label>Arbeitszeit (Std.)<input inputmode="decimal" value="4" maxlength="8"></label>
+<label>Stundenlohn (€)<input inputmode="decimal" value="15" maxlength="8"></label>
+<label>Trinkgeld (€)<input inputmode="decimal" value="12" maxlength="8"></label>
+<label>Weitere Einnahmen (€)<input inputmode="decimal" value="0" maxlength="8"></label>
+<label>Strecke (km)<input inputmode="decimal" value="40" maxlength="8"></label>
+<label>Kosten pro km (€)<input inputmode="decimal" value="0,25" maxlength="8"></label>
+</div>
+<p id="error" role="alert"></p>
+<small>30 Minuten = 0,5 Stunden. Ohne Stundenlohn? Gib 0 ein und trage deine Liefervergütung unter „Weitere Einnahmen“ ein.</small>
+</section>
+<aside aria-live="polite" aria-atomic="true">
+<svg viewBox="0 0 160 110" fill="none" aria-hidden="true"><path d="M145 -5V19Q145 43 118 43H60Q30 43 30 74V83" stroke="#90b5a4" stroke-width="3" stroke-dasharray="6 6"/><circle cx="30" cy="85" r="8" stroke="#deff81" stroke-width="4"/></svg>
+<h2>Pro Stunde</h2>
+<strong id="rate">–</strong>
+<p>Nach Fahrtkosten, vor Steuern und Abgaben</p>
+<div class="row">Lohn für die Schicht<b id="pay"></b></div>
+<div class="row">Trinkgeld und Extras<b id="extra"></b></div>
+<div class="row">Fahrtkosten<b id="cost"></b></div>
+<div class="row">Für die ganze Schicht<b id="total"></b></div>
+</aside>
+</div>
+<noscript>Bitte aktiviere JavaScript für die Berechnung.</noscript>
+<section class="promo"><div><h2>Schichten mit Fahrtwerk festhalten</h2><p>Erfasse Lieferungen, Trinkgeld und Kilometer unterwegs und prüfe am Schichtende deine Bargeldabrechnung.</p></div>
+<div class="links"><a href="https://apps.apple.com/app/apple-store/id6788174720?pt=129131888&amp;ct=fahrt_schicht_v1&amp;mt=8" rel="noreferrer">App Store ↗</a>
+<a href="https://play.google.com/store/apps/details?id=com.pizzadriver.log&amp;referrer=utm_source%3Dschichtrechner%26utm_campaign%3Dschicht_v1" rel="noreferrer">Google Play ↗</a></div></section>
+<details open><summary>Wie berechnet sich der Stundenverdienst?</summary>
+<p>Bei vier Stunden zu je 15 € verdienst du 60 €. Mit 12 € Trinkgeld kommst du auf 72 €. Für 40 km zu je 0,25 € ziehst du 10 € ab. Die übrigen 62 € geteilt durch vier Stunden ergeben 15,50 € pro Stunde.</p>
+<p>Zähle nur Einnahmen, die du behältst. Der Bestellwert, den du für das Restaurant kassierst, gehört nicht dazu.</p></details>
+<details><summary>Was trage ich bei den Fahrtkosten ein?</summary><p>Nutze deine eigene Schätzung für Kraftstoff oder Strom, Wartung und Verschleiß. Der Beispielwert ist frei gewählt. Übernimmt der Betrieb alle Fahrtkosten, trage 0 ein. Wenn du eine Kilometererstattung als Einnahme erfasst, ziehe die vollen Kosten ab.</p></details>
+<details><summary>Wo bleiben meine Eingaben?</summary><p>Der Rechner verarbeitet deine Zahlen nur in diesem Browser. Er sendet sie weder an Fahrtwerk noch an die App-Stores.</p></details>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+const fields=Array.from(document.querySelectorAll('input'));
+const euro=new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'});
+function calculate(values){
+  const [hours,wage,tips,other,km,unit]=values;
+  const pay=Math.round(hours*wage/100),extra=tips+other,cost=Math.round(km*unit/100);
+  const total=pay+extra-cost;
+  return {pay,extra,cost:cost?-cost:0,total,rate:Math.sign(total)*Math.round(Math.abs(total)*100/hours)};
+}
+function update(){
+  const values=fields.map((field,i)=>{
+    const raw=field.value.trim();
+    const cents=/^\d{1,5}([.,]\d{1,2})?$/.test(raw)?Math.round(Number(raw.replace(',','.'))*100):NaN;
+    const valid=Number.isFinite(cents)&&(i!==0||(cents>0&&cents<=2400));
+    field.setAttribute('aria-invalid',String(!valid));
+    return valid?cents:NaN;
+  });
+  const bad=values.findIndex(Number.isNaN);
+  byId('error').textContent=bad===0?'Gib eine Arbeitszeit über 0 bis 24 Stunden ein.':bad>0?'Bitte alle Felder ausfüllen. Nutze positive Zahlen oder 0 mit bis zu fünf Vor- und zwei Nachkommastellen.':'';
+  const result=bad<0?calculate(values):null;
+  for(const key of ['rate','pay','extra','cost','total'])byId(key).textContent=result?euro.format(result[key]/100):'–';
+}
+fields.forEach(field=>field.addEventListener('input',()=>{
+  byId('mode').textContent='Deine Eingaben · automatisch berechnet';
+  update();
+}));
+byId('reset').onclick=()=>{
+  fields.forEach(field=>field.value=field.defaultValue);
+  byId('mode').textContent='Beispielwerte · zum Ändern antippen';
+  update();
+};
+update();
+</script>
+</body>
+</html>
