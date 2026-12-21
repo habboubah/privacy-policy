@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>KeePass auf dem iPhone ausprobieren – Testdatenbank mit KeeHaven</title>
+<meta name="description" content="Eine KDBX-Testdatenbank mit KeeHaven anlegen, einen fiktiven Eintrag speichern und wiederfinden. Anleitung mit Checkliste für das iPhone.">
+<link rel="canonical" href="https://habboubah.github.io/privacy-policy/password-app/testdatenbank/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#122f40;background:#f2f6f7;font:17px/1.53 system-ui,sans-serif}
+main{width:min(92%,975px);margin:auto;padding:26px 0}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c8d8dc;padding-bottom:18px;font-size:.95rem}
+header b{font-size:1.3rem;letter-spacing:-.04em}
+h1,h2,p{margin:0 0 14px}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.07;letter-spacing:-.045em;max-width:23ch;margin-top:35px}
+h2{font-size:1.18rem;line-height:1.3}
+p{max-width:68ch}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:start;margin:28px 0}
+section,aside{border-radius:20px;padding:24px;background:white}
+aside{background:#12384b;color:white;overflow-wrap:anywhere}
+aside h2,dt{color:#97eece}
+dt{font-size:.92rem;margin-top:16px}
+dd{margin:0;font-weight:650;font-size:1.13rem}
+dl{border-block:1px solid #ffffff44;padding-bottom:18px;margin:20px 0}
+label{display:flex;align-items:flex-start;gap:12px;cursor:pointer;padding:18px 0;border-bottom:1px solid #dfe7ea}
+label b{display:block;margin-bottom:4px}
+input{flex:none;width:22px;height:22px;margin:2px 0;accent-color:#086b60}
+progress{width:100%;height:12px;accent-color:#086b60}
+button{color:#085a56;background:none;border:0;text-decoration:underline;font:inherit;cursor:pointer;padding:8px 0}
+a{color:inherit}
+.cta{display:block;background:#97eece;color:#102f3c;text-align:center;padding:13px;border-radius:12px;font-weight:720;text-decoration:none}
+small,footer,.row{font-size:.91rem}
+:focus-visible{outline:3px solid #e89130;outline-offset:3px}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:14px}aside{grid-row:1}section,aside{padding:18px}h1{margin-top:22px}}
+</style>
+</head>
+<body><main>
+<header><b>KeeHaven</b>Übung für das iPhone</header>
+<h1>KeePass mit Testdaten ausprobieren</h1>
+<p>Wie findest du einen gespeicherten Login wieder? Probiere es mit einer eigenen Übungsdatei in KeeHaven aus. Deine bisherige Datenbank bleibt dabei geschlossen.</p>
+<p><strong>Diese Webseite fragt keine Passwörter ab.</strong> Alle Schritte mit Zugangsdaten führst du direkt in der App aus. Hier kannst du sie abhaken.</p>
+<div class="grid">
+<section>
+<h2>Deine erste KDBX-Datei</h2>
+<progress max="4" value="0" aria-label="Erledigte Schritte"></progress>
+<label><input type="checkbox"><span><b>1. Neue Datenbank erstellen</b>Wähle in KeeHaven „Neue Datenbank erstellen“. Gib ihr einen eindeutigen Namen wie „Übung Kino“. Wähle ein eigenes Master-Passwort nur für diesen Test und merke es dir für Schritt 4. Speichere die neue Datei separat. Überschreibe keine vorhandene Datei.</span></label>
+<label><input type="checkbox"><span><b>2. Einen Login anlegen</b>Wähle „Neuer Eintrag“. Übernimm den Titel und den Benutzernamen aus der Beispielkarte. Erzeuge für den erfundenen Login ein Passwort mit dem Passwort-Generator und tippe auf „Speichern“.</span></label>
+<label><input type="checkbox"><span><b>3. Eintrag wiederfinden</b>Suche nach „Kino“. Öffne den Treffer und vergleiche den Benutzernamen mit der Beispielkarte.</span></label>
+<label><input type="checkbox"><span><b>4. Sperren und wieder öffnen</b>Wähle „Datenbank sperren“. Entsperre deine Übungsdatei mit dem zugehörigen Master-Passwort und prüfe, ob du den Kinoeintrag wiederfindest.</span></label>
+<div class="row"><output aria-live="polite">0 von 4 erledigt</output><button type="button">Häkchen zurücksetzen</button></div>
+<small>Die Häkchen gelten nur für diese Seite. Sie ändern nichts in KeeHaven.</small>
+</section>
+<aside><h2>Beispielkarte</h2>
+<p>Ein erfundenes Kino und ein fiktiver Login zum Üben.</p>
+<dl><dt>Name der Datenbank</dt><dd>Übung Kino</dd><dt>Titel des Eintrags</dt><dd>Kino am Mond</dd><dt>Benutzername</dt><dd>mika@example.com</dd></dl>
+<p>Das Master-Passwort öffnet die Datei. Das Passwort im Eintrag gehört zum Beispielkonto.</p>
+<a class="cta" href="https://apps.apple.com/app/apple-store/id6844792116?pt=129131888&amp;ct=kee_demo_v1&amp;mt=8" rel="noreferrer">KeeHaven im App Store ↗</a></aside>
+</div>
+<footer><a href="../">Datenschutz der App und Kontakt</a></footer>
+</main>
+<script>
+const boxes=Array.from(document.querySelectorAll('input'));
+function refresh(){
+ const count=boxes.filter(box=>box.checked).length;
+ document.querySelector('progress').value=count;
+ document.querySelector('output').textContent=count===4?'4 von 4 erledigt · Übung abgeschlossen':count+' von 4 erledigt';
+}
+boxes.forEach(box=>box.onchange=refresh);
+document.querySelector('button').onclick=()=>{boxes.forEach(box=>box.checked=false);refresh()};
+refresh();
+</script></body></html>
