@@ -28,6 +28,7 @@
 
 <h2>What goes to our price server</h2>
 <p>For the search and the details: your location or the place you chose, rounded to about 1 km, with radius and fuel; a station's id when you open it or save it as a favourite; for a favourite with a price alert, the app also loads its prices in the background now and then, with the station ids only (never the alert price); when you send a report, the station id, the problem and an optional corrected price.</p>
+<p>To answer faster, the server keeps the prices for an area, together with its rounded point, for up to 24 hours. This copy is not linked to you. To get fresh prices, the server sends the rounded point and the radius to Tankerkönig.</p>
 <p>Our server code keeps no logs of these requests. The server runs on Cloudflare, which processes the IP address of each request in order to deliver it, under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>.</p>
 
 <h2>What goes to the map provider</h2>
@@ -56,13 +57,13 @@
 <p>Your device's operating system and the App Store or Google Play may collect standard installation and diagnostic information under their own privacy policies, which are outside this app's control: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
 
 <h2>Data deletion</h2>
-<p>Everything the app keeps is on your phone. Uninstalling the app deletes it. There is nothing stored elsewhere to delete.</p>
+<p>Everything the app keeps is on your phone. Uninstalling the app deletes it. The server's copy described above is not linked to you and is gone after 24 hours at most.</p>
 
 <h2>Children's privacy</h2>
 <p>The app does not knowingly collect personal information from anyone, including children under 13.</p>
 
 <h2>Changes to this policy</h2>
-<p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page. This policy is effective as of 2026-11-24 and was last updated on 2026-11-26 (update check; the home-screen widget was removed).</p>
+<p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page. This policy is effective as of 2026-11-24 and was last updated on 2026-12-22 (how long the price server keeps a rounded point).</p>
 
 <h2>Contact</h2>
 <p>Responsible for this app: Ahmad Habboubah. If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
