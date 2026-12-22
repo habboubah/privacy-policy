@@ -23,8 +23,15 @@
 <h2>Account</h2>
 <p>The app has no account and no sign-in. Nothing is synced to a cloud.</p>
 
-<h2>No tracking</h2>
-<p>No advertising, no analytics, no tracking and no crash reporting. There is no advertising id.</p>
+<h2>No advertising</h2>
+<p>No advertising, no tracking across other apps or websites, no profiles and no crash reporting. The app uses no advertising ID. Usage statistics are off until you allow them (next section).</p>
+
+<h2>Usage statistics (Google Analytics)</h2>
+<p>From version 0.1.7 the app can send usage statistics, so that I can see which parts of it are used and improve them. They are off by default. The app asks you once ("Your privacy"); only if you tap "Allow", or turn them on in the app under Menu → Privacy choices, does it use Google Analytics for Firebase. If you don't allow it, every feature works the same.</p>
+<p>What is sent: which screens you open and how long you use the app; a few actions (fuel changed, favourite added, price alert set, fill-up added, directions opened, language or appearance changed), with at most the fuel type, the map app, the language or the appearance; a random analytics ID made for this installation of the app; the app version, the device model, the operating system and its language; and the approximate region, which Google derives from your IP address.</p>
+<p>What is never sent to Google Analytics: your name, your phone's location, the places you search, the stations you open, your favourites, prices, alert prices, your fuel log and the advertising ID.</p>
+<p>Recipient: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as a processor on my behalf. Google LLC in the USA may also process the data; Google is certified under the EU-U.S. Data Privacy Framework. The data is not used for advertising. It is kept for 2 months and then deleted.</p>
+<p>Legal basis: your consent (Art. 6(1)(a) GDPR and § 25(1) TDDDG). You can withdraw it at any time under Menu → Privacy choices: the app stops sending at once and deletes its analytics ID on your phone. This does not affect what was sent before.</p>
 
 <h2>What goes to our price server</h2>
 <p>For the search and the details: your location or the place you chose, rounded to about 1 km, with radius and fuel; a station's id when you open it or save it as a favourite; for a favourite with a price alert, the app also loads its prices in the background now and then, with the station ids only (never the alert price); when you send a report, the station id, the problem and an optional corrected price.</p>
@@ -58,12 +65,16 @@
 
 <h2>Data deletion</h2>
 <p>Everything the app keeps is on your phone. Uninstalling the app deletes it. The price server stores nothing about you.</p>
+<p>Usage statistics, if you allowed them, are deleted after 2 months. Turning them off deletes the analytics ID on your phone, so what was sent before can no longer be connected to the app on your phone.</p>
+
+<h2>Your rights</h2>
+<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and to complain to a data protection supervisory authority, for example the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit).</p>
 
 <h2>Children's privacy</h2>
-<p>The app does not knowingly collect personal information from anyone, including children under 13.</p>
+<p>The app is not directed at children and does not knowingly collect personal information from children under 13.</p>
 
 <h2>Changes to this policy</h2>
-<p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page. This policy is effective as of 2026-11-24 and was last updated on 2026-12-22 (the price server does not keep the rounded point).</p>
+<p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page. This policy is effective as of 2026-11-24 and was last updated on 2026-12-22 (optional usage statistics with Google Analytics, from version 0.1.7; the price server does not keep the rounded point).</p>
 
 <h2>Contact</h2>
 <p>Responsible for this app: Ahmad Habboubah. If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
