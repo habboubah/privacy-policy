@@ -2,9 +2,11 @@
 
 Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its own folder, with `/de/` for the German translation.
 
-- [Pizza Driver Log](https://github.com/habboubah/pizza-driver-log)
+- Fahrtwerk (code name pizza-driver-log)
   - English: https://habboubah.github.io/privacy-policy/pizza-driver-log/
   - Deutsch: https://habboubah.github.io/privacy-policy/pizza-driver-log/de/
+  - العربية: https://habboubah.github.io/privacy-policy/pizza-driver-log/ar/
+  - Support: https://habboubah.github.io/privacy-policy/pizza-driver-log/support/
 - [Spartopf – Haushaltsbuch](https://github.com/habboubah/budget-app)
   - English: https://habboubah.github.io/privacy-policy/spartopf/
   - Deutsch: https://habboubah.github.io/privacy-policy/spartopf/de/
@@ -15,6 +17,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
 - Bildklar KI: Foto Reiniger / Bildklar AI: Photo Cleaner (code name bildklar)
   - English: https://habboubah.github.io/privacy-policy/bildklar/
   - Deutsch: https://habboubah.github.io/privacy-policy/bildklar/de/
+  - العربية: https://habboubah.github.io/privacy-policy/bildklar/ar/
 - Tankenblick (code name fuelapp)
   - English: https://habboubah.github.io/privacy-policy/fuelapp/
   - Deutsch: https://habboubah.github.io/privacy-policy/fuelapp/de/
@@ -22,6 +25,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
 - Mdheft AI: Notes & Markdown / Mdheft KI: Notizen & Markdown (code name markdown-app)
   - English: https://habboubah.github.io/privacy-policy/markdown-app/
   - Deutsch: https://habboubah.github.io/privacy-policy/markdown-app/de/
+  - العربية: https://habboubah.github.io/privacy-policy/markdown-app/ar/
 - ImageScan PDF (code name pdf-scanner)
   - English: https://habboubah.github.io/privacy-policy/imagescan-pdf/
   - Deutsch: https://habboubah.github.io/privacy-policy/imagescan-pdf/de/
@@ -29,6 +33,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
 - KeeHaven, KeePass password manager (code name password-app)
   - English: https://habboubah.github.io/privacy-policy/password-app/
   - Deutsch: https://habboubah.github.io/privacy-policy/password-app/de/
+  - العربية: https://habboubah.github.io/privacy-policy/password-app/ar/
   - Terms: https://habboubah.github.io/privacy-policy/password-app/terms/
   - Nutzungsbedingungen: https://habboubah.github.io/privacy-policy/password-app/de/terms/
   - Support: https://habboubah.github.io/privacy-policy/password-app/support/ (+ /de/, /ar/)
@@ -40,6 +45,7 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - https://habboubah.github.io/privacy-policy/storage-analyser/
   - Deutsch: https://habboubah.github.io/privacy-policy/storage-analyser/#de
   - العربية: https://habboubah.github.io/privacy-policy/storage-analyser/#ar
+  - Support: https://habboubah.github.io/privacy-policy/storage-analyser/support/
 - U-Kalender, U-Heft check-ups and vaccinations (German, English and Arabic on one page; German first)
   - Privacy: https://habboubah.github.io/privacy-policy/u-kalender/
   - Support: https://habboubah.github.io/privacy-policy/u-kalender/support/
