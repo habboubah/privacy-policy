@@ -36,13 +36,14 @@
 <h2>What goes to our price server</h2>
 <p>For the search and the details: your location or the place you chose, rounded to about 1 km, with radius and fuel; a station's id when you open it or save it as a favourite; for a favourite with a price alert, the app also loads its prices in the background now and then, with the station ids only (never the alert price); when you send a report, the station id, the problem and an optional corrected price.</p>
 <p>The server uses the rounded point only in memory, to answer that one request. It does not store it and does not pass it on. To answer faster, the server keeps the public prices of fixed map squares for up to 24 hours. A square is about 11 km wide, or about 2 km for searches over 17 km. This copy holds nothing about you. To get fresh prices, the server sends only the centre of the square to Tankerkönig.</p>
+<p>For a station's details and for the prices of favourites, the server sends the ids of those stations to Tankerkönig. When you send a report, the server passes it on to Tankerkönig: the station id, the problem and, if you entered one, the corrected price. These requests come from our server, so Tankerkönig does not get your IP address, your location or anything else about you.</p>
 <p>Our server code keeps no logs of these requests. The server runs on Cloudflare, which processes the IP address of each request in order to deliver it, under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>.</p>
 
 <h2>What goes to the map provider</h2>
 <p>For the map the app loads map data from the map provider (OpenFreeMap; MapTiler in a build with a MapTiler key). Only the map area is sent, with the IP address as with any request. Map data © OpenStreetMap contributors.</p>
 
 <h2>What stays only on your phone</h2>
-<p>Favourites, settings, a place you chose (name, postcode and a rounded point; searching for a place sends nothing), price history, the opening hours of stations you opened, the fuel log and when the app first ran on this phone (date and version). The app sends none of this anywhere. If your phone's own backup (Google's backup or iCloud Backup) is on, it may be included in it, under your own account; you can turn that off in the phone's settings. The last prices you saw, kept for offline use, are stored on the phone only as well.</p>
+<p>Favourites, settings, a place you chose (name, postcode and a rounded point; searching for a place sends nothing), price history, the opening hours of stations you opened, the fuel log and when the app first ran on this phone (date and version). These lists are kept only on your phone. To get prices, the app sends our price server only the station ids and the rounded point, as described above; the rest it sends nowhere. If your phone's own backup (Google's backup or iCloud Backup) is on, it may be included in it, under your own account; you can turn that off in the phone's settings. The last prices you saw, kept for offline use, are stored on the phone only as well.</p>
 <p>Price alerts stay on the phone too: the alert price, the last-checked time and when an alert fired. The check and the notification run on the phone, and nothing about alerts is sent.</p>
 
 <h2>Updates</h2>
@@ -74,7 +75,7 @@
 <p>The app is not directed at children and does not knowingly collect personal information from children under 13.</p>
 
 <h2>Changes to this policy</h2>
-<p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page. This policy is effective as of 2026-11-24 and was last updated on 2026-12-22 (optional usage statistics with Google Analytics, from version 0.1.7; the price server does not keep the rounded point).</p>
+<p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page. This policy is effective as of 2026-11-24 and was last updated on 2026-12-22 (optional usage statistics with Google Analytics, from version 0.1.7; the price server does not keep the rounded point; what goes to Tankerkönig).</p>
 
 <h2>Contact</h2>
 <p>Responsible for this app: Ahmad Habboubah. If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
