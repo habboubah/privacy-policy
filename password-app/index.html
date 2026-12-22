@@ -25,11 +25,13 @@
 <h2>Network</h2>
 <p>The app works fully offline and makes no network requests of its own: no update checks, no analytics. It goes online only for these two features, and only after you use them:</p>
 <ul>
-<li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, or type a website into an entry that has no icon of its own, the app downloads that icon directly from the entry's website. No cookies or referrer are sent, and nothing else about the entry leaves your device.</li>
+<li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, or type a website into an entry that has no icon of its own, the app downloads that icon from the entry's website, or from the server that website names for its icon. Like any website you visit, that server sees your IP address. No referrer is sent. Up to version 1.0.3, a cookie set by the website can stay in the app's storage until you remove the app; later versions delete it right away, and nothing else about the entry leaves your device.</li>
 <li><strong>Breach check:</strong> "Check a password" and "Check for data breaches" send only the first 5 characters of a SHA-1 hash of the password to Have I Been Pwned (api.pwnedpasswords.com). The password itself and the rest of the hash never leave your device, and the check happens on your device.</li>
 </ul>
 <p>As with any web request, the website and Have I Been Pwned see your IP address.</p>
 <p>Links, such as to this page, open in your browser only when you tap them.</p>
+<h2>Keeping and deleting</h2>
+<p>We hold nothing to delete. “Reset app” in the app puts all settings back and empties the list of databases. Removing the app also deletes the databases and backups kept inside the app. Your own .kdbx files and copies you saved elsewhere stay where you put them until you delete them there.</p>
 <h2>Children</h2>
 <p>The app collects no data from anyone, including children.</p>
 <h2>Contact</h2>

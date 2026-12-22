@@ -25,11 +25,13 @@
 <h2>Netzwerk</h2>
 <p>Die App funktioniert vollständig offline und stellt von sich aus keine Netzwerkanfragen: keine Update-Prüfung, keine Analyse. Online geht sie nur für diese zwei Funktionen und erst, wenn du sie nutzt:</p>
 <ul>
-<li><strong>Website-Symbol:</strong> Wählst du für einen Eintrag das Symbol der Website oder trägst du bei einem Eintrag ohne eigenes Symbol eine Website ein, lädt die App dieses Symbol direkt von der Website des Eintrags. Dabei werden keine Cookies und kein Referrer gesendet, und sonst verlässt nichts vom Eintrag dein Gerät.</li>
+<li><strong>Website-Symbol:</strong> Wählst du für einen Eintrag das Symbol der Website oder trägst du bei einem Eintrag ohne eigenes Symbol eine Website ein, lädt die App dieses Symbol von der Website des Eintrags oder von dem Server, den diese Website für ihr Symbol nennt. Wie bei jeder Website, die du besuchst, sieht dieser Server deine IP-Adresse. Es wird kein Referrer gesendet. Bis Version 1.0.3 kann ein Cookie, das die Website setzt, im Speicher der App bleiben, bis du die App entfernst; spätere Versionen löschen es sofort. Ansonsten verlässt nichts vom Eintrag dein Gerät.</li>
 <li><strong>Datenleck-Prüfung:</strong> „Passwort prüfen“ und die Prüfung im Eintrag senden nur die ersten 5 Zeichen eines SHA-1-Hashs des Passworts an Have I Been Pwned (api.pwnedpasswords.com). Das Passwort selbst und der Rest des Hashs verlassen dein Gerät nie; der Abgleich passiert auf dem Gerät.</li>
 </ul>
 <p>Wie bei jeder Anfrage im Web sehen die Website und Have I Been Pwned dabei deine IP-Adresse.</p>
 <p>Links, etwa zu dieser Seite, öffnen sich erst beim Antippen in deinem Browser.</p>
+<h2>Aufbewahren und löschen</h2>
+<p>Wir haben nichts, was wir löschen müssten. „App zurücksetzen“ in der App setzt alle Einstellungen zurück und leert die Liste der Datenbanken. Entfernst du die App, werden auch die Datenbanken und Sicherungen gelöscht, die in der App liegen. Deine eigenen .kdbx-Dateien und Kopien, die du woanders gespeichert hast, bleiben dort, bis du sie dort löschst.</p>
 <h2>Kinder</h2>
 <p>Die App erhebt von niemandem Daten, auch nicht von Kindern.</p>
 <h2>Kontakt</h2>
