@@ -28,7 +28,8 @@
 <p>Ahmad Habboubah built “ImageScan PDF”, a document scanner for iPhone and Android phones: scan paper with the camera or pick photos, fix the pages and make one PDF to share, save or print. This page explains how the app handles information.</p>
 
 <h2>Summary</h2>
-<p>The developer collects no data. ImageScan PDF has no account, no server, no ads, no analytics and no tracking. Your scans, photos, PDFs and signatures stay on your phone, and everything the app does with them, text recognition, translation and read aloud included, runs on your phone. The developer receives nothing and has no way to see any of it. On its own, the app only goes online for a short check for a newer version, which sends nothing about you or your documents. On Android, Google components built into the app also send Google technical usage data, and Translate downloads a language from Google only after you agree (see below).</p>
+<p>ImageScan PDF has no account, no server of its own, no ads and no tracking across apps or websites. Your scans, photos, PDFs and signatures stay on your phone, and everything the app does with them, text recognition, translation and read aloud included, runs on your phone. The developer has no way to see any of it. On its own, the app only goes online for a short check for a newer version, which sends nothing about you or your documents. On Android, Google components built into the app also send Google technical usage data, and Translate downloads a language from Google only after you agree (see below).</p>
+<p>Usage statistics are off until you agree. The app (from version 0.1.5) asks you once, and you can change your answer at any time in Menu › Privacy choices. Only with your yes does the app send usage statistics to Google Analytics, as described under “Usage Statistics”. Versions before 0.1.5 contain no usage statistics.</p>
 
 <h2>Your Scans, Photos and PDFs</h2>
 <p>Pages you scan, photos you pick and PDFs you make or open are stored only in the app's own storage on your phone. The app never uploads them and never sends them to a server. They leave the app only when you share, save, print or export them yourself, to the place you choose in your phone's own share sheet, Files or print dialog. The PDFs the app makes carry no watermark and no hidden app text. Markup, filled-in forms, tags and the text used for search are made and kept on your phone too.</p>
@@ -53,10 +54,21 @@
 <h2>Signatures and App Lock</h2>
 <p>A signature you draw is kept only on your phone, so you can place it again. If you turn on the app lock, the PIN is stored on your phone only as a salted hash, never as the PIN itself. You can also open the lock with Face ID, Touch ID or your fingerprint. Your phone does this check itself: the app only learns whether it succeeded and never sees your face or fingerprint data, and the PIN always stays as the other way in. A password you use to protect a PDF is never stored.</p>
 
+<h2>Usage Statistics (Google Analytics)</h2>
+<p>Off by default. Only when you answer the app's question with “Allow”, or turn on Usage statistics in Menu › Privacy choices, does the app use Google Analytics for Firebase, to see which parts of the app are used and to improve it. If you don't agree, every feature works the same.</p>
+<ul>
+<li><strong>What is sent:</strong> which of the app's screens you open; a few events (that pages were added from the camera or from photos, that a PDF was saved, shared or printed, which tool was used, such as signing or merging, and a change of language or design), with page counts only as ranges such as “2–5”; events Google Analytics records by itself, such as the first start, updates and how long the app is in use; a random analytics ID made for this installation of the app; the app version, the phone model, the operating system and its language; and the approximate region, which Google derives from your IP address.</li>
+<li><strong>Never sent:</strong> your scans, photos, PDFs or signatures, their names, folders and tags, recognised or translated text, search words, the content of QR codes, exact page counts or sizes, your name and the advertising ID.</li>
+<li><strong>Recipient:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as a processor on my behalf. Google LLC in the USA may also process the data; Google is certified under the EU-U.S. Data Privacy Framework. The data is not used for advertising.</li>
+<li><strong>How long:</strong> user and event data is kept for 2 months and then deleted; only summed-up reports that point to no single user remain.</li>
+<li><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR and § 25(1) TDDDG). You can withdraw it at any time in Menu › Privacy choices: the app stops sending at once and deletes its analytics ID on your phone. This does not affect what was sent before.</li>
+</ul>
+
 <h2>When the App Goes Online</h2>
 <p>ImageScan PDF works fully offline. These are the only cases in which your phone connects to the internet because of the app:</p>
 <ul>
 <li><strong>The update check.</strong> When the app opens, it checks whether a newer version is in the store, so it can offer the update. On iPhone the app asks Apple's lookup service (itunes.apple.com) for the store's version of ImageScan PDF, sending only the app's identifier and your phone's region. On Android, Google Play's in-app update service on your phone does this. Nothing about you or your documents is sent.</li>
+<li><strong>Usage statistics</strong>, only if you allowed them (see “Usage Statistics” above).</li>
 <li><strong>Translate on Android.</strong> The first time you translate from or into a language, the app asks before it downloads that language's model from Google (about 30 MB). Only the model is downloaded; your text is not sent.</li>
 <li><strong>Google components on Android.</strong> The Google components built into the app send Google technical usage data and may fetch updates (see “Google Services on Android” below). Your pages and their text are never part of it.</li>
 <li><strong>Links</strong>, such as the privacy policy, the store page or a link from a QR code, open in your browser only after your tap. The app itself fetches nothing.</li>
@@ -69,7 +81,7 @@
 <ul>
 <li><strong>Your documents:</strong> PDFs, their names, folders and tags, the text of your documents for search, the Bin, and the pages of a scan in progress, so it survives if the app closes.</li>
 <li><strong>Your signature</strong>, if you drew one, and the app lock's PIN hash, if you set one, and whether Face ID or fingerprint is on.</li>
-<li><strong>Settings:</strong> language, appearance, sort order, camera mode (Manual or Auto), markup tool settings, the folder you chose for copies, and whether you have seen the tour and an update message.</li>
+<li><strong>Settings:</strong> language, appearance, sort order, camera mode (Manual or Auto), markup tool settings, the folder you chose for copies, your answer about usage statistics and its date, and whether you have seen the tour and an update message.</li>
 <li><strong>The date and version of your first install</strong>, so that if some extras ever become paid, people who installed earlier keep them for free.</li>
 </ul>
 <p>If your phone's own backup (iCloud Backup or Google's backup) is on, this data may be included in it, as with other apps' data.</p>
@@ -78,21 +90,24 @@
 <p>ImageScan PDF is free. This version contains no purchases, no ads and no payment service. If that changes, this policy will be updated first.</p>
 
 <h2>Third-Party Services</h2>
-<p>The app contains no analytics, tracking, advertising or crash-reporting libraries, and no Firebase. Apart from the Google services on Android described above, your phone's operating system and the store you got the app from may collect standard installation and diagnostic information under their own privacy policies, which are outside this app's control:</p>
+<p>Apart from the usage statistics you can allow (Google Analytics for Firebase), the app contains no tracking, advertising or crash-reporting libraries. Apart from the Google services described above, your phone's operating system and the store you got the app from may collect standard installation and diagnostic information under their own privacy policies, which are outside this app's control:</p>
 <ul><li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li></ul>
 
 <h2>Data Deletion</h2>
-<p>Delete a document in the app to move it to the Bin, and empty the Bin to remove it for good. Uninstalling the app removes everything it stored on your phone, so share or save any PDFs you want to keep first. The developer stores nothing about you, so there is nothing elsewhere to delete.</p>
+<p>Delete a document in the app to move it to the Bin, and empty the Bin to remove it for good. Uninstalling the app removes everything it stored on your phone, so share or save any PDFs you want to keep first. If you allowed usage statistics, Google deletes them after 2 months; turning them off deletes the analytics ID on your phone, so what was sent before can no longer be linked to it. Nothing else is stored elsewhere.</p>
 
 <h2>Children's Privacy</h2>
-<p>The app does not collect information from anyone, including children.</p>
+<p>The app is not directed at children and does not knowingly collect information from them.</p>
+
+<h2>Your Rights</h2>
+<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and to complain to a data protection supervisory authority, for example the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit).</p>
 
 <h2>Changes to This Privacy Policy</h2>
 <p>I may update this policy, for example if the app's features or data practices change. Any changes will be posted on this page with a new date.</p>
-<p>This policy is effective as of 2026-12-22.</p>
+<p>This policy is effective as of 2026-12-23.</p>
 
 <h2>Contact</h2>
-<p>If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
+<p>Responsible for this app: Ahmad Habboubah. If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
 
 <footer>ImageScan PDF · Ahmad Habboubah</footer>
 </body>

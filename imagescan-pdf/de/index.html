@@ -28,7 +28,8 @@
 <p>Ahmad Habboubah hat „ImageScan PDF“ entwickelt, einen Dokumentenscanner für iPhone und Android-Telefone: Papier mit der Kamera scannen oder Fotos auswählen, die Seiten zurechtmachen und ein PDF zum Teilen, Sichern oder Drucken erstellen. Diese Seite erklärt, wie die App mit Informationen umgeht.</p>
 
 <h2>Zusammenfassung</h2>
-<p>Der Entwickler sammelt keine Daten. ImageScan PDF hat kein Konto, keinen Server, keine Werbung, keine Analyse und kein Tracking. Deine Scans, Fotos, PDFs und Unterschriften bleiben auf deinem Telefon, und alles, was die App damit macht, auch Texterkennung, Übersetzen und Vorlesen, läuft auf deinem Telefon. Der Entwickler erhält nichts und kann nichts davon sehen. Von sich aus geht die App nur für eine kurze Prüfung auf eine neuere Version online, und dabei sendet sie nichts über dich oder deine Dokumente. Auf Android senden in die App eingebaute Google-Komponenten außerdem technische Nutzungsdaten an Google, und Übersetzen lädt eine Sprache erst von Google, nachdem du zugestimmt hast (siehe unten).</p>
+<p>ImageScan PDF hat kein Konto, keinen eigenen Server, keine Werbung und kein Tracking über Apps oder Websites hinweg. Deine Scans, Fotos, PDFs und Unterschriften bleiben auf deinem Telefon, und alles, was die App damit macht, auch Texterkennung, Übersetzen und Vorlesen, läuft auf deinem Telefon. Der Entwickler kann nichts davon sehen. Von sich aus geht die App nur für eine kurze Prüfung auf eine neuere Version online, und dabei sendet sie nichts über dich oder deine Dokumente. Auf Android senden in die App eingebaute Google-Komponenten außerdem technische Nutzungsdaten an Google, und Übersetzen lädt eine Sprache erst von Google, nachdem du zugestimmt hast (siehe unten).</p>
+<p>Die Nutzungsstatistik ist aus, bis du zustimmst. Die App (ab Version 0.1.5) fragt dich einmal; deine Antwort kannst du jederzeit unter Menü › Datenschutz-Einstellungen ändern. Nur mit deinem Ja sendet die App Nutzungsstatistik an Google Analytics, wie unter „Nutzungsstatistik“ beschrieben. Versionen vor 0.1.5 enthalten keine Nutzungsstatistik.</p>
 
 <h2>Deine Scans, Fotos und PDFs</h2>
 <p>Gescannte Seiten, ausgewählte Fotos und PDFs, die du erstellst oder öffnest, liegen nur im eigenen Speicher der App auf deinem Telefon. Die App lädt sie nie hoch und schickt sie nie an einen Server. Sie verlassen die App nur, wenn du sie selbst teilst, sicherst, druckst oder exportierst, und zwar an den Ort, den du im Teilen-, Dateien- oder Druckdialog deines Telefons wählst. Die PDFs der App tragen kein Wasserzeichen und keinen versteckten App-Text. Markierungen, ausgefüllte Formulare, Tags und der Text für die Suche entstehen und bleiben ebenfalls auf deinem Telefon.</p>
@@ -53,10 +54,21 @@
 <h2>Unterschriften und App-Sperre</h2>
 <p>Eine Unterschrift, die du zeichnest, wird nur auf deinem Telefon aufbewahrt, damit du sie wieder einsetzen kannst. Wenn du die App-Sperre einschaltest, wird die PIN auf deinem Telefon nur als gesalzener Hash gespeichert, nie die PIN selbst. Du kannst die Sperre auch mit Face ID, Touch ID oder deinem Fingerabdruck öffnen. Diese Prüfung macht dein Telefon selbst: Die App erfährt nur, ob sie geklappt hat, und sieht nie Daten deines Gesichts oder Fingerabdrucks; die PIN bleibt immer als zweiter Weg. Ein Passwort, mit dem du ein PDF schützt, wird nie gespeichert.</p>
 
+<h2>Nutzungsstatistik (Google Analytics)</h2>
+<p>Standardmäßig aus. Nur wenn du die Frage der App mit „Erlauben“ beantwortest oder unter Menü › Datenschutz-Einstellungen die Nutzungsstatistik einschaltest, nutzt die App Google Analytics for Firebase, um zu sehen, welche Teile der App genutzt werden, und sie zu verbessern. Wenn du nicht zustimmst, funktioniert alles genauso.</p>
+<ul>
+<li><strong>Was gesendet wird:</strong> welche Seiten der App du öffnest; einige Ereignisse (dass Seiten mit der Kamera oder aus Fotos dazugekommen sind, dass ein PDF gesichert, geteilt oder gedruckt wurde, welches Werkzeug genutzt wurde, etwa Unterschreiben oder Zusammenfügen, und ein Wechsel von Sprache oder Design), mit Seitenzahlen nur als Bereich wie „2–5“; Ereignisse, die Google Analytics selbst erfasst, etwa der erste Start, Updates und wie lange die App genutzt wird; eine zufällige Analyse-ID, die für diese Installation der App erzeugt wird; App-Version, Telefonmodell, Betriebssystem und dessen Sprache; und die ungefähre Region, die Google aus deiner IP-Adresse ableitet.</li>
+<li><strong>Nie gesendet:</strong> deine Scans, Fotos, PDFs oder Unterschriften, ihre Namen, Ordner und Tags, erkannter oder übersetzter Text, Suchwörter, der Inhalt von QR-Codes, genaue Seitenzahlen oder Größen, dein Name und die Werbe-ID.</li>
+<li><strong>Empfänger:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, als Auftragsverarbeiter in meinem Auftrag. Auch Google LLC in den USA kann die Daten verarbeiten; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Die Daten werden nicht für Werbung genutzt.</li>
+<li><strong>Wie lange:</strong> Nutzer- und Ereignisdaten werden 2 Monate aufbewahrt und dann gelöscht; übrig bleiben nur zusammengefasste Berichte, die auf keinen einzelnen Nutzer hinweisen.</li>
+<li><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Du kannst sie jederzeit unter Menü › Datenschutz-Einstellungen widerrufen: Die App sendet dann sofort nichts mehr und löscht ihre Analyse-ID auf deinem Telefon. Was vorher gesendet wurde, bleibt davon unberührt.</li>
+</ul>
+
 <h2>Wann die App online geht</h2>
 <p>ImageScan PDF funktioniert vollständig offline. Nur in diesen Fällen verbindet sich dein Telefon wegen der App mit dem Internet:</p>
 <ul>
 <li><strong>Die Update-Prüfung.</strong> Beim Öffnen prüft die App, ob im Store eine neuere Version liegt, damit sie das Update anbieten kann. Auf dem iPhone fragt die App den Suchdienst von Apple (itunes.apple.com) nach der Store-Version von ImageScan PDF und sendet nur die Kennung der App und die Region deines Telefons. Auf Android erledigt das der In-App-Update-Dienst von Google Play auf deinem Telefon. Nichts über dich oder deine Dokumente wird gesendet.</li>
+<li><strong>Nutzungsstatistik</strong>, nur wenn du sie erlaubt hast (siehe „Nutzungsstatistik“ oben).</li>
 <li><strong>Übersetzen auf Android.</strong> Wenn du zum ersten Mal aus einer oder in eine Sprache übersetzt, fragt die App, bevor sie das Sprachmodell von Google lädt (etwa 30 MB). Geladen wird nur das Modell; dein Text wird nicht gesendet.</li>
 <li><strong>Google-Komponenten auf Android.</strong> Die in die App eingebauten Google-Komponenten senden technische Nutzungsdaten an Google und können Updates laden (siehe „Google-Dienste auf Android“ unten). Deine Seiten und ihr Text sind nie dabei.</li>
 <li><strong>Links</strong>, etwa die Datenschutzerklärung, die Store-Seite oder ein Link aus einem QR-Code, öffnen sich erst nach deinem Tippen in deinem Browser. Die App selbst lädt nichts.</li>
@@ -69,7 +81,7 @@
 <ul>
 <li><strong>Deine Dokumente:</strong> PDFs, ihre Namen, Ordner und Tags, den Text deiner Dokumente für die Suche, den Papierkorb und die Seiten eines laufenden Scans, damit er erhalten bleibt, falls die App geschlossen wird.</li>
 <li><strong>Deine Unterschrift</strong>, falls du eine gezeichnet hast, und den PIN-Hash der App-Sperre, falls du eine eingerichtet hast, und ob Face ID oder Fingerabdruck eingeschaltet ist.</li>
-<li><strong>Einstellungen:</strong> Sprache, Erscheinungsbild, Sortierung, Kameramodus (Manuell oder Auto), Einstellungen der Markierungswerkzeuge, den gewählten Ordner für Kopien und ob du die Einführung und einen Update-Hinweis schon gesehen hast.</li>
+<li><strong>Einstellungen:</strong> Sprache, Erscheinungsbild, Sortierung, Kameramodus (Manuell oder Auto), Einstellungen der Markierungswerkzeuge, den gewählten Ordner für Kopien, deine Antwort zur Nutzungsstatistik mit ihrem Datum und ob du die Einführung und einen Update-Hinweis schon gesehen hast.</li>
 <li><strong>Datum und Version deiner ersten Installation</strong>, damit frühere Nutzer Extras kostenlos behalten, falls diese je kostenpflichtig werden.</li>
 </ul>
 <p>Wenn die Sicherung deines Telefons (iCloud-Backup oder Googles Sicherung) eingeschaltet ist, können diese Daten darin enthalten sein, wie bei anderen Apps auch.</p>
@@ -78,21 +90,24 @@
 <p>ImageScan PDF ist kostenlos. Diese Version enthält keine Käufe, keine Werbung und keinen Zahlungsdienst. Sollte sich das ändern, wird diese Erklärung vorher aktualisiert.</p>
 
 <h2>Dienste von Drittanbietern</h2>
-<p>Die App enthält keine Analyse-, Tracking-, Werbe- oder Absturzberichts-Bibliotheken und kein Firebase. Abgesehen von den oben beschriebenen Google-Diensten auf Android können das Betriebssystem deines Telefons und der Store, aus dem du die App hast, nach ihren eigenen Datenschutzrichtlinien übliche Installations- und Diagnosedaten erheben, auf die diese App keinen Einfluss hat:</p>
+<p>Abgesehen von der Nutzungsstatistik, die du erlauben kannst (Google Analytics for Firebase), enthält die App keine Tracking-, Werbe- oder Absturzberichts-Bibliotheken. Abgesehen von den oben beschriebenen Google-Diensten können das Betriebssystem deines Telefons und der Store, aus dem du die App hast, nach ihren eigenen Datenschutzrichtlinien übliche Installations- und Diagnosedaten erheben, auf die diese App keinen Einfluss hat:</p>
 <ul><li><a href="https://www.apple.com/de/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></li><li><a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a></li></ul>
 
 <h2>Daten löschen</h2>
-<p>Lösche ein Dokument in der App, um es in den Papierkorb zu legen, und leere den Papierkorb, um es endgültig zu entfernen. Wenn du die App deinstallierst, wird alles gelöscht, was sie auf deinem Telefon gespeichert hat; teile oder sichere also vorher die PDFs, die du behalten möchtest. Der Entwickler speichert nichts über dich, deshalb gibt es anderswo nichts zu löschen.</p>
+<p>Lösche ein Dokument in der App, um es in den Papierkorb zu legen, und leere den Papierkorb, um es endgültig zu entfernen. Wenn du die App deinstallierst, wird alles gelöscht, was sie auf deinem Telefon gespeichert hat; teile oder sichere also vorher die PDFs, die du behalten möchtest. Wenn du die Nutzungsstatistik erlaubt hast, löscht Google sie nach 2 Monaten; schaltest du sie aus, wird die Analyse-ID auf deinem Telefon gelöscht, sodass vorher Gesendetes nicht mehr damit verknüpft werden kann. Sonst ist nirgendwo etwas gespeichert.</p>
 
 <h2>Datenschutz für Kinder</h2>
-<p>Die App erhebt von niemandem Informationen, auch nicht von Kindern.</p>
+<p>Die App richtet sich nicht an Kinder und erhebt wissentlich keine Informationen von ihnen.</p>
+
+<h2>Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
 
 <h2>Änderungen dieser Datenschutzerklärung</h2>
 <p>Ich kann diese Erklärung aktualisieren, zum Beispiel wenn sich die Funktionen der App oder der Umgang mit Daten ändern. Änderungen werden auf dieser Seite mit neuem Datum veröffentlicht.</p>
-<p>Diese Erklärung gilt ab dem 22. Dezember 2026.</p>
+<p>Diese Erklärung gilt ab dem 23. Dezember 2026.</p>
 
 <h2>Kontakt</h2>
-<p>Bei Fragen zu dieser Erklärung oder wenn du Hilfe mit der App brauchst, schreib mir an <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
+<p>Verantwortlich für diese App: Ahmad Habboubah. Bei Fragen zu dieser Erklärung oder wenn du Hilfe mit der App brauchst, schreib mir an <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
 
 <footer>ImageScan PDF · Ahmad Habboubah</footer>
 </body>
