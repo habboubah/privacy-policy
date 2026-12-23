@@ -28,7 +28,7 @@
 <p>Ahmad Habboubah hat „Mdheft KI: Notizen &amp; Markdown“ entwickelt, eine App, die Markdown-Notizen (.md) und Textdateien (.txt) auf deinem iPhone oder Android-Telefon öffnet, liest und bearbeitet, mit KI-Hilfe beim Schreiben, Diktieren, Abschreiben, Scannen und Vorlesen. Diese Seite erklärt, wie die App mit Informationen umgeht.</p>
 
 <h2>Zusammenfassung</h2>
-<p>Mdheft hat kein Konto, keinen Server, keine Analyse, keine Werbung und kein Tracking. Deine Notizen, Aufnahmen, Scans und Einstellungen bleiben auf deinem Telefon, und jede KI-Funktion läuft auf deinem Telefon. Der Entwickler erhält nichts, außer du sendest selbst eine Mail, und kann nichts davon sehen. Die App geht nur in den Fällen online, die unter „Wann die App online geht“ aufgeführt sind (die Update-Prüfung der iPhone-App beim Öffnen, sonst nur nach deinem Tippen), ihre eigenen Funktionen laden nichts herunter, und sie sendet nie deine Notizen oder etwas über dich.</p>
+<p>Mdheft hat kein Konto, keinen eigenen Server, keine Werbung und kein Tracking über andere Apps oder Websites hinweg. Deine Notizen, Aufnahmen, Scans und Einstellungen bleiben auf deinem Telefon, und jede KI-Funktion läuft auf deinem Telefon. Der Entwickler erhält nie deine Notizen und kann sie nicht sehen, außer du sendest selbst etwas per Mail. Die Nutzungsstatistik ist aus, bis du zustimmst: Nur mit deinem Ja sendet die App sie an Google Analytics, und sie enthält nie deine Notizen (siehe „Nutzungsstatistik (Google Analytics)“). Die App geht nur in den Fällen online, die unter „Wann die App online geht“ aufgeführt sind, und ihre eigenen Funktionen laden nichts herunter.</p>
 
 <h2>Deine Notizen und Dateien</h2>
 <p>Mdheft bewahrt deine Notizen im eigenen Bibliotheksordner auf deinem Telefon auf. Wenn du eine Datei von einem anderen Ort öffnest (aus der Dateien-App, aus iCloud Drive, aus einem Mail-Anhang oder aus einer anderen App), kopiert Mdheft sie in die Bibliothek und öffnet die Kopie; das Original wird nur gelesen, nie verändert. Die App lädt deine Dateien nie auf einen Server des Entwicklers hoch und synchronisiert oder sichert sie dort nicht. Kommt eine Datei aus iCloud Drive oder einem anderen Cloud-Ordner, behandelt dieser Dienst sie nach seiner eigenen Datenschutzerklärung, wie bei jeder App.</p>
@@ -50,6 +50,7 @@
 <p>Mdheft funktioniert offline. Nur in diesen Fällen verbindet sich dein Telefon wegen der App mit dem Internet:</p>
 <ul>
 <li><strong>Suche nach einer neuen Version.</strong> Wenn du die App öffnest, fragt die iPhone-App den App Store von Apple (itunes.apple.com), welche Version von Mdheft verfügbar ist, um dir ein Update anzubieten. Gesendet werden nur die Kennung der App und die Region deines Telefons; Apple erhält, was jede Website erhält, etwa deine IP-Adresse, gemäß Apples Datenschutzerklärung. Es wird nichts über dich oder deine Notizen gesendet. Auf Android sucht und lädt Google Play auf deinem Telefon die Updates; die App selbst sendet nichts.</li>
+<li><strong>Nutzungsstatistik, nur wenn du sie erlaubt hast.</strong> Dann sendet die App sie an Google (siehe „Nutzungsstatistik (Google Analytics)“). Ohne dein Ja wird nichts gesendet.</li>
 <li><strong>Bilder aus dem Web in einem Dokument.</strong> Ein Bild mit einer Webadresse wird erst geladen, nachdem du für dieses Dokument auf „Bilder anzeigen“ getippt hast. Dann fragt dein Telefon wie ein Browser beim Server des Bildes danach. Ohne diesen Tipp wird nichts kontaktiert.</li>
 <li><strong>Links</strong> in einem Dokument, die Datenschutzerklärung und „Feedback senden“ öffnen sich erst nach deinem Tippen in deinem Browser oder deiner Mail-App. Die App selbst lädt nichts.</li>
 <li><strong>Google ML Kit auf Android</strong> kann technische Informationen über seine eigene Nutzung an Google senden und Fehlerbehebungen laden (siehe nächster Abschnitt). Deine Bilder und Texte sind nie dabei.</li>
@@ -58,10 +59,17 @@
 <h2>Google ML Kit auf Android</h2>
 <p>Auf Android nutzen die Texterkennung beim Scannen und der Gemini-Nano-Assistent Google ML Kit. ML Kit verarbeitet deine Bilder und Texte vollständig auf deinem Telefon und sendet weder sie noch die Ergebnisse an Google. Laut den <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML-Kit-Bedingungen von Google</a> kann es Google technische Informationen über seine eigene Nutzung senden (etwa Telefonmodell und Android-Version, Name und Version der App, Leistungswerte und, für den Gemini-Nano-Assistenten, eine Kennung dieser Installation der App), um Fehler zu analysieren, und Updates wie Fehlerbehebungen laden. Google verarbeitet dies nach seiner eigenen Datenschutzerklärung; der Entwickler erhält nichts davon.</p>
 
+<h2>Nutzungsstatistik (Google Analytics)</h2>
+<p>Ab Version 0.1.8 kann die App Nutzungsstatistik senden, damit ich sehe, welche Teile der App genutzt werden, und sie verbessern kann. Sie ist standardmäßig aus. Die App fragt dich einmal („Deine Privatsphäre“) und wieder nach „Einstellungen zurücksetzen“; nur wenn du auf „Erlauben“ tippst oder sie im Menü unter „Datenschutz-Einstellungen“ einschaltest, nutzt die App Google Analytics for Firebase. Wenn du nicht zustimmst, funktioniert alles genauso.</p>
+<p>Was gesendet wird: welche Seiten du öffnest und wie lange du die App nutzt; dass eine Notiz angelegt oder geteilt wurde (als PDF oder Text, nichts über die Notiz selbst); ein Wechsel von Thema oder Sprache; eine zufällige Analyse-ID, die für diese Installation der App erzeugt wird; App-Version, Telefonmodell, Betriebssystem und dessen Sprache; und die ungefähre Region, die Google aus deiner IP-Adresse ableitet.</p>
+<p>Was nie an Google Analytics gesendet wird: dein Name, der Text deiner Notizen, die Namen von Dateien und Ordnern, was du suchst oder diktierst, Aufnahmen, Scans und Bilder, die Ergebnisse der KI-Funktionen und die Werbe-ID.</p>
+<p>Empfänger: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, als Auftragsverarbeiter in meinem Auftrag. Auch Google LLC in den USA kann die Daten verarbeiten; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Die Daten werden nicht für Werbung genutzt. Daten, die mit der Analyse-ID verknüpft sind, werden 2 Monate aufbewahrt und dann gelöscht.</p>
+<p>Rechtsgrundlage: deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Du kannst sie jederzeit im Menü unter „Datenschutz-Einstellungen“ widerrufen: Die App sendet dann sofort nichts mehr und löscht ihre Analyse-ID auf deinem Telefon. Was vorher gesendet wurde, bleibt davon unberührt.</p>
+
 <h2>Was die App auf deinem Telefon speichert</h2>
 <ul>
 <li><strong>Deine Notizen</strong> und ihre Anhänge, im Bibliotheksordner der App.</li>
-<li><strong>Einstellungen:</strong> Sprache, Darstellung und Design, Textgröße und Schrift, Kartenansicht, Sortierung, Favoriten, zuletzt geöffnete Dateien, Leseposition sowie Vorlesetempo und Stimme für jede Sprache. Außerdem ungesicherte Entwürfe.</li>
+<li><strong>Einstellungen:</strong> Sprache, Darstellung und Design, Textgröße und Schrift, Kartenansicht, Sortierung, Favoriten, zuletzt geöffnete Dateien, Leseposition sowie Vorlesetempo und Stimme für jede Sprache. Außerdem ungesicherte Entwürfe und deine Wahl zur Nutzungsstatistik mit Datum.</li>
 <li><strong>Die Wort- und Satzzählungen</strong> für die Vorschläge.</li>
 <li><strong>Datum und Version deiner ersten Installation</strong>, damit, falls einige Funktionen einmal kostenpflichtig werden, alle, die früher installiert haben, sie weiter kostenlos behalten.</li>
 </ul>
@@ -71,7 +79,7 @@
 <p>Mdheft ist kostenlos. Nichts darin wird verkauft, und die App enthält keinen Kauf- oder Zahlungsdienst. Sollte sich das ändern, wird diese Erklärung vorher aktualisiert.</p>
 
 <h2>Dienste Dritter</h2>
-<p>Die App enthält keine Bibliotheken für Analyse, Tracking, Werbung oder Absturzberichte und kein Firebase. Abgesehen von ML Kit auf Android (siehe oben) können das Betriebssystem deines Telefons und der Store, aus dem du die App hast, übliche Installations- und Diagnosedaten nach ihren eigenen Datenschutzerklärungen erheben, auf die diese App keinen Einfluss hat:</p>
+<p>Außer Google Analytics for Firebase, das aus bleibt, bis du die Nutzungsstatistik erlaubst, und ML Kit auf Android (beide oben beschrieben) enthält die App keine Bibliotheken für Analyse, Tracking, Werbung oder Absturzberichte. Das Betriebssystem deines Telefons und der Store, aus dem du die App hast, können übliche Installations- und Diagnosedaten nach ihren eigenen Datenschutzerklärungen erheben, auf die diese App keinen Einfluss hat:</p>
 <ul>
 <li><a href="https://www.apple.com/de/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></li>
 <li><a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a></li>
@@ -82,17 +90,21 @@
 <p>„Melden“ bei einem KI-Ergebnis öffnet eine Mail an den Entwickler, die dieses Ergebnis schon enthält (bis zu 1.500 Zeichen); darin kann Text aus deiner Notiz stehen. Du kannst sie vor dem Senden lesen und ändern, und gesendet wird sie nur, wenn du sie sendest. Sie dient nur dazu, das Problem zu untersuchen, und wird danach gelöscht.</p>
 
 <h2>Löschen von Daten</h2>
-<p>Wenn du die App deinstallierst, wird alles gelöscht, was sie auf deinem Telefon gespeichert hat, auch die Notizen in ihrem eigenen Bibliotheksordner. Verschiebe oder exportiere daher vorher alle Notizen, die du behalten möchtest. Dateien, die du aus iCloud Drive oder von einem anderen Ort geöffnet hast, bleiben dort. Der Entwickler speichert nichts über dich, daher gibt es anderswo nichts zu löschen.</p>
+<p>Wenn du die App deinstallierst, wird alles gelöscht, was sie auf deinem Telefon gespeichert hat, auch die Notizen in ihrem eigenen Bibliotheksordner. Verschiebe oder exportiere daher vorher alle Notizen, die du behalten möchtest. Dateien, die du aus iCloud Drive oder von einem anderen Ort geöffnet hast, bleiben dort. Der Entwickler hat keine Kopie deiner Notizen, daher gibt es davon anderswo nichts zu löschen.</p>
+<p>Die Nutzungsstatistik wird, falls du sie erlaubt hast, nach 2 Monaten gelöscht. Schaltest du sie aus, wird die Analyse-ID auf deinem Telefon gelöscht, sodass zuvor Gesendetes nicht mehr mit der App auf deinem Telefon verbunden werden kann.</p>
+
+<h2>Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
 
 <h2>Datenschutz von Kindern</h2>
-<p>Die App erhebt von niemandem Daten, auch nicht von Kindern.</p>
+<p>Die App richtet sich nicht an Kinder und erhebt wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren.</p>
 
 <h2>Änderungen dieser Datenschutzerklärung</h2>
 <p>Ich kann diese Erklärung aktualisieren, zum Beispiel wenn sich die Funktionen der App oder der Umgang mit Daten ändern. Änderungen werden auf dieser Seite mit neuem Datum veröffentlicht.</p>
-<p>Diese Erklärung gilt ab dem 22.12.2026.</p>
+<p>Diese Erklärung gilt ab dem 23.12.2026 (neu: optionale Nutzungsstatistik mit Google Analytics, ab Version 0.1.8).</p>
 
 <h2>Kontakt</h2>
-<p>Bei Fragen zu dieser Erklärung oder zur App erreichst du mich unter <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
+<p>Verantwortlich für diese App: Ahmad Habboubah. Bei Fragen zu dieser Erklärung oder zur App erreichst du mich unter <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
 
 <footer>Mdheft KI: Notizen &amp; Markdown · Ahmad Habboubah</footer>
 </body>

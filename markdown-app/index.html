@@ -28,7 +28,7 @@
 <p>Ahmad Habboubah built “Mdheft AI: Notes &amp; Markdown”, an app that opens, reads and edits Markdown (.md) and plain text (.txt) notes on your iPhone or Android phone, with AI help for writing, dictation, transcripts, scanning and reading aloud. This page explains how the app handles information.</p>
 
 <h2>Summary</h2>
-<p>Mdheft has no account, no server, no analytics, no advertising and no tracking. Your notes, recordings, scans and settings stay on your phone, and every AI feature runs on your phone. The developer receives nothing unless you send a mail yourself, and has no way to see any of it. The app goes online only in the cases listed under “When the App Goes Online” (the iPhone app's update check when you open it, and otherwise only after your tap), the app's own features download nothing, and it never sends your notes or anything about you.</p>
+<p>Mdheft has no account, no server of its own, no advertising and no tracking across other apps or websites. Your notes, recordings, scans and settings stay on your phone, and every AI feature runs on your phone. The developer never receives your notes and has no way to see them, unless you send something in a mail yourself. Usage statistics are off until you agree: only with your yes does the app send them to Google Analytics, and they never contain your notes (see “Usage Statistics (Google Analytics)”). The app goes online only in the cases listed under “When the App Goes Online”, and the app's own features download nothing.</p>
 
 <h2>Your Notes and Files</h2>
 <p>Mdheft keeps your notes in its own library folder on your phone. When you open a file from somewhere else (the Files app, iCloud Drive, a mail attachment or another app), Mdheft copies it into its library and opens the copy; the original is only read, never changed. The app never uploads, syncs or backs up your files to any server of the developer. If a file comes from iCloud Drive or another cloud folder, that service handles it under its own privacy policy, as it would for any app.</p>
@@ -50,6 +50,7 @@
 <p>Mdheft works offline. These are the only cases in which your phone connects to the internet because of the app:</p>
 <ul>
 <li><strong>Checking for a new version.</strong> When you open the app, the iPhone app asks Apple's App Store (itunes.apple.com) which version of Mdheft is available, so it can offer you an update. Only the app's identifier and your phone's region are sent; Apple receives what any website receives, such as your IP address, under Apple's privacy policy. Nothing about you or your notes is sent. On Android, Google Play on your phone checks for updates and downloads them; the app itself sends nothing.</li>
+<li><strong>Usage statistics, only if you allowed them.</strong> The app then sends them to Google (see “Usage Statistics (Google Analytics)”). Without your yes, nothing is sent.</li>
 <li><strong>Pictures from the web inside a document.</strong> A picture with a web address is loaded only after you tap “Show images” for that document. Your phone then asks the picture's server for it, as a browser would. Without that tap, nothing is contacted.</li>
 <li><strong>Links</strong> in a document, the privacy policy and “Send feedback” open in your browser or mail app only after your tap. The app itself fetches nothing.</li>
 <li><strong>Google ML Kit on Android</strong> may send Google technical information about its own use and may fetch bug fixes (see the next section). Your pictures and texts are never part of it.</li>
@@ -58,10 +59,17 @@
 <h2>Google ML Kit on Android</h2>
 <p>On Android, scan text recognition and the Gemini Nano assistant use Google's ML Kit. ML Kit processes your pictures and text entirely on your phone and does not send them, or the results, to Google. According to <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Google's ML Kit terms</a>, it may send Google technical information about its own use (such as the phone model and Android version, the app's name and version, performance figures and, for the Gemini Nano assistant, an identifier for this installation of the app) for diagnostics, and may fetch updates such as bug fixes. Google handles this under its own privacy policy; the developer receives none of it.</p>
 
+<h2>Usage Statistics (Google Analytics)</h2>
+<p>From version 0.1.8 the app can send usage statistics, so that I can see which parts of it are used and improve them. They are off by default. The app asks you once (“Your privacy”), and again after Reset settings; only if you tap “Allow”, or turn them on in the menu under “Privacy choices”, does it use Google Analytics for Firebase. If you don't allow it, every feature works the same.</p>
+<p>What is sent: which screens you open and how long you use the app; that a note was made or shared (as PDF or text, nothing about the note itself); a changed theme or language; a random analytics ID made for this installation of the app; the app version, the phone model, the operating system and its language; and the approximate region, which Google derives from your IP address.</p>
+<p>What is never sent to Google Analytics: your name, the text of your notes, the names of files and folders, what you search or dictate, recordings, scans and pictures, the results of the AI features, and the advertising ID.</p>
+<p>Recipient: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as a processor on my behalf. Google LLC in the USA may also process the data; Google is certified under the EU-U.S. Data Privacy Framework. The data is not used for advertising. Data tied to the analytics ID is kept for 2 months and then deleted.</p>
+<p>Legal basis: your consent (Art. 6(1)(a) GDPR and § 25(1) TDDDG). You can withdraw it at any time in the menu under “Privacy choices”: the app stops sending at once and deletes its analytics ID on your phone. This does not affect what was sent before.</p>
+
 <h2>What the App Stores on Your Phone</h2>
 <ul>
 <li><strong>Your notes</strong> and their attachments, in the app's library folder.</li>
-<li><strong>Settings:</strong> language, appearance and theme, text size and font, card look, sort order, favourites, recent files, reading position, and the reading speed and voice for each language. Also unsaved drafts.</li>
+<li><strong>Settings:</strong> language, appearance and theme, text size and font, card look, sort order, favourites, recent files, reading position, and the reading speed and voice for each language. Also unsaved drafts, and your choice about usage statistics with its date.</li>
 <li><strong>The word and phrase counts</strong> used for suggestions.</li>
 <li><strong>The date and version of your first install</strong>, so that if some features ever become paid, people who installed earlier keep them for free.</li>
 </ul>
@@ -71,7 +79,7 @@
 <p>Mdheft is free. Nothing in it is for sale, and it contains no purchase or payment service. If that changes, this policy will be updated first.</p>
 
 <h2>Third-Party Services</h2>
-<p>The app contains no analytics, tracking, advertising or crash-reporting libraries, and no Firebase. Apart from ML Kit on Android (see above), your phone's operating system and the store you got the app from may collect standard installation and diagnostic information under their own privacy policies, which are outside this app's control:</p>
+<p>Apart from Google Analytics for Firebase, which stays off until you allow usage statistics, and ML Kit on Android (both described above), the app contains no analytics, tracking, advertising or crash-reporting libraries. Your phone's operating system and the store you got the app from may collect standard installation and diagnostic information under their own privacy policies, which are outside this app's control:</p>
 <ul>
 <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
 <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
@@ -82,17 +90,21 @@
 <p>“Report” on an AI result opens a mail to the developer that already contains that result (up to 1,500 characters), which can include text from your note. You can read and change it before you send it, and it is sent only if you send it. It is used only to look into the problem and is deleted when that is done.</p>
 
 <h2>Data Deletion</h2>
-<p>Uninstalling the app removes everything it stored on your phone, including the notes in its own library folder, so move or export any notes you want to keep first. Files you opened from iCloud Drive or another location stay there. The developer stores nothing about you, so there is nothing elsewhere to delete.</p>
+<p>Uninstalling the app removes everything it stored on your phone, including the notes in its own library folder, so move or export any notes you want to keep first. Files you opened from iCloud Drive or another location stay there. The developer keeps no copy of your notes, so there is nothing of them to delete elsewhere.</p>
+<p>Usage statistics, if you allowed them, are deleted after 2 months. Turning them off deletes the analytics ID on your phone, so what was sent before can no longer be connected to the app on your phone.</p>
+
+<h2>Your Rights</h2>
+<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and to complain to a data protection supervisory authority, for example the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit).</p>
 
 <h2>Children's Privacy</h2>
-<p>The app does not collect information from anyone, including children.</p>
+<p>The app is not directed at children and does not knowingly collect personal information from children under 13.</p>
 
 <h2>Changes to This Privacy Policy</h2>
 <p>I may update this policy, for example if the app's features or data practices change. Any changes will be posted on this page with a new date.</p>
-<p>This policy is effective as of 2026-12-22.</p>
+<p>This policy is effective as of 2026-12-23 (new: optional usage statistics with Google Analytics, from version 0.1.8).</p>
 
 <h2>Contact</h2>
-<p>If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
+<p>Responsible for this app: Ahmad Habboubah. If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
 
 <footer>Mdheft AI: Notes &amp; Markdown · Ahmad Habboubah</footer>
 </body>
