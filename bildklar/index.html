@@ -27,7 +27,8 @@
 <p>Ahmad Habboubah built “Bildklar AI: Photo Cleaner”, an app that organizes the photos on your iPhone or Android phone: it finds your trips, near-identical photos and blurry photos. This page explains how the app handles information.</p>
 
 <h2>Summary</h2>
-<p>Bildklar works entirely on your device. There is no account, no server, no analytics and no advertising. Your photos, where and when they were taken, and every decision you make in the app stay on your device. The developer receives nothing and has no way to see any of it.</p>
+<p>Bildklar works entirely on your device. There is no account, no server of its own and no advertising. Your photos, where and when they were taken, and every decision you make in the app stay on your device. The developer has no way to see any of it.</p>
+<p>Usage statistics are off until you agree. The app (from version 2.0.22) asks you once; you can change your answer at any time in Settings › Privacy choices. Only with your yes does the app send usage statistics to Google Analytics, as described under “Usage Statistics”. Versions before 2.0.22 contain no statistics at all.</p>
 
 <h2>Your Photos</h2>
 <p>Bildklar asks for access to your photo library, because that is what it organizes. You can give it access to all photos or only to the ones you choose (“Limited Access” on the iPhone, “Select photos” on Android 14 and newer), and change this at any time in your device's settings.</p>
@@ -39,7 +40,7 @@
 <ul>
 <li><strong>A scan cache</strong> with the information above (the image model's numbers too) and small preview images, so the app does not have to read your whole library again each time. It is rebuilt from your photos whenever needed and is not included in device backups.</li>
 <li><strong>Your decisions</strong>: renamed, merged, split and hidden trips, the best photos you picked, the photos you chose to keep, and the albums or folders you created. If your device's own backup (iCloud Backup or Google's backup) is on, this small file may be included in it. You can erase it in the app (Settings → Start over).</li>
-<li><strong>Display settings</strong> such as language and light or dark mode.</li>
+<li><strong>Settings</strong> such as language, light or dark mode, and your answer about usage statistics with its date.</li>
 </ul>
 
 <h2>Changes to Your Photo Library</h2>
@@ -54,28 +55,41 @@
 <h2>Purchases</h2>
 <p>For now everything in Bildklar is free and nothing is for sale. Later, unlocking some features may become a one-time purchase through the App Store or Google Play. The payment is handled entirely by Apple or Google; the app only asks the store whether the unlock has been bought and remembers the answer on your device. The developer receives no payment details. Google's Play Billing Library, which Android apps use for purchases, may send Google its own technical information about the purchase connection under Google's privacy policy.</p>
 
+<h2>Usage Statistics (Google Analytics)</h2>
+<p>Off by default. Only when you answer the app's question with “Allow”, or turn on usage statistics in Settings › Privacy choices, does the app use Google Analytics for Firebase, to see which parts of the app are used and to improve it. If you don't agree, every feature works the same.</p>
+<ul>
+<li><strong>What is sent:</strong> which screens of the app you open; a few events (that photos were deleted, that an album or folder was created, that smaller copies were made — each with the number of items, and for deleting the size, only as a range such as “2–10” or “1–5 GB”; a change of language or appearance); events Google Analytics records by itself, such as the first start and how long the app is used; a random analytics ID made for this installation of the app; the app version, the device model, the operating system and its language; and the approximate region, which Google derives from your IP address.</li>
+<li><strong>What is never sent:</strong> your photos or videos or previews of them, their dates, places or contents, the names of trips, albums or folders, search words, exact numbers or sizes, your name, or the advertising ID.</li>
+<li><strong>Recipient:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as a processor on my behalf. Google LLC in the USA may also process the data; Google is certified under the EU-U.S. Data Privacy Framework. The data is not used for advertising.</li>
+<li><strong>How long:</strong> user and event data is kept for 2 months and then deleted; only aggregated reports, which name no single user, remain.</li>
+<li><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR and § 25(1) TDDDG). You can withdraw it at any time in Settings › Privacy choices: the app stops sending at once and deletes its analytics ID on your device. This does not affect what was sent before.</li>
+</ul>
+
 <h2>Third-Party Services</h2>
-<p>The app contains no analytics, tracking, advertising or crash-reporting libraries, and no Firebase. Your device's operating system and the store you got the app from may collect standard installation, purchase and diagnostic information under their own privacy policies, which are outside this app's control:</p>
+<p>Apart from the usage statistics you can allow, the app contains no tracking, advertising or crash-reporting libraries. Your device's operating system and the store you got the app from may collect standard installation, purchase and diagnostic information under their own privacy policies, which are outside this app's control:</p>
 <ul><li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li></ul>
 
 <h2>Feedback and Links</h2>
-<p>“Send feedback” opens a new mail in your own mail app, with the app's version and your system's version (for example “Bildklar 1.0 · iOS 26.1”) filled in. Nothing is sent unless you send that mail yourself. “Privacy” and “Rate Bildklar” open your browser or the store; the app itself fetches nothing.</p>
+<p>“Send feedback” opens a new mail in your own mail app, with the app's version and your system's version (for example “Bildklar 1.0 · iOS 26.1”) filled in. No feedback is sent unless you send that mail yourself. “Privacy” and “Rate Bildklar” open your browser or the store.</p>
 
 <h2>Data Deletion</h2>
-<p>Uninstalling the app removes everything it stored. Your photos and the albums or folders you created stay in your library. There is nothing stored elsewhere to delete.</p>
+<p>Uninstalling the app removes everything it stored. Your photos and the albums or folders you created stay in your library. If you allowed usage statistics, Google deletes them after 2 months; turning them off deletes the analytics ID on your device, so what was sent before can no longer be connected to it. Nothing else is stored elsewhere.</p>
 
 <h2>Children's Privacy</h2>
-<p>The app is meant for adults. It does not collect information from anyone, including children, because it does not collect information at all.</p>
+<p>The app is meant for adults. It does not knowingly collect information from children.</p>
+
+<h2>Your Rights</h2>
+<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and to complain to a data protection supervisory authority, for example the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit).</p>
 
 <h2>Place Names</h2>
 <p>The list of places comes from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (Creative Commons Attribution 4.0).</p>
 
 <h2>Changes to This Privacy Policy</h2>
 <p>I may update this policy, for example if the app's data practices change. Any changes will be posted on this page.</p>
-<p>This policy is effective as of 2026-11-20.</p>
+<p>This policy is effective as of 2026-12-23.</p>
 
 <h2>Contact</h2>
-<p>If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
+<p>Responsible for this app: Ahmad Habboubah. If you have any questions about this policy or need help with the app, contact me at <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
 
 <footer>Bildklar AI: Photo Cleaner · Ahmad Habboubah</footer>
 </body>
