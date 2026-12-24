@@ -11,7 +11,7 @@
 <h1>Privacy policy</h1>
 <p>Last updated: 24 December 2026. App: KeeHaven, a KeePass password manager for iPhone and Android.</p>
 <h2>In short</h2>
-<p>Your database and your passwords are never sent. Usage statistics are off until you agree: the app asks once when you first open it and again after “Reset app”, and you can change your answer at any time under Settings → Privacy. Two optional features go online, see “Network”. There is no account, no crash reporting, no advertising and no tracking.</p>
+<p>Your database and your passwords are never sent. Usage statistics are off until you agree: the app asks once when you first open it and again after “Reset app”, and you can change your answer at any time under Settings → Privacy. The update check and two optional features go online, see “Network”. There is no account, no crash reporting, no advertising and no tracking.</p>
 <h2>Your database</h2>
 <p>The app opens, edits and creates KeePass (.kdbx) files. Your entries and your master password are decrypted only in memory while the database is unlocked and are dropped when it locks. The app never sends them anywhere. Only the encrypted .kdbx file is stored, with one exception: when you save or share an attachment or a key file yourself, the app writes that one file unencrypted to its own temporary folder for the share sheet, and deletes it when the sheet closes.</p>
 <h2>File access</h2>
@@ -23,12 +23,13 @@
 <h2>Camera and photos</h2>
 <p>When you add a two-factor code to an entry, you can scan its setup QR code with the camera, or pick a photo or screenshot that shows it. The app asks for camera or photo access only then. The picture is read on your device for the QR code and then discarded: no image is stored, and nothing is sent anywhere. Only the code's setup text is saved, inside your encrypted database.</p>
 <h2>Network</h2>
-<p>The app works fully offline. Unless you agree to usage statistics (see below), it goes online only for these two features, and only after you use them:</p>
+<p>The app works fully offline. Unless you agree to usage statistics (see below), it goes online only for the update check when it opens, and for the two features below once you use them:</p>
 <ul>
+<li><strong>Update check (from version 1.0.6):</strong> when you open the app, it checks whether a newer version is in the store. On iPhone it asks Apple's lookup service (itunes.apple.com), sending only the app's ID and your phone's region, nothing about you or your databases. On Android, Google's Play Store app does the checking; the app itself sends nothing for it.</li>
 <li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, or type a website into an entry that has no icon of its own, the app downloads that icon from the entry's website, or from the server that website names for its icon. Like any website you visit, that server sees your IP address. No referrer is sent. Up to version 1.0.3, a cookie set by the website can stay in the app's storage until you remove the app; later versions delete it right away, and nothing else about the entry leaves your device.</li>
 <li><strong>Breach check:</strong> "Check a password" and "Check for data breaches" send only the first 5 characters of a SHA-1 hash of the password to Have I Been Pwned (api.pwnedpasswords.com). The password itself and the rest of the hash never leave your device, and the check happens on your device.</li>
 </ul>
-<p>As with any web request, the website and Have I Been Pwned see your IP address.</p>
+<p>As with any web request, the website, Have I Been Pwned and Apple see your IP address.</p>
 <p>Links, such as to this page, open in your browser only when you tap them.</p>
 <h2>Usage statistics (Google Analytics)</h2>
 <p>Off until you agree. Only if you answer the app's question with “Allow” or switch usage statistics on under Settings → Privacy does the app use Google Analytics for Firebase, to see which parts are used and to improve the app. Versions up to and including 1.0.4 contain no usage statistics.</p>
