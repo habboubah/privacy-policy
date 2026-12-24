@@ -18,10 +18,11 @@
 <div class="lang-switch"><a href="de/">Deutsch</a> · <a href="ar/" lang="ar">العربية</a> · <a href="support/">Support</a></div>
 
 <h1>Privacy Policy</h1>
-<p>Last updated: 22 December 2026</p>
+<p>Last updated: 24 December 2026</p>
 <h2>In short</h2>
-<p>Fahrtwerk has no user accounts, no analytics, no advertising and no tracking. Every shift, trip, tip, purchase, odometer reading and refuelling stop you enter is written to your device's own app storage and stays there. There is no server that receives it, and the developer has no technical means of reading, recovering or deleting it.</p>
-<p>The only thing the app itself asks the internet is whether a newer version is available when you open it. That check sends nothing about you or your entries; it is described under "Update check" below.</p>
+<p>Fahrtwerk has no user accounts, no advertising and no tracking. Every shift, trip, tip, purchase, odometer reading and refuelling stop you enter is written to your device's own app storage and stays there. There is no server that receives it, and the developer has no technical means of reading, recovering or deleting it.</p>
+<p>Usage statistics are off until you agree. The app asks once when you first open it and again after “Reset app”; you can change your answer at any time under Settings → Privacy. Only with your yes does it send usage statistics to Google Analytics, never anything you enter; see section 6.</p>
+<p>Without that yes, the only thing the app itself asks the internet is whether a newer version is available when you open it. That check sends nothing about you or your entries; it is described under "Update check" below.</p>
 <h2>1. Who is responsible</h2>
 <p>The controller for data processing within the meaning of Art. 4(7) GDPR is:</p>
 <p>Ahmad Habboubah<br>
@@ -34,14 +35,14 @@ E-mail: <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>
 <li>purchases made during a shift</li>
 <li>hours worked, hourly rate and shift times</li>
 <li>odometer readings and refuelling entries</li>
-<li>your settings: language, theme, accent colour, currency symbol, entry limits and defaults</li>
+<li>your settings: language, theme, accent colour, currency symbol, entry limits and defaults, and your choice about usage statistics</li>
 </ul>
 <p>This data is <strong>not transmitted anywhere</strong>. It is not sent to the developer, to a cloud service, or to any third party. It is not encrypted beyond the protection your device's own operating system applies to app storage. The app itself never moves it out of that storage; only your device's own backup may include it (see section 5).</p>
 <p>Because there is no copy anywhere else, the developer cannot restore your data if you lose your device, clear the app's storage or uninstall the app. Use the built-in backup export (Settings → Data) to keep a copy under your own control.</p>
 <h2>3. What the app does not do</h2>
 <ul>
 <li>No user account, registration or login</li>
-<li>No analytics, crash reporting, attribution or telemetry SDKs</li>
+<li>No usage statistics without your consent (section 6), and no crash reporting or attribution SDKs</li>
 <li>No advertising and no ad identifiers</li>
 <li>No cookies and no comparable tracking technologies</li>
 <li>No location access, no contacts, no camera, no microphone</li>
@@ -49,7 +50,7 @@ E-mail: <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>
 <li>No profiling and no automated decision-making within the meaning of Art. 22 GDPR</li>
 </ul>
 <h2>4. Permissions</h2>
-<p>On Android the app declares the <code>INTERNET</code> permission. This is a standard requirement of the framework the app is built on and is needed to load the app's own bundled files; it is not used to send your data anywhere.</p>
+<p>On Android the app declares the <code>INTERNET</code> permission. This is a standard requirement of the framework the app is built on and is needed to load the app's own bundled files, and for the usage statistics if you agree to them; it is never used to send your entries anywhere.</p>
 <p>When you export a backup or a CSV file, the app uses your device's file and sharing dialogs. What happens to the exported file afterwards — where you save it, who you send it to — is under your control and outside the scope of this policy.</p>
 <h2>5. App stores and device backups</h2>
 <p><strong>Update check.</strong> When you open the app, it checks whether a newer version is available, so you are always offered the latest one. On iPhone the app asks Apple's public App Store lookup service (itunes.apple.com) which version of Fahrtwerk is in the store; the request contains only the app's identifier and your device's region, uses no cookies and no cache, and Apple receives the technical connection data (such as your IP address) any internet request involves. On Android the app asks the Google Play Store app on your device (Google Play In-App Updates); the app itself makes no request. None of your entries and nothing that identifies you is sent. If there is a newer version, the app offers to open the store (iPhone) or to download and install it through Google Play (Android). The legal basis is Art. 6(1)(f) GDPR; the legitimate interest is keeping the app up to date and free of known faults.</p>
@@ -59,20 +60,27 @@ E-mail: <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>
 <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
 </ul>
 <p>If your device's own backup feature is switched on — Android auto-backup to your Google account, or iCloud backup — your locally stored app data may be included in that backup. This is governed entirely by your device and account settings and by the policy of the provider concerned. No such backup is ever sent to the developer.</p>
-<h2>6. Your rights</h2>
+<h2>6. Usage statistics (Google Analytics)</h2>
+<p>Off until you agree. Only if you answer the app's question with “Allow” or switch usage statistics on under Settings → Privacy does the app use Google Analytics for Firebase, to see which parts are used and to improve the app. Versions up to and including 1.9.12 contain no usage statistics.</p>
+<p><strong>What is sent:</strong> the sections of the app you open (such as “History” or “Settings”); a change of language or design; a random analytics ID created for this installation of the app; what Google Analytics records by itself: first start, start and length of use, app version, device model, operating system and its language; and the approximate region, which Google derives from your IP address. The app never asks for your phone's location.</p>
+<p><strong>What is never sent:</strong> anything you enter: shifts, trips, amounts, tips, times, distances, refuelling stops, purchases and notes, nor how many there are, and your phone's advertising ID.</p>
+<p><strong>Recipient:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as our processor. The data may also be processed by Google LLC in the USA; Google is certified under the EU-US Data Privacy Framework. The data is not used for advertising and not combined with other data. It is kept for 2 months and then deleted.</p>
+<p><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). It is voluntary; without it everything works just the same. You can withdraw it at any time by turning the switch off: the app then sends nothing more and deletes the analytics ID on your phone. The processing of what was sent before remains lawful.</p>
+<h2>7. Your rights</h2>
 <p>Under the GDPR you have the right to information (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object (Art. 21).</p>
-<p>In practice, these rights are exercised on your own device: the developer holds no data about you, so there is nothing here to disclose, correct or delete. You can view all of your data in the app, export it as a JSON or CSV file at any time, and erase it completely by clearing the app's storage or uninstalling the app.</p>
+<p>You can withdraw a consent at any time (Art. 7(3)).</p>
+<p>Your entries are only on your own device; the developer does not have them. The most the developer may have is the usage statistics, if you agreed to them. They contain neither your name nor your e-mail address, so they usually cannot be linked to you. You can view all of your entries in the app, export it as a JSON or CSV file at any time, and erase it completely by clearing the app's storage or uninstalling the app.</p>
 <p>You also have the right to lodge a complaint with a supervisory authority (Art. 77 GDPR). The authority responsible for the controller is:</p>
 <p>Der Hessische Beauftragte für Datenschutz und Informationsfreiheit<br>
 Postfach 3163<br>
 65021 Wiesbaden<br>
 Germany<br>
 <a href="https://datenschutz.hessen.de" target="_blank" rel="noopener">datenschutz.hessen.de</a></p>
-<h2>7. Children</h2>
-<p>Fahrtwerk is aimed at working delivery drivers. It collects no personal data from anyone, and therefore none from children either.</p>
-<h2>8. Changes to this policy</h2>
+<h2>8. Children</h2>
+<p>Fahrtwerk is aimed at working delivery drivers. It is not directed at children.</p>
+<h2>9. Changes to this policy</h2>
 <p>This policy will be updated when the app's data practices change — for example if a feature is added that requires a network connection. The current version always applies and is dated at the top of this page. Substantive changes will be pointed out in the release notes.</p>
-<h2>9. Contact</h2>
+<h2>10. Contact</h2>
 <p>For any question about this policy, write to <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>.</p>
 
 <footer>Fahrtwerk · Ahmad Habboubah</footer>

@@ -9,9 +9,9 @@
 <body>
 <p><a href="de/">Deutsch</a> · <a href="ar/" lang="ar">العربية</a> · <a href="terms/">Terms of use</a> · <a href="support/">Support</a></p>
 <h1>Privacy policy</h1>
-<p>Last updated: 23 December 2026. App: KeeHaven, a KeePass password manager for iPhone and Android.</p>
+<p>Last updated: 24 December 2026. App: KeeHaven, a KeePass password manager for iPhone and Android.</p>
 <h2>In short</h2>
-<p>The app collects no data. Your database and your passwords are never sent. Two optional features go online, see “Network”. There is no account, no analytics, no crash reporting, no advertising and no tracking.</p>
+<p>Your database and your passwords are never sent. Usage statistics are off until you agree: the app asks once when you first open it and again after “Reset app”, and you can change your answer at any time under Settings → Privacy. Two optional features go online, see “Network”. There is no account, no crash reporting, no advertising and no tracking.</p>
 <h2>Your database</h2>
 <p>The app opens, edits and creates KeePass (.kdbx) files. Your entries and your master password are decrypted only in memory while the database is unlocked and are dropped when it locks. The app never sends them anywhere. Only the encrypted .kdbx file is stored, with one exception: when you save or share an attachment or a key file yourself, the app writes that one file unencrypted to its own temporary folder for the share sheet, and deletes it when the sheet closes.</p>
 <h2>File access</h2>
@@ -23,17 +23,25 @@
 <h2>Camera and photos</h2>
 <p>When you add a two-factor code to an entry, you can scan its setup QR code with the camera, or pick a photo or screenshot that shows it. The app asks for camera or photo access only then. The picture is read on your device for the QR code and then discarded: no image is stored, and nothing is sent anywhere. Only the code's setup text is saved, inside your encrypted database.</p>
 <h2>Network</h2>
-<p>The app works fully offline and makes no network requests of its own: no update checks, no analytics. It goes online only for these two features, and only after you use them:</p>
+<p>The app works fully offline. Unless you agree to usage statistics (see below), it goes online only for these two features, and only after you use them:</p>
 <ul>
 <li><strong>Website icon:</strong> when you choose "Use the site's icon" for an entry, or type a website into an entry that has no icon of its own, the app downloads that icon from the entry's website, or from the server that website names for its icon. Like any website you visit, that server sees your IP address. No referrer is sent. Up to version 1.0.3, a cookie set by the website can stay in the app's storage until you remove the app; later versions delete it right away, and nothing else about the entry leaves your device.</li>
 <li><strong>Breach check:</strong> "Check a password" and "Check for data breaches" send only the first 5 characters of a SHA-1 hash of the password to Have I Been Pwned (api.pwnedpasswords.com). The password itself and the rest of the hash never leave your device, and the check happens on your device.</li>
 </ul>
 <p>As with any web request, the website and Have I Been Pwned see your IP address.</p>
 <p>Links, such as to this page, open in your browser only when you tap them.</p>
+<h2>Usage statistics (Google Analytics)</h2>
+<p>Off until you agree. Only if you answer the app's question with “Allow” or switch usage statistics on under Settings → Privacy does the app use Google Analytics for Firebase, to see which parts are used and to improve the app. Versions up to and including 1.0.4 contain no usage statistics.</p>
+<p><strong>What is sent:</strong> the sections of the app you open (such as “Password generator” or “Settings”); a change of language or design; a random analytics ID created for this installation of the app; what Google Analytics records by itself: first start, start and length of use, app version, device model, operating system and its language; and the approximate region, which Google derives from your IP address. The app never asks for your phone's location.</p>
+<p><strong>What is never sent:</strong> anything from your databases: entries, titles, websites, user names, passwords, codes and file names, nor how many there are; what you copy or fill in; and your phone's advertising ID.</p>
+<p><strong>Recipient:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as our processor. The data may also be processed by Google LLC in the USA; Google is certified under the EU-US Data Privacy Framework. The data is not used for advertising and not combined with other data. It is kept for 2 months and then deleted.</p>
+<p><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). It is voluntary; without it everything works just the same. You can withdraw it at any time by turning the switch off: the app then sends nothing more and deletes the analytics ID on your phone. The processing of what was sent before remains lawful.</p>
 <h2>Keeping and deleting</h2>
-<p>We hold nothing to delete. “Reset app” in the app puts all settings back and takes your files off the list of databases; databases saved inside the app stay on it. Removing the app also deletes the databases and backups kept inside the app. Your own .kdbx files and copies you saved elsewhere stay where you put them until you delete them there.</p>
+<p>Of what you keep in the app, we hold nothing. Usage statistics are deleted after 2 months. “Reset app” in the app puts all settings back, stops usage statistics, deletes the analytics ID on your phone and takes your files off the list of databases; databases saved inside the app stay on it. Removing the app also deletes the databases and backups kept inside the app. Your own .kdbx files and copies you saved elsewhere stay where you put them until you delete them there.</p>
+<h2>Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction of processing, data portability, and to complain to a data protection authority; you can withdraw a consent at any time. The most we may have is the usage statistics, if you agreed to them. They contain neither your name nor your email address, so we usually cannot link them to you.</p>
 <h2>Children</h2>
-<p>The app collects no data from anyone, including children.</p>
+<p>The app is not directed at children.</p>
 <h2>Contact</h2>
 <p>Ahmad Habboubah — <a href="support/">support page</a>, email <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>, or open an issue at <a href="https://github.com/habboubah/privacy-policy/issues">github.com/habboubah/privacy-policy</a>.</p>
 </body>

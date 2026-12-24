@@ -9,9 +9,9 @@
 <body>
 <p><a href="../">English</a> · <a href="../ar/" lang="ar">العربية</a> · <a href="terms/">Nutzungsbedingungen</a> · <a href="../support/de/">Support</a></p>
 <h1>Datenschutzerklärung</h1>
-<p>Stand: 23. Dezember 2026. App: KeeHaven, ein KeePass-Passwortmanager für iPhone und Android.</p>
+<p>Stand: 24. Dezember 2026. App: KeeHaven, ein KeePass-Passwortmanager für iPhone und Android.</p>
 <h2>Kurz gesagt</h2>
-<p>Die App erhebt keine Daten. Deine Datenbank und deine Passwörter werden nie gesendet. Zwei freiwillige Funktionen gehen online, siehe „Netzwerk“. Es gibt kein Konto, keine Analyse, keine Absturzberichte, keine Werbung und kein Tracking.</p>
+<p>Deine Datenbank und deine Passwörter werden nie gesendet. Nutzungsstatistik ist aus, bis du zustimmst: Die App fragt einmal beim ersten Öffnen und nach „App zurücksetzen“, und du kannst die Antwort jederzeit unter Einstellungen → Datenschutz ändern. Zwei freiwillige Funktionen gehen online, siehe „Netzwerk“. Es gibt kein Konto, keine Absturzberichte, keine Werbung und kein Tracking.</p>
 <h2>Deine Datenbank</h2>
 <p>Die App öffnet, bearbeitet und erstellt KeePass-Dateien (.kdbx). Deine Einträge und dein Master-Passwort werden nur im Arbeitsspeicher entschlüsselt, solange die Datenbank entsperrt ist, und beim Sperren verworfen. Die App sendet sie nirgendwohin. Gespeichert wird nur die verschlüsselte .kdbx-Datei, mit einer Ausnahme: Wenn du selbst einen Anhang oder eine Schlüsseldatei sicherst oder teilst, schreibt die App diese eine Datei unverschlüsselt in ihren eigenen temporären Ordner für das Teilen-Menü und löscht sie, sobald sich das Menü schließt.</p>
 <h2>Dateizugriff</h2>
@@ -23,17 +23,25 @@
 <h2>Kamera und Fotos</h2>
 <p>Wenn du einem Eintrag einen Zwei-Faktor-Code hinzufügst, kannst du dessen Einrichtungs-QR-Code mit der Kamera scannen oder ein Foto bzw. einen Screenshot auswählen, auf dem er zu sehen ist. Nur dann fragt die App nach Zugriff auf Kamera oder Fotos. Das Bild wird auf deinem Gerät nach dem QR-Code durchsucht und danach verworfen: Es wird kein Bild gespeichert und nichts verschickt. Gespeichert wird nur der Einrichtungstext des Codes, in deiner verschlüsselten Datenbank.</p>
 <h2>Netzwerk</h2>
-<p>Die App funktioniert vollständig offline und stellt von sich aus keine Netzwerkanfragen: keine Update-Prüfung, keine Analyse. Online geht sie nur für diese zwei Funktionen und erst, wenn du sie nutzt:</p>
+<p>Die App funktioniert vollständig offline. Ohne deine Zustimmung zur Nutzungsstatistik (siehe unten) geht sie online nur für diese zwei Funktionen und erst, wenn du sie nutzt:</p>
 <ul>
 <li><strong>Website-Symbol:</strong> Wählst du für einen Eintrag das Symbol der Website oder trägst du bei einem Eintrag ohne eigenes Symbol eine Website ein, lädt die App dieses Symbol von der Website des Eintrags oder von dem Server, den diese Website für ihr Symbol nennt. Wie bei jeder Website, die du besuchst, sieht dieser Server deine IP-Adresse. Es wird kein Referrer gesendet. Bis Version 1.0.3 kann ein Cookie, das die Website setzt, im Speicher der App bleiben, bis du die App entfernst; spätere Versionen löschen es sofort. Ansonsten verlässt nichts vom Eintrag dein Gerät.</li>
 <li><strong>Datenleck-Prüfung:</strong> „Passwort prüfen“ und die Prüfung im Eintrag senden nur die ersten 5 Zeichen eines SHA-1-Hashs des Passworts an Have I Been Pwned (api.pwnedpasswords.com). Das Passwort selbst und der Rest des Hashs verlassen dein Gerät nie; der Abgleich passiert auf dem Gerät.</li>
 </ul>
 <p>Wie bei jeder Anfrage im Web sehen die Website und Have I Been Pwned dabei deine IP-Adresse.</p>
 <p>Links, etwa zu dieser Seite, öffnen sich erst beim Antippen in deinem Browser.</p>
+<h2>Nutzungsstatistik (Google Analytics)</h2>
+<p>Aus, bis du zustimmst. Nur wenn du auf die Frage der App „Erlauben“ antwortest oder die Nutzungsstatistik unter Einstellungen → Datenschutz einschaltest, nutzt die App Google Analytics for Firebase, um zu sehen, welche Bereiche genutzt werden, und die App zu verbessern. Versionen bis einschließlich 1.0.4 enthalten keine Nutzungsstatistik.</p>
+<p><strong>Was gesendet wird:</strong> die geöffneten Bereiche der App (etwa „Passwortgenerator“ oder „Einstellungen“); Wechsel von Sprache oder Design; eine zufällige Analyse-ID, die für diese Installation der App erzeugt wird; Angaben, die Google Analytics selbst erfasst: erster Start, Beginn und Dauer der Nutzung, App-Version, Gerätemodell, Betriebssystem und dessen Sprache; und die ungefähre Region, die Google aus deiner IP-Adresse ableitet. Die App fragt nie nach dem Standort deines Telefons.</p>
+<p><strong>Was nie gesendet wird:</strong> alles aus deinen Datenbanken: Einträge, Titel, Websites, Benutzernamen, Passwörter, Codes und Dateinamen, auch nicht deren Anzahl; was du kopierst oder ausfüllen lässt; und die Werbe-ID deines Telefons.</p>
+<p><strong>Empfänger:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, als unser Auftragsverarbeiter. Die Daten können auch von der Google LLC in den USA verarbeitet werden; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Die Daten werden nicht für Werbung genutzt und nicht mit anderen Daten zusammengeführt. Sie werden 2 Monate aufbewahrt und dann gelöscht.</p>
+<p><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie ist freiwillig; ohne sie funktioniert alles genauso. Du kannst sie jederzeit widerrufen, indem du den Schalter ausschaltest: Dann sendet die App nichts mehr und löscht die Analyse-ID auf deinem Telefon. Was vorher gesendet wurde, bleibt rechtmäßig verarbeitet.</p>
 <h2>Aufbewahren und löschen</h2>
-<p>Wir haben nichts, was wir löschen müssten. „App zurücksetzen“ in der App setzt alle Einstellungen zurück und nimmt deine Dateien aus der Liste der Datenbanken; Datenbanken, die in der App gespeichert sind, bleiben darin. Entfernst du die App, werden auch die Datenbanken und Sicherungen gelöscht, die in der App liegen. Deine eigenen .kdbx-Dateien und Kopien, die du woanders gespeichert hast, bleiben dort, bis du sie dort löschst.</p>
+<p>Von dem, was du in der App aufbewahrst, haben wir nichts. Nutzungsstatistik wird nach 2 Monaten gelöscht. „App zurücksetzen“ in der App setzt alle Einstellungen zurück, beendet die Nutzungsstatistik, löscht die Analyse-ID auf deinem Telefon und nimmt deine Dateien aus der Liste der Datenbanken; Datenbanken, die in der App gespeichert sind, bleiben darin. Entfernst du die App, werden auch die Datenbanken und Sicherungen gelöscht, die in der App liegen. Deine eigenen .kdbx-Dateien und Kopien, die du woanders gespeichert hast, bleiben dort, bis du sie dort löschst.</p>
+<h2>Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Beschwerde bei einer Datenschutzaufsichtsbehörde; eine Einwilligung kannst du jederzeit widerrufen. Von uns liegt höchstens die Nutzungsstatistik vor, wenn du ihr zugestimmt hast. Sie enthält weder deinen Namen noch deine E-Mail-Adresse, deshalb können wir sie dir in der Regel nicht zuordnen.</p>
 <h2>Kinder</h2>
-<p>Die App erhebt von niemandem Daten, auch nicht von Kindern.</p>
+<p>Die App richtet sich nicht an Kinder.</p>
 <h2>Kontakt</h2>
 <p>Ahmad Habboubah — <a href="../support/de/">Support-Seite</a>, E-Mail <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>, oder Issue eröffnen unter <a href="https://github.com/habboubah/privacy-policy/issues">github.com/habboubah/privacy-policy</a>.</p>
 </body>
