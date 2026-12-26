@@ -49,3 +49,8 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
 - U-Kalender, U-Heft check-ups and vaccinations (German, English and Arabic on one page; German first)
   - Privacy: https://habboubah.github.io/privacy-policy/u-kalender/
   - Support: https://habboubah.github.io/privacy-policy/u-kalender/support/
+- Nofara: flights between Europe and Damascus (code name damascus-flights; English, German and Arabic on one page)
+  - https://habboubah.github.io/privacy-policy/nofara/
+- Tonnenabend: bin reminders (code name bin-reminder; German, English and Arabic on one page)
+  - https://habboubah.github.io/privacy-policy/tonnenabend/
+  - Made-up test calendar for App Review: https://habboubah.github.io/privacy-policy/tonnenabend/musterstadt-test.ics
