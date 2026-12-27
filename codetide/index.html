@@ -28,15 +28,16 @@
 
 <h3>What the app keeps on your phone</h3>
 <ul>
-<li>Your accounts: the service's name, the account name, the secret key and its settings (digits, period, algorithm).</li>
+<li>Your accounts: the service's name, the account name, the secret key and its settings (digits, period, algorithm), and the icon you gave it, if any.</li>
 <li>Your settings (language, look, app lock, your choice about usage statistics) and the date of the first install.</li>
 </ul>
 <p>The accounts are kept in one file in the app's private folder, encrypted with AES-256-GCM. Its key is only in the phone's secure storage (the iOS Keychain, the Android Keystore). Other apps can't read either. Beside it the app keeps the previous version of the file and a copy of any file it couldn't open, encrypted the same way, so an account is never lost by a failed save.</p>
 <p>On iPhone, the encrypted file and its key can move with the phone's own encrypted backup and with Apple's transfer to a new iPhone, depending on your settings. Apple's system does that under your Apple account, not the app; we never receive it. On Android, the accounts are left out of the system's backup and transfer: there, your own backup file (below) moves them.</p>
 
 <h3>What the app sends over the internet</h3>
-<p>Only two things: the question whether there is a newer version, and, if you allow them, usage statistics (next section). Every part of the app works in airplane mode, whatever you choose.</p>
+<p>Only three things: the question whether there is a newer version, a request to a website when you download its icon for an account, and, if you allow them, usage statistics (next section). Everything else in the app works in airplane mode, whatever you choose.</p>
 <p>The update check runs when you open the app. On iPhone the app asks Apple's store service (itunes.apple.com) for the current version of Codetide and sends only the app's ID and your phone's region; as with every connection, Apple sees your IP address. On Android the Google Play Store app on your phone does the check. The legal basis is our legitimate interest in offering you current, secure versions (Art. 6(1)(f) GDPR). We receive nothing from it.</p>
+<p>A website's icon is downloaded only when you edit an account, check the website's address and tap Download icon; never by itself. The app then asks that website directly (and, where the website keeps its icon at another address, that one), not an icon service. As with every visit, the website sees your IP address and that its icon was asked for; it receives nothing about your account, your codes or the app. The icon is then kept with the account on your phone and not asked for again. The legal basis is that you asked for it (Art. 6(1)(b) GDPR). We receive nothing from it.</p>
 
 <h3>Usage statistics (Google Analytics)</h3>
 <p>Off by default. Only when you answer the app's question with Allow, or turn on Usage statistics in Settings › Privacy choices, does the app use Google Analytics for Firebase, to see which parts of the app are used and to improve it.</p>
@@ -53,7 +54,7 @@
 <h3>Camera, photos and the clipboard</h3>
 <ul>
 <li>Camera: only when you tap Scan, to read a QR code. The QR code is read on the phone; no picture is kept or sent.</li>
-<li>Photos: when you pick a photo of a QR code, the app gets only that one photo, reads the code on the phone and keeps no copy.</li>
+<li>Photos: when you pick a photo of a QR code, the app gets only that one photo, reads the code on the phone and keeps no copy. When you pick a picture as an account's icon, it keeps only a small version of it, encrypted with the account, without the photo's place or date.</li>
 <li>Clipboard: a code you copy is marked as sensitive and stays on this phone (it is not shared with your other devices). The app clears it after 60 seconds if it is still there.</li>
 </ul>
 <p>You can refuse the camera; adding an account from a photo or by typing its key still works.</p>
@@ -62,11 +63,11 @@
 <p>Face ID, Touch ID or the fingerprint are checked by the phone itself; the app only learns whether it worked. A passcode is kept only as a salted hash in the phone's secure storage. The app's content is hidden in the app switcher; on Android, screenshots of the app are blocked.</p>
 
 <h3>Purchases, ads, tracking</h3>
-<p>This version has no purchases, and the app never shows ads. It contains no crash-reporting, advertising or AI service, uses no advertising ID and does not track you across other apps or websites. Apart from the update check and the usage statistics you can allow, no third party receives data from the app.</p>
+<p>This version has no purchases, and the app never shows ads. It contains no crash-reporting, advertising or AI service, uses no advertising ID and does not track you across other apps or websites. Apart from the update check, a website whose icon you download and the usage statistics you can allow, no third party receives data from the app.</p>
 
 <h3>Deleting your data</h3>
 <ul>
-<li>One account: delete it in the app. This doesn't turn off two-step sign-in at the website; do that there first, or you may be locked out. Right after deleting, Undo brings it back for a few seconds. After that the app no longer shows the account, but it stays in the app's encrypted file, and in the copies above, until the app is removed.</li>
+<li>One account: delete it in the app. This doesn't turn off two-step sign-in at the website; do that there first, or you may be locked out. The account moves to the Bin and stays there, in the app's encrypted file, until you restore it, delete it for good or empty the Bin. After that it can only remain in the copies above until the app is removed.</li>
 <li>Everything: remove the app from the phone; its files go with it, the deleted accounts and the copies too. On iPhone the key can stay in the Keychain after that, but without the file it opens nothing. Backup files you made stay where you saved them; delete them there. On iPhone, a copy can also remain in the phone's own backup until that backup is replaced.</li>
 <li>Usage statistics: deleted after 2 months. Turning them off in Settings › Privacy choices deletes the analytics ID on your phone, so nothing sent before can be connected to your phone any more.</li>
 </ul>
@@ -91,15 +92,16 @@
 
 <h3>Was die App auf deinem Telefon speichert</h3>
 <ul>
-<li>Deine Konten: den Namen des Dienstes, den Kontonamen, den geheimen Schlüssel und seine Einstellungen (Stellen, Zeitraum, Verfahren).</li>
+<li>Deine Konten: den Namen des Dienstes, den Kontonamen, den geheimen Schlüssel und seine Einstellungen (Stellen, Zeitraum, Verfahren), dazu gegebenenfalls das Symbol, das du ihm gegeben hast.</li>
 <li>Deine Einstellungen (Sprache, Darstellung, App-Sperre, deine Wahl zur Nutzungsstatistik) und das Datum der ersten Installation.</li>
 </ul>
 <p>Die Konten liegen in einer Datei im privaten Ordner der App, verschlüsselt mit AES-256-GCM. Ihr Schlüssel liegt nur im sicheren Speicher des Telefons (Schlüsselbund auf dem iPhone, Keystore auf Android). Andere Apps können beides nicht lesen. Daneben behält die App die vorige Fassung der Datei und eine Kopie jeder Datei, die sie nicht öffnen konnte, genauso verschlüsselt, damit kein Konto durch ein fehlgeschlagenes Speichern verloren geht.</p>
 <p>Auf dem iPhone können die verschlüsselte Datei und ihr Schlüssel mit der verschlüsselten Sicherung des Telefons und mit Apples Übertragung auf ein neues iPhone umziehen, je nach deinen Einstellungen. Das macht Apples System unter deinem Apple-Konto, nicht die App; wir erhalten es nie. Auf Android bleiben die Konten aus der Sicherung und Übertragung des Systems heraus: Dort nimmt deine eigene Sicherungsdatei (unten) sie mit.</p>
 
 <h3>Was die App über das Internet sendet</h3>
-<p>Nur zweierlei: die Frage, ob es eine neuere Version gibt, und, wenn du sie erlaubst, die Nutzungsstatistik (nächster Abschnitt). Alles an der App funktioniert im Flugmodus, egal, wie du dich entscheidest.</p>
+<p>Nur dreierlei: die Frage, ob es eine neuere Version gibt, eine Anfrage an eine Website, wenn du ihr Symbol für ein Konto lädst, und, wenn du sie erlaubst, die Nutzungsstatistik (nächster Abschnitt). Alles andere an der App funktioniert im Flugmodus, egal, wie du dich entscheidest.</p>
 <p>Nach einer neueren Version fragt die App beim Öffnen. Auf dem iPhone fragt sie Apples Store-Dienst (itunes.apple.com) nach der aktuellen Version von Codetide und sendet dabei nur die Kennung der App und die Region deines Telefons; wie bei jeder Verbindung sieht Apple deine IP-Adresse. Auf Android prüft das die Google-Play-Store-App auf deinem Telefon. Rechtsgrundlage ist unser berechtigtes Interesse, dir aktuelle, sichere Versionen anzubieten (Art. 6 Abs. 1 lit. f DSGVO). Wir erhalten davon nichts.</p>
+<p>Das Symbol einer Website wird nur geladen, wenn du ein Konto bearbeitest, die Adresse der Website prüfst und auf „Symbol laden“ tippst; nie von selbst. Die App fragt dann diese Website direkt (und, wenn die Website ihr Symbol unter einer anderen Adresse ablegt, auch diese), keinen Symbol-Dienst. Wie bei jedem Besuch sieht die Website deine IP-Adresse und dass ihr Symbol abgerufen wurde; über dein Konto, deine Codes oder die App erfährt sie nichts. Das Symbol liegt danach beim Konto auf deinem Telefon und wird nicht erneut abgerufen. Rechtsgrundlage ist, dass du es angefordert hast (Art. 6 Abs. 1 lit. b DSGVO). Wir erhalten davon nichts.</p>
 
 <h3>Nutzungsstatistik (Google Analytics)</h3>
 <p>Standardmäßig aus. Nur wenn du die Frage der App mit Erlauben beantwortest oder unter Einstellungen › Datenschutz-Einstellungen die Nutzungsstatistik einschaltest, nutzt die App Google Analytics for Firebase, um zu sehen, welche Teile der App genutzt werden, und sie zu verbessern.</p>
@@ -116,7 +118,7 @@
 <h3>Kamera, Fotos und die Zwischenablage</h3>
 <ul>
 <li>Kamera: nur wenn du auf Scannen tippst, um einen QR-Code zu lesen. Der QR-Code wird auf dem Telefon gelesen; kein Bild wird behalten oder gesendet.</li>
-<li>Fotos: Wählst du ein Foto mit einem QR-Code, bekommt die App nur dieses eine Foto, liest den Code auf dem Telefon und behält keine Kopie.</li>
+<li>Fotos: Wählst du ein Foto mit einem QR-Code, bekommt die App nur dieses eine Foto, liest den Code auf dem Telefon und behält keine Kopie. Wählst du ein Bild als Symbol eines Kontos, behält sie nur eine kleine Fassung davon, verschlüsselt beim Konto, ohne Ort und Datum des Fotos.</li>
 <li>Zwischenablage: Ein kopierter Code wird als vertraulich markiert und bleibt auf diesem Telefon (er geht nicht an deine anderen Geräte). Die App löscht ihn nach 60 Sekunden, wenn er noch dort ist.</li>
 </ul>
 <p>Du kannst die Kamera ablehnen; ein Konto aus einem Foto oder durch Eintippen des Schlüssels hinzuzufügen, funktioniert trotzdem.</p>
@@ -125,11 +127,11 @@
 <p>Face ID, Touch ID oder den Fingerabdruck prüft das Telefon selbst; die App erfährt nur, ob es geklappt hat. Ein Code wird nur als gesalzener Hash im sicheren Speicher des Telefons abgelegt. In der App-Übersicht ist der Inhalt der App verdeckt; auf Android sind Bildschirmfotos der App gesperrt.</p>
 
 <h3>Käufe, Werbung, Tracking</h3>
-<p>Es gibt in dieser Version keine Käufe, und die App zeigt nie Werbung. Sie enthält keine Absturzberichts-, Werbe- oder KI-Dienste, nutzt keine Werbe-ID und verfolgt dich nicht über andere Apps oder Websites. Außer bei der Frage nach einer neueren Version und der Nutzungsstatistik, die du erlauben kannst, erhält kein Dritter Daten aus der App.</p>
+<p>Es gibt in dieser Version keine Käufe, und die App zeigt nie Werbung. Sie enthält keine Absturzberichts-, Werbe- oder KI-Dienste, nutzt keine Werbe-ID und verfolgt dich nicht über andere Apps oder Websites. Außer bei der Frage nach einer neueren Version, bei einer Website, deren Symbol du lädst, und der Nutzungsstatistik, die du erlauben kannst, erhält kein Dritter Daten aus der App.</p>
 
 <h3>Deine Daten löschen</h3>
 <ul>
-<li>Ein Konto: Lösche es in der App. Das schaltet die Zwei-Faktor-Anmeldung bei der Website nicht ab; tu das zuerst dort, sonst kannst du dich aussperren. Direkt nach dem Löschen holt Widerrufen es ein paar Sekunden lang zurück. Danach zeigt die App das Konto nicht mehr an, es bleibt aber in der verschlüsselten Datei der App und in den Kopien oben, bis die App entfernt wird.</li>
+<li>Ein Konto: Lösche es in der App. Das schaltet die Zwei-Faktor-Anmeldung bei der Website nicht ab; tu das zuerst dort, sonst kannst du dich aussperren. Das Konto kommt in den Papierkorb und bleibt dort, in der verschlüsselten Datei der App, bis du es wiederherstellst, endgültig löschst oder den Papierkorb leerst. Danach kann es nur noch in den Kopien oben bleiben, bis die App entfernt wird.</li>
 <li>Alles: Entferne die App vom Telefon; ihre Dateien gehen mit, die gelöschten Konten und die Kopien auch. Auf dem iPhone kann der Schlüssel danach im Schlüsselbund bleiben, ohne die Datei öffnet er aber nichts. Sicherungsdateien, die du angelegt hast, bleiben, wo du sie gespeichert hast; lösche sie dort. Auf dem iPhone kann eine Kopie auch in der Sicherung des Telefons bleiben, bis diese ersetzt wird.</li>
 <li>Nutzungsstatistik: wird nach 2 Monaten gelöscht. Schaltest du sie unter Einstellungen › Datenschutz-Einstellungen aus, wird die Analyse-ID auf deinem Telefon gelöscht, sodass nichts zuvor Gesendetes mehr mit deinem Telefon verbunden werden kann.</li>
 </ul>
@@ -154,15 +156,16 @@
 
 <h3>ما يحفظه التطبيق على هاتفك</h3>
 <ul>
-<li>حساباتك: اسم الخدمة واسم الحساب والمفتاح السري وإعداداته (عدد الأرقام والمدة والخوارزمية).</li>
+<li>حساباتك: اسم الخدمة واسم الحساب والمفتاح السري وإعداداته (عدد الأرقام والمدة والخوارزمية)، والأيقونة التي اخترتها له إن وُجدت.</li>
 <li>إعداداتك (اللغة والمظهر وقفل التطبيق واختيارك بشأن إحصاءات الاستخدام) وتاريخ أول تثبيت.</li>
 </ul>
 <p>تُحفظ الحسابات في ملف واحد داخل المجلد الخاص بالتطبيق، مشفّرة بـ AES-256-GCM. مفتاحه موجود فقط في التخزين الآمن للهاتف (سلسلة المفاتيح في iPhone وKeystore في Android). لا تستطيع التطبيقات الأخرى قراءة أيٍّ منهما. ويحتفظ التطبيق بجانبه بالإصدار السابق من الملف وبنسخة من أي ملف لم يستطع فتحه، مشفّرةً بالطريقة نفسها، كي لا يضيع أي حساب بسبب حفظ فاشل.</p>
 <p>على iPhone قد ينتقل الملف المشفّر ومفتاحه مع النسخة الاحتياطية المشفّرة للهاتف ومع نقل Apple إلى iPhone جديد، بحسب إعداداتك. يقوم بذلك نظام Apple تحت حسابك في Apple، لا التطبيق؛ ولا نتلقّاه أبدًا. على Android تبقى الحسابات خارج النسخ الاحتياطي والنقل الخاصَّين بالنظام: هناك ينقلها ملف النسخة الاحتياطية الخاص بك (أدناه).</p>
 
 <h3>ما يرسله التطبيق عبر الإنترنت</h3>
-<p>أمران فقط: السؤال عن وجود إصدار أحدث، وإحصاءات الاستخدام إذا سمحت بها (القسم التالي). كل ما في التطبيق يعمل في وضع الطيران، مهما كان اختيارك.</p>
+<p>ثلاثة أمور فقط: السؤال عن وجود إصدار أحدث، وطلب إلى موقع عندما تُنزّل أيقونته لأحد الحسابات، وإحصاءات الاستخدام إذا سمحت بها (القسم التالي). وكل ما عدا ذلك في التطبيق يعمل في وضع الطيران، مهما كان اختيارك.</p>
 <p>يجري التحقق من التحديث عند فتح التطبيق. على iPhone يسأل التطبيق خدمة متجر Apple (itunes.apple.com) عن الإصدار الحالي من Codetide، ولا يرسل إلا معرّف التطبيق ومنطقة هاتفك؛ وكما في كل اتصال، ترى Apple عنوان IP الخاص بك. وعلى Android يتولى تطبيق متجر Google Play على هاتفك ذلك. الأساس القانوني هو مصلحتنا المشروعة في تقديم إصدارات حديثة وآمنة لك (المادة 6 (1) (و) من اللائحة العامة لحماية البيانات). ولا نتلقى من ذلك شيئًا.</p>
+<p>لا تُنزَّل أيقونة موقع إلا عندما تعدّل حسابًا وتتحقق من عنوان الموقع وتضغط على «تنزيل الأيقونة»؛ ولا يحدث ذلك تلقائيًا أبدًا. عندها يسأل التطبيق ذلك الموقع مباشرة (وكذلك العنوان الآخر الذي يحفظ فيه الموقع أيقونته، إن وُجد)، لا خدمة أيقونات. وكما في كل زيارة، يرى الموقع عنوان IP الخاص بك وأن أيقونته طُلبت؛ ولا يصله شيء عن حسابك أو رموزك أو التطبيق. ثم تُحفظ الأيقونة مع الحساب على هاتفك ولا تُطلب مرة أخرى. الأساس القانوني هو أنك طلبت ذلك (المادة 6 (1) (ب) من اللائحة العامة لحماية البيانات). ولا نتلقى من ذلك شيئًا.</p>
 
 <h3>إحصاءات الاستخدام (Google Analytics)</h3>
 <p>متوقفة افتراضيًا. فقط عندما تجيب عن سؤال التطبيق بالسماح أو تشغّل إحصاءات الاستخدام من الإعدادات › خيارات الخصوصية يستخدم التطبيق Google Analytics for Firebase لمعرفة أي أجزاء التطبيق تُستخدم ولتحسينه.</p>
@@ -179,7 +182,7 @@
 <h3>الكاميرا والصور والحافظة</h3>
 <ul>
 <li>الكاميرا: فقط عندما تضغط على المسح، لقراءة رمز QR. يُقرأ الرمز على الهاتف؛ ولا تُحفظ أي صورة ولا تُرسل.</li>
-<li>الصور: عندما تختار صورة فيها رمز QR، يحصل التطبيق على تلك الصورة وحدها، ويقرأ الرمز على الهاتف ولا يحتفظ بنسخة.</li>
+<li>الصور: عندما تختار صورة فيها رمز QR، يحصل التطبيق على تلك الصورة وحدها، ويقرأ الرمز على الهاتف ولا يحتفظ بنسخة. وعندما تختار صورة لتكون أيقونة حساب، لا يحتفظ إلا بنسخة صغيرة منها، مشفّرة مع الحساب، دون مكان الصورة أو تاريخها.</li>
 <li>الحافظة: الرمز الذي تنسخه يُعلَّم كحسّاس ويبقى على هذا الهاتف (لا يُشارَك مع أجهزتك الأخرى). يمسحه التطبيق بعد 60 ثانية إذا كان لا يزال هناك.</li>
 </ul>
 <p>يمكنك رفض الكاميرا؛ وتبقى إضافة حساب من صورة أو بكتابة مفتاحه ممكنة.</p>
@@ -188,11 +191,11 @@
 <p>يتحقّق الهاتف نفسه من Face ID أو Touch ID أو البصمة؛ ولا يعرف التطبيق إلا إن نجح ذلك. يُحفظ رمز القفل فقط كقيمة تجزئة مملّحة في التخزين الآمن للهاتف. يُخفى محتوى التطبيق في مبدّل التطبيقات؛ وعلى Android تُمنع لقطات الشاشة للتطبيق.</p>
 
 <h3>المشتريات والإعلانات والتتبّع</h3>
-<p>لا توجد مشتريات في هذا الإصدار، ولا يعرض التطبيق إعلانات أبدًا. لا يحتوي على خدمات تقارير أعطال أو إعلانات أو ذكاء اصطناعي، ولا يستخدم معرّف الإعلانات، ولا يتتبّعك عبر التطبيقات أو المواقع الأخرى. وباستثناء التحقق من التحديث وإحصاءات الاستخدام التي يمكنك السماح بها، لا يتلقى أي طرف ثالث بيانات من التطبيق.</p>
+<p>لا توجد مشتريات في هذا الإصدار، ولا يعرض التطبيق إعلانات أبدًا. لا يحتوي على خدمات تقارير أعطال أو إعلانات أو ذكاء اصطناعي، ولا يستخدم معرّف الإعلانات، ولا يتتبّعك عبر التطبيقات أو المواقع الأخرى. وباستثناء التحقق من التحديث والموقع الذي تُنزّل أيقونته وإحصاءات الاستخدام التي يمكنك السماح بها، لا يتلقى أي طرف ثالث بيانات من التطبيق.</p>
 
 <h3>حذف بياناتك</h3>
 <ul>
-<li>حساب واحد: احذفه في التطبيق. هذا لا يوقف التحقق بخطوتين في الموقع؛ أوقفه هناك أولًا، وإلا فقد تُمنع من الدخول. بعد الحذف مباشرةً يعيده زر تراجع لبضع ثوانٍ. بعد ذلك لا يعرض التطبيق الحساب، لكنه يبقى في ملف التطبيق المشفّر وفي النسخ المذكورة أعلاه إلى أن يُحذف التطبيق.</li>
+<li>حساب واحد: احذفه في التطبيق. هذا لا يوقف التحقق بخطوتين في الموقع؛ أوقفه هناك أولًا، وإلا فقد تُمنع من الدخول. ينتقل الحساب إلى سلة المحذوفات ويبقى فيها، في ملف التطبيق المشفّر، إلى أن تستعيده أو تحذفه نهائيًا أو تفرغ السلة. بعد ذلك قد يبقى فقط في النسخ المذكورة أعلاه إلى أن يُحذف التطبيق.</li>
 <li>كل شيء: احذف التطبيق من الهاتف؛ فتُحذف ملفاته معه، ومعها الحسابات المحذوفة والنسخ. على iPhone قد يبقى المفتاح في سلسلة المفاتيح بعد ذلك، لكنه لا يفتح شيئًا من دون الملف. تبقى ملفات النسخ الاحتياطية التي أنشأتها حيث حفظتها؛ احذفها هناك. على iPhone قد تبقى نسخة أيضًا في النسخة الاحتياطية للهاتف إلى أن تُستبدل.</li>
 <li>إحصاءات الاستخدام: تُحذف بعد شهرين. وبإيقافها من الإعدادات › خيارات الخصوصية يُحذف معرّف التحليلات على هاتفك، فلا يعود من الممكن ربط ما أُرسل من قبل بهاتفك.</li>
 </ul>
