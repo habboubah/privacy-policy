@@ -18,7 +18,7 @@
 <div class="lang-switch"><a href="de/">Deutsch</a> · <a href="ar/" lang="ar">العربية</a> · <a href="support/">Support</a></div>
 
 <h1>Privacy Policy</h1>
-<p>Last updated: 24 December 2026</p>
+<p>Last updated: 28 December 2026</p>
 <h2>In short</h2>
 <p>Fahrtwerk has no user accounts, no advertising and no tracking. Every shift, trip, tip, purchase, odometer reading and refuelling stop you enter is written to your device's own app storage and stays there. There is no server that receives it, and the developer has no technical means of reading, recovering or deleting it.</p>
 <p>Usage statistics are off until you agree. The app asks once when you first open it and again after “Reset app”; you can change your answer at any time under Settings → Privacy. Only with your yes does it send usage statistics to Google Analytics, never anything you enter; see section 6.</p>
@@ -50,7 +50,15 @@ E-mail: <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>
 <li>No profiling and no automated decision-making within the meaning of Art. 22 GDPR</li>
 </ul>
 <h2>4. Permissions</h2>
-<p>On Android the app declares the <code>INTERNET</code> permission. This is a standard requirement of the framework the app is built on and is needed to load the app's own bundled files, and for the usage statistics if you agree to them; it is never used to send your entries anywhere.</p>
+<p>On Android the app has these permissions:</p>
+<ul>
+<li><code>INTERNET</code>: a standard requirement of the framework the app is built on, needed to load the app's own bundled files, and for the usage statistics if you agree to them</li>
+<li><code>ACCESS_NETWORK_STATE</code>: lets Google Analytics see whether there is a network connection before it sends usage statistics</li>
+<li><code>WAKE_LOCK</code>: lets Google Analytics keep the phone awake briefly to finish its work</li>
+<li><code>VIBRATE</code>: for the short vibration as feedback when you use the app</li>
+<li><code>BIND_GET_INSTALL_REFERRER_SERVICE</code> (Google's install referrer): lets Google Analytics ask Google Play where the installation came from, for example from which link</li>
+</ul>
+<p>None of them is used to send your entries anywhere.</p>
 <p>When you export a backup or a CSV file, the app uses your device's file and sharing dialogs. What happens to the exported file afterwards — where you save it, who you send it to — is under your control and outside the scope of this policy.</p>
 <h2>5. App stores and device backups</h2>
 <p><strong>Update check.</strong> When you open the app, it checks whether a newer version is available, so you are always offered the latest one. On iPhone the app asks Apple's public App Store lookup service (itunes.apple.com) which version of Fahrtwerk is in the store; the request contains only the app's identifier and your device's region, uses no cookies and no cache, and Apple receives the technical connection data (such as your IP address) any internet request involves. On Android the app asks the Google Play Store app on your device (Google Play In-App Updates); the app itself makes no request. None of your entries and nothing that identifies you is sent. If there is a newer version, the app offers to open the store (iPhone) or to download and install it through Google Play (Android). The legal basis is Art. 6(1)(f) GDPR; the legitimate interest is keeping the app up to date and free of known faults.</p>

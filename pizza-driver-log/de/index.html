@@ -18,7 +18,7 @@
 <div class="lang-switch"><a href="../">English</a> · <a href="../ar/" lang="ar">العربية</a> · <a href="../support/#de">Support</a></div>
 
 <h1>Datenschutzerklärung</h1>
-<p>Stand: 24. Dezember 2026</p>
+<p>Stand: 28. Dezember 2026</p>
 <h2>Kurz gefasst</h2>
 <p>Fahrtwerk hat keine Benutzerkonten, keine Werbung und kein Tracking. Jede Schicht, Fahrt, jedes Trinkgeld, jeder Einkauf, Kilometerstand und Tankstopp, den du einträgst, wird in den App-Speicher deines Geräts geschrieben und bleibt dort. Es gibt keinen Server, der diese Daten empfängt, und der Entwickler hat keine technische Möglichkeit, sie zu lesen, wiederherzustellen oder zu löschen.</p>
 <p>Nutzungsstatistik ist aus, bis du zustimmst. Die App fragt einmal beim ersten Öffnen und nach „App zurücksetzen“; ändern kannst du die Antwort jederzeit unter Einstellungen → Datenschutz. Nur mit deinem Ja sendet sie Nutzungsstatistik an Google Analytics, nie etwas von deinen Einträgen; siehe Abschnitt 6.</p>
@@ -50,7 +50,15 @@ E-Mail: <a href="mailto:ahmad.habboubah@gmail.com">ahmad.habboubah@gmail.com</a>
 <li>Kein Profiling und keine automatisierte Entscheidungsfindung im Sinne des Art. 22 DSGVO</li>
 </ul>
 <h2>4. Berechtigungen</h2>
-<p>Unter Android deklariert die App die Berechtigung <code>INTERNET</code>. Das ist eine Standardanforderung des Frameworks, auf dem die App aufbaut, und wird zum Laden der mitgelieferten App-Dateien benötigt und für die Nutzungsstatistik, wenn du ihr zustimmst; deine Einträge werden damit nie irgendwohin gesendet.</p>
+<p>Unter Android hat die App diese Berechtigungen:</p>
+<ul>
+<li><code>INTERNET</code>: eine Standardanforderung des Frameworks, auf dem die App aufbaut, benötigt zum Laden der mitgelieferten App-Dateien und für die Nutzungsstatistik, wenn du ihr zustimmst</li>
+<li><code>ACCESS_NETWORK_STATE</code>: damit Google Analytics vor dem Senden der Nutzungsstatistik prüfen kann, ob eine Netzverbindung besteht</li>
+<li><code>WAKE_LOCK</code>: damit Google Analytics das Telefon kurz wach halten kann, um seine Arbeit abzuschließen</li>
+<li><code>VIBRATE</code>: für die kurze Vibration als Rückmeldung bei der Bedienung</li>
+<li><code>BIND_GET_INSTALL_REFERRER_SERVICE</code> (Install Referrer von Google): damit Google Analytics bei Google Play abfragen kann, woher die Installation kam, zum Beispiel über welchen Link</li>
+</ul>
+<p>Mit keiner davon werden deine Einträge irgendwohin gesendet.</p>
 <p>Beim Export eines Backups oder einer CSV-Datei nutzt die App die Datei- und Teilen-Dialoge deines Geräts. Was danach mit der exportierten Datei geschieht — wo du sie speicherst, an wen du sie sendest — liegt in deiner Hand und außerhalb dieser Erklärung.</p>
 <h2>5. App Stores und Geräte-Backups</h2>
 <p><strong>Update-Prüfung.</strong> Beim Öffnen prüft die App, ob eine neuere Version verfügbar ist, damit dir immer die aktuelle angeboten wird. Auf dem iPhone fragt die App Apples öffentlichen App-Store-Suchdienst (itunes.apple.com), welche Version von Fahrtwerk im Store ist; die Anfrage enthält nur die Kennung der App und die Region deines Geräts, nutzt keine Cookies und keinen Cache, und Apple erhält die technischen Verbindungsdaten (etwa deine IP-Adresse), die jede Internetanfrage mit sich bringt. Unter Android fragt die App die Google-Play-Store-App auf deinem Gerät (Google Play In-App Updates); die App selbst stellt keine Anfrage. Deine Einträge und nichts, was dich identifiziert, werden übertragen. Gibt es eine neuere Version, bietet die App an, den Store zu öffnen (iPhone) oder sie über Google Play herunterzuladen und zu installieren (Android). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt darin, die App aktuell und frei von bekannten Fehlern zu halten.</p>
