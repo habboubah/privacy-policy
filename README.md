@@ -2,6 +2,7 @@
 
 Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its own folder, with `/de/` for the German translation.
 
+- Terms of use and liability for all apps (German, English, Arabic): https://habboubah.github.io/privacy-policy/terms/
 - Fahrtwerk (code name pizza-driver-log)
   - English: https://habboubah.github.io/privacy-policy/pizza-driver-log/
   - Deutsch: https://habboubah.github.io/privacy-policy/pizza-driver-log/de/
