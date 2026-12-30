@@ -33,7 +33,7 @@ dd { margin: 0; }
     <h2>Kurz gesagt</h2>
     <p>Family on the Map zeigt einer Familie, wo ihre Mitglieder sind. Eltern sehen, wo ihre Kinder sind, und Kinder sehen immer, wer sie sieht.</p>
     <p>Dein Standort, dein Name, dein Bild, deine Orte und deine Nachrichten werden auf deinem Handy verschlossen. Den Schlüssel haben nur die Handys deiner Familie. Wir können nichts davon lesen, und auch sonst niemand, der es weiterleitet. Nur für den Namen einer Straße fragt das Handy bei Apple oder Google nach einem Punkt auf der Karte, ohne Namen.</p>
-    <p>Niemand muss eine E-Mail-Adresse, eine Telefonnummer oder ein Passwort angeben. Es gibt keine Werbung, und nichts wird verkauft.</p>
+    <p>Niemand muss eine E-Mail-Adresse, eine Telefonnummer oder ein Passwort angeben. Es gibt keine Werbung, und nichts wird verkauft. Nutzungsstatistik kommt nur vom Handy eines Elternteils, und nur, wenn dieser Ja gesagt hat; nie vom Handy eines Kindes.</p>
     <p>Du kannst das Teilen jederzeit beenden. Wenn du die Familie verlässt, wird sofort gelöscht, was unser Server über dein Handy hat.</p>
   </section>
   <section>
@@ -47,7 +47,7 @@ dd { margin: 0; }
       <dt>Standorte und Orte</dt><dd>Was deine Familie mit dir teilt, und die Orte, die die Familie angelegt hat, verschlüsselt. Orte, die ein Elternteil gelöscht hat, liegen verschlüsselt im Papierkorb dieses Handys, bis sie endgültig gelöscht werden oder das Handy die Familie verlässt. Teilt dein Handy seinen Standort und hat kein Netz, warten die Standorte bis zu 24 Stunden darauf.</dd>
       <dt>Nachrichten</dt><dd>Die der letzten 24 Stunden, verschlüsselt.</dd>
       <dt>Die Schlüssel</dt><dd>Im geschützten Speicher des iPhones (Schlüsselbund) oder von Android (Keystore).</dd>
-      <dt>Einstellungen</dt><dd>Sprache, Aussehen und App-Symbol, und an welchem Tag und in welcher Version du die App zuerst installiert hast. Das bleibt auf dem Handy.</dd>
+      <dt>Einstellungen</dt><dd>Sprache, Aussehen und App-Symbol, und an welchem Tag und in welcher Version du die App zuerst installiert hast. Bei Eltern auch, ob Nutzungsstatistik erlaubt ist. Das bleibt auf dem Handy.</dd>
       <dt>Backups des Handys</dt><dd>Ein Backup eines iPhones kann die verschlüsselte Familie und die Einstellungen enthalten, aber nicht die Schlüssel. Auf Android kommt nichts von der App in ein Backup.</dd>
     </dl>
   </section>
@@ -75,6 +75,7 @@ dd { margin: 0; }
       <dt>Deine Karten-App: Route</dt><dd>Wenn du auf „Route zu …“ tippst, öffnet die App Apple Karten (iPhone) oder Google Maps (Android, ohne Google Maps eine andere Karten-App) mit dem Punkt, zu dem du möchtest, ohne Namen. Was diese App damit macht, steht in ihrer eigenen Datenschutzerklärung.</dd>
       <dt>OpenFreeMap</dt><dd>Die Karte kommt von OpenFreeMap (Hyperknot Software Kft., Ungarn). OpenFreeMap sieht deine IP-Adresse und welchen Teil der Karte du ansiehst, und der liegt oft in der Nähe deiner Familie. Nach eigenen Angaben speichert OpenFreeMap beides nicht, außer wenn etwas schiefgeht: 7 Tage, nach einem Angriff bis zu 30 Tage.</dd>
       <dt>Apple und Google: Updates</dt><dd>Die App fragt beim Öffnen nach einer neueren Version. Auf dem iPhone schickt sie dafür die Kennung der App und die auf dem Handy eingestellte Region an Apple, nichts über dich oder deine Familie; auf Android erledigt das die App von Google Play.</dd>
+      <dt>Google: Nutzungsstatistik, nur wenn ein Elternteil sie erlaubt</dt><dd>Damit sehen wir, welche Seiten der App benutzt werden. Die App fragt einen Elternteil einmal; ohne Ja wird nichts gesendet, und das Handy eines Kindes wird nie gefragt und sendet nie welche. Nach einem Ja bekommt Google Analytics for Firebase (Google Ireland Limited, in unserem Auftrag): welche Seite der App geöffnet wird (etwa „Einstellungen“, nie von wem), wann die App geöffnet wird und wie lange, dass Sprache oder Aussehen geändert wurde und worauf, dass „Feedback senden“ oder „App bewerten“ angetippt wurde, eine zufällige Nummer dieser Installation, die Version der App, Modell, Systemversion und Sprache des Handys und eine grobe Region, die Google aus der Internetadresse ableitet. Nie einen Standort, einen Namen, ein Bild, einen Ort oder eine Nachricht, und keine Werbe-ID. Google löscht das nach 2 Monaten; nur Summen ohne diese Nummer bleiben. Für Werbung wird es nicht genutzt. Die Versionen der App bis 0.1.3 haben gar keine Nutzungsstatistik.</dd>
       <dt>Deine Mail-App</dt><dd>Wenn du uns Feedback schickst, bekommen wir deine E-Mail mit der Version der App und dem Modell deines Handys. Wir behalten sie nur so lange, wie wir sie für die Antwort brauchen.</dd>
     </dl>
     <p>Sonst geben wir nichts weiter. Cloudflare, Apple und Google sind Unternehmen aus den USA und können die Daten auch dort verarbeiten. Sie stützen sich dafür auf das EU-US Data Privacy Framework oder auf die Standardvertragsklauseln der Europäischen Kommission.</p>
@@ -98,7 +99,7 @@ dd { margin: 0; }
     <p>Family on the Map ist nur für Eltern und ihre Kinder. Ein Elternteil fügt das Handy des Kindes hinzu und bestätigt, dass er Mutter, Vater oder Vormund ist und einverstanden ist, für ein Kind unter 16 auch in dessen Namen. Das Datum dieser Einwilligung wird verschlüsselt beim Namen des Kindes aufbewahrt.</p>
     <p>Danach wird das Kind auf seinem eigenen Handy gefragt. Dort steht in einfachen Worten, was geteilt wird und wer es sieht. Bevor das Kind Ja sagt, wird kein Standort geteilt. Das Kind sieht jederzeit, wer es sieht, und kann das Teilen selbst beenden.</p>
     <p>Der Standort eines Elternteils wird von Anfang an geteilt, sobald dieser Elternteil es auf seinem eigenen Handy erlaubt hat; die App sagt das vorher. Nur er selbst kann es ausschalten oder wieder einschalten.</p>
-    <p>Grundlage ist die Datenschutz-Grundverordnung (DSGVO): für Standorte und alles, was die Familie teilt, deine Einwilligung (Artikel 6 Absatz 1 Buchstabe a, bei Kindern zusammen mit Artikel 8); für das Weiterleiten dessen, was du sendest, die Nutzung der App, die du möchtest (Artikel 6 Absatz 1 Buchstabe b); für das Zählen von Anfragen gegen Missbrauch unser Interesse an einem Server, der funktioniert (Artikel 6 Absatz 1 Buchstabe f). Du kannst deine Einwilligung jederzeit zurücknehmen, indem du das Teilen beendest oder die Familie verlässt. Was vorher geschehen ist, bleibt rechtmäßig.</p>
+    <p>Grundlage ist die Datenschutz-Grundverordnung (DSGVO): für Standorte und alles, was die Familie teilt, deine Einwilligung (Artikel 6 Absatz 1 Buchstabe a, bei Kindern zusammen mit Artikel 8); für das Weiterleiten dessen, was du sendest, die Nutzung der App, die du möchtest (Artikel 6 Absatz 1 Buchstabe b); für das Zählen von Anfragen gegen Missbrauch unser Interesse an einem Server, der funktioniert (Artikel 6 Absatz 1 Buchstabe f); für die Nutzungsstatistik die Einwilligung des Elternteils, dem das Handy gehört (Artikel 6 Absatz 1 Buchstabe a und § 25 Absatz 1 TDDDG). Du kannst deine Einwilligung jederzeit zurücknehmen, indem du das Teilen beendest oder die Familie verlässt, und für die Statistik unter Einstellungen → Datenschutz-Einstellungen. Was vorher geschehen ist, bleibt rechtmäßig.</p>
   </section>
   <section>
     <h2>Wie es geschützt ist</h2>
@@ -108,13 +109,14 @@ dd { margin: 0; }
   </section>
   <section>
     <h2>Was wir nicht tun</h2>
-    <p>Keine Werbung, kein Zählen, was du in der App tust, keine Profile, keine Absturzberichte an irgendwen. Niemand wird über andere Apps oder Websites hinweg verfolgt. Wir verkaufen keine Daten, und über dich wird nichts automatisch entschieden.</p>
+    <p>Keine Werbung, keine Profile, keine Absturzberichte an irgendwen. Was ein Kind in der App tut, wird nie gezählt, und was ein Elternteil tut, nur, wenn er es erlaubt. Niemand wird über andere Apps oder Websites hinweg verfolgt. Wir verkaufen keine Daten, und über dich wird nichts automatisch entschieden.</p>
     <p>Die App sieht deine Nachrichten, Anrufe, Fotos und andere Apps nicht.</p>
   </section>
   <section>
     <h2>So löschst du alles</h2>
     <dl>
       <dt>Das Teilen pausieren</dt><dd>In der App unter Einstellungen → Standort teilen: eine Stunde, bis morgen oder bis du selbst wieder teilst. Die Eltern sehen, dass das Handy eines Kindes pausiert; von der Pause eines Elternteils erfährt niemand. Ab dann verlässt der Standort das Handy nur noch, wenn ein Kind „Ich bin da“ oder „Hol mich ab“ sendet: Dann geht der Ort einmal mit. Der letzte ist nach höchstens 24 Stunden vom Server verschwunden.</dd>
+      <dt>Nutzungsstatistik ausschalten</dt><dd>Auf dem Handy eines Elternteils in der App unter Einstellungen → Datenschutz-Einstellungen. Ab dann wird nichts mehr gesendet, und die zufällige Nummer für die Statistik wird auf dem Handy gelöscht. Dasselbe geschieht, wenn du die Familie verlässt oder die App zurücksetzt.</dd>
       <dt>Die Familie verlassen</dt><dd>In der App unter Familie. Alles, was unser Server über dieses Handy hat, wird sofort gelöscht. Die Namen, Bilder und Orte, die ein Elternteil für die anderen angelegt hat, bleiben in der Familie. Ohne Netz erledigt die App das, sobald es wieder eins gibt.</dd>
       <dt>Die Familie löschen</dt><dd>Das kann ein Elternteil in der App, und es geschieht, wenn der letzte Elternteil geht; die App sagt das vorher. Alles über alle Handys der Familie wird sofort vom Server gelöscht.</dd>
       <dt>Die App zurücksetzen</dt><dd>In der App unter Einstellungen. Dieses Handy verlässt die Familie, und alles von ihm wird auf unserem Server und auf dem Handy gelöscht, auch die Einstellungen. Nur Tag und Version der ersten Installation bleiben auf dem Handy.</dd>
@@ -141,7 +143,7 @@ dd { margin: 0; }
     <h2>In short</h2>
     <p>Family on the Map shows a family where its members are. Parents see where their children are, and children always see who sees them.</p>
     <p>Your location, your name, your picture, your places and your messages are locked on your phone. Only your family’s phones have the key. We can’t read any of it, and neither can anyone else who passes it on. Only to find a street’s name does the phone ask Apple or Google about a point on the map, without a name.</p>
-    <p>Nobody has to give an e-mail address, a phone number or a password. There is no advertising, and nothing is sold.</p>
+    <p>Nobody has to give an e-mail address, a phone number or a password. There is no advertising, and nothing is sold. Usage statistics come only from a parent’s phone, and only after that parent’s yes; never from a child’s.</p>
     <p>You can stop sharing at any time. Once you leave the family, what our server has about your phone is deleted at once.</p>
   </section>
   <section>
@@ -155,7 +157,7 @@ dd { margin: 0; }
       <dt>Locations and places</dt><dd>What your family shares with you, and the places the family has set up, encrypted. Places a parent deleted lie encrypted in the Bin of that phone until they are deleted for good or the phone leaves the family. If your phone shares its location and has no network, the locations wait on it for up to 24 hours.</dd>
       <dt>Messages</dt><dd>Those of the last 24 hours, encrypted.</dd>
       <dt>The keys</dt><dd>In the protected storage of the iPhone (Keychain) or of Android (Keystore).</dd>
-      <dt>Settings</dt><dd>Language, look and app icon, and on which day you first installed the app and in which version. This stays on the phone.</dd>
+      <dt>Settings</dt><dd>Language, look and app icon, and on which day you first installed the app and in which version. For a parent also whether usage statistics are allowed. This stays on the phone.</dd>
       <dt>Backups of the phone</dt><dd>A backup of an iPhone can hold the encrypted family and the settings, but not the keys. On Android, nothing of the app gets into a backup.</dd>
     </dl>
   </section>
@@ -183,6 +185,7 @@ dd { margin: 0; }
       <dt>Your maps app: directions</dt><dd>If you tap “Directions to …”, the app opens Apple Maps (iPhone) or Google Maps (Android, or another maps app if there is no Google Maps) with the point you want to go to, without a name. What that app does with it is in its own privacy policy.</dd>
       <dt>OpenFreeMap</dt><dd>The map comes from OpenFreeMap (Hyperknot Software Kft., Hungary). It sees your IP address and which part of the map you are looking at, and that is often near your family. It says that it keeps neither of them, except when something goes wrong: 7 days, or up to 30 days after an attack.</dd>
       <dt>Apple and Google: updates</dt><dd>The app asks for a newer version when you open it. On the iPhone it sends the app’s identifier and the region set on your phone to Apple, nothing about you or your family; on Android the Google Play app does it.</dd>
+      <dt>Google: usage statistics, only if a parent allows them</dt><dd>With this we see which pages of the app are used. The app asks a parent once; without a yes nothing is sent, and a child’s phone is never asked and never sends any. After a yes, Google Analytics for Firebase (Google Ireland Limited, on our behalf) gets: which page of the app is opened (such as “Settings”, never whose), when the app is opened and for how long, that the language or the look was changed and to what, that “Send feedback” or “Rate the app” was tapped, a random number for this installation, the app’s version, the phone’s model, system version and language, and a rough region that Google works out from the internet address. Never a location, a name, a picture, a place or a message, and no advertising ID. Google deletes this after 2 months; only totals without that number stay. It is not used for advertising. The app’s versions up to 0.1.3 have no usage statistics at all.</dd>
       <dt>Your mail app</dt><dd>If you send us feedback, we get your e-mail with the app’s version and your phone’s model. We keep it only as long as we need it to answer.</dd>
     </dl>
     <p>We pass on nothing else. Cloudflare, Apple and Google are companies from the USA and may handle the data there. For this they rely on the EU–US Data Privacy Framework or on the European Commission’s standard contracts.</p>
@@ -206,7 +209,7 @@ dd { margin: 0; }
     <p>Family on the Map is only for parents and their children. A parent adds the child’s phone and confirms that they are the child’s parent or guardian and agree, also on behalf of a child under 16. The date of this consent is kept, encrypted, with the child’s name.</p>
     <p>Then the child is asked on their own phone. It says in simple words what is shared and who sees it. No location is shared before the child says yes. The child sees at any time who sees them, and can stop on their own.</p>
     <p>A parent’s location is shared from the start, as soon as that parent has allowed it on their own phone; the app says so before. Only they can switch it off or on again.</p>
-    <p>The law behind this is the General Data Protection Regulation (GDPR): for locations and everything the family shares, your consent (Article 6(1)(a), for children together with Article 8); for passing on what you send, the use of the app you asked for (Article 6(1)(b)); for counting requests against abuse, our interest in a server that works (Article 6(1)(f)). You can take back your consent at any time by stopping the sharing or leaving. What happened before stays lawful.</p>
+    <p>The law behind this is the General Data Protection Regulation (GDPR): for locations and everything the family shares, your consent (Article 6(1)(a), for children together with Article 8); for passing on what you send, the use of the app you asked for (Article 6(1)(b)); for counting requests against abuse, our interest in a server that works (Article 6(1)(f)); for usage statistics, the consent of the parent whose phone it is (Article 6(1)(a) and § 25(1) of the German TDDDG). You can take back your consent at any time by stopping the sharing or leaving, and for the statistics under Settings → Privacy choices. What happened before stays lawful.</p>
   </section>
   <section>
     <h2>How it is protected</h2>
@@ -216,13 +219,14 @@ dd { margin: 0; }
   </section>
   <section>
     <h2>What we don’t do</h2>
-    <p>No advertising, no counting of what you do in the app, no profiles, no crash reports to anyone. Nobody is followed across other apps or websites. We don’t sell data, and nothing is decided about you automatically.</p>
+    <p>No advertising, no profiles, no crash reports to anyone. What a child does in the app is never counted, and what a parent does only if that parent allows it. Nobody is followed across other apps or websites. We don’t sell data, and nothing is decided about you automatically.</p>
     <p>The app doesn’t see your messages, calls, photos or other apps.</p>
   </section>
   <section>
     <h2>How to delete everything</h2>
     <dl>
       <dt>Pause sharing</dt><dd>In the app under Settings → Share location: for an hour, until tomorrow or until you share again yourself. The parents see that a child’s phone is paused; nobody is told about a parent’s. From then on the location leaves the phone only when a child sends “I’m here” or “Pick me up”: then the place goes along, once. The last one is gone from the server after 24 hours at most.</dd>
+      <dt>Switch off usage statistics</dt><dd>On a parent’s phone in the app under Settings → Privacy choices. From then on nothing more is sent, and the random number for the statistics is deleted on the phone. Leaving the family or resetting the app does the same.</dd>
       <dt>Leave the family</dt><dd>In the app under Family. Everything our server has about this phone is deleted at once. The names, pictures and places that a parent set for the others stay with the family. Without network, the app does it as soon as there is one.</dd>
       <dt>Delete the family</dt><dd>A parent can do this in the app, and it happens when the last parent leaves; the app says so before. Everything about all phones of the family is deleted from the server at once.</dd>
       <dt>Reset the app</dt><dd>In the app under Settings. This phone leaves the family, and everything of it is deleted from our server and from the phone, the settings too. Only the day and the version of the first installation stay on the phone.</dd>
@@ -249,7 +253,7 @@ dd { margin: 0; }
     <h2>باختصار</h2>
     <p>يُظهر Family on the Map للعائلة أين أفرادها. يرى الوالدان أين أطفالهما، ويرى الأطفال دائمًا من يراهم.</p>
     <p>يُقفَل موقعك واسمك وصورتك وأماكنك ورسائلك على هاتفك، ولا يملك المفتاح إلا هواتف عائلتك. لا نستطيع نحن قراءة أي شيء منها، ولا يستطيع ذلك أحد ممن ينقلونها. فقط لمعرفة اسم شارع يسأل الهاتف Apple أو Google عن نقطة على الخريطة، من دون اسم.</p>
-    <p>لا يحتاج أحد إلى إعطاء بريد إلكتروني أو رقم هاتف أو كلمة مرور. لا إعلانات، ولا يُباع أي شيء.</p>
+    <p>لا يحتاج أحد إلى إعطاء بريد إلكتروني أو رقم هاتف أو كلمة مرور. لا إعلانات، ولا يُباع أي شيء. ولا تأتي إحصاءات الاستخدام إلا من هاتف أحد الوالدين وبعد موافقته، ولا تأتي أبدًا من هاتف طفل.</p>
     <p>يمكنك إيقاف المشاركة في أي وقت. وعندما تغادر العائلة يُحذف فورًا ما لدى خادمنا عن هاتفك.</p>
   </section>
   <section>
@@ -263,7 +267,7 @@ dd { margin: 0; }
       <dt>المواقع والأماكن</dt><dd>ما تشاركه عائلتك معك، والأماكن التي أضافتها العائلة، مشفّرة. والأماكن التي حذفها أحد الوالدين تبقى مشفّرة في سلة المحذوفات على هاتفه إلى أن تُحذف نهائيًا أو يغادر الهاتف العائلة. وإذا كان هاتفك يشارك موقعه ولا توجد شبكة، تنتظر المواقع عليه حتى 24 ساعة.</dd>
       <dt>الرسائل</dt><dd>رسائل آخر 24 ساعة، مشفّرة.</dd>
       <dt>المفاتيح</dt><dd>في المخزن المحمي في iPhone (سلسلة المفاتيح) أو في Android (Keystore).</dd>
-      <dt>الإعدادات</dt><dd>اللغة والمظهر وأيقونة التطبيق، ويوم تثبيت التطبيق أول مرة وإصداره حينها. يبقى هذا على الهاتف.</dd>
+      <dt>الإعدادات</dt><dd>اللغة والمظهر وأيقونة التطبيق، ويوم تثبيت التطبيق أول مرة وإصداره حينها. وللوالدين أيضًا هل إحصاءات الاستخدام مسموحة. يبقى هذا على الهاتف.</dd>
       <dt>النسخ الاحتياطية للهاتف</dt><dd>قد تحتوي النسخة الاحتياطية لجهاز iPhone على العائلة المشفّرة والإعدادات، لكن ليس على المفاتيح. وعلى Android لا يدخل أي شيء من التطبيق في نسخة احتياطية.</dd>
     </dl>
   </section>
@@ -291,6 +295,7 @@ dd { margin: 0; }
       <dt>تطبيق الخرائط لديك: الطريق</dt><dd>إذا ضغطت على «الطريق إلى …»، يفتح التطبيق خرائط Apple (على iPhone) أو خرائط Google (على Android، أو تطبيق خرائط آخر إن لم تكن موجودة) مع النقطة التي تريد الذهاب إليها، من دون اسم. وما يفعله ذلك التطبيق بها مذكور في سياسة الخصوصية الخاصة به.</dd>
       <dt>OpenFreeMap</dt><dd>تأتي الخريطة من OpenFreeMap (شركة Hyperknot Software Kft. في المجر). ترى عنوان IP وأي جزء من الخريطة تشاهده، وهو غالبًا قريب من عائلتك. وتقول إنها لا تحفظ أيًّا منهما إلا إذا حدث خطأ: 7 أيام، وحتى 30 يومًا بعد هجوم.</dd>
       <dt>Apple وGoogle: التحديثات</dt><dd>يسأل التطبيق عند فتحه عن إصدار أحدث. على iPhone يرسل لذلك إلى Apple معرّف التطبيق والمنطقة المحدّدة في هاتفك، ولا شيء عنك أو عن عائلتك، وعلى Android يقوم بذلك تطبيق Google Play.</dd>
+      <dt>Google: إحصاءات الاستخدام، فقط إذا سمح بها أحد الوالدين</dt><dd>نعرف بها أي صفحات التطبيق تُستخدم. يسأل التطبيق أحد الوالدين مرة واحدة، ومن دون موافقته لا يُرسل شيء، أما هاتف الطفل فلا يُسأل أبدًا ولا يرسل أي إحصاءات. بعد الموافقة تحصل خدمة Google Analytics for Firebase (شركة Google Ireland Limited بتكليف منا) على: الصفحة التي تُفتح في التطبيق (مثل «الإعدادات»، لا صفحة مَن)، ومتى يُفتح التطبيق وكم من الوقت، وأن اللغة أو المظهر تغيّر وإلى ماذا، وأنه ضُغط على «إرسال ملاحظات» أو «قيّم التطبيق»، ورقم عشوائي لهذا التثبيت، وإصدار التطبيق، وطراز الهاتف وإصدار نظامه ولغته، ومنطقة تقريبية تستنتجها Google من عنوان الإنترنت. ولا تحصل أبدًا على موقع أو اسم أو صورة أو مكان أو رسالة، ولا على معرّف إعلانات. تحذف Google ذلك بعد شهرين، ولا تبقى إلا مجاميع من دون هذا الرقم. ولا يُستخدم ذلك للإعلانات. أما إصدارات التطبيق حتى 0.1.3 فليس فيها أي إحصاءات استخدام.</dd>
       <dt>تطبيق البريد لديك</dt><dd>إذا أرسلت إلينا ملاحظات، يصلنا بريدك مع إصدار التطبيق وطراز هاتفك. نحتفظ به فقط ما دمنا نحتاج إليه للرد.</dd>
     </dl>
     <p>لا نعطي أحدًا أي شيء آخر. Cloudflare وApple وGoogle شركات من الولايات المتحدة، وقد تعالج البيانات هناك أيضًا. وتستند في ذلك إلى إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة أو إلى العقود النموذجية للمفوضية الأوروبية.</p>
@@ -314,7 +319,7 @@ dd { margin: 0; }
     <p>Family on the Map مخصّص فقط للآباء والأمهات وأطفالهم. يضيف أحد الوالدين هاتف الطفل ويؤكد أنه والده أو والدته أو الوصي عليه وأنه موافق، ونيابةً عن الطفل أيضًا إذا كان عمره أقل من 16 عامًا. ويُحفظ تاريخ هذه الموافقة مشفّرًا مع اسم الطفل.</p>
     <p>بعد ذلك يُسأل الطفل على هاتفه. تقول له كلمات بسيطة ما الذي يُشارك ومن يراه. لا يُشارك أي موقع قبل أن يوافق الطفل. ويرى الطفل في أي وقت من يراه، ويمكنه إيقاف المشاركة بنفسه.</p>
     <p>يُشارك موقع أحد الوالدين من البداية، حالما يسمح هو بذلك على هاتفه، ويقول التطبيق ذلك قبلها. ولا يستطيع إيقافه أو تشغيله من جديد إلا هو.</p>
-    <p>الأساس هو اللائحة العامة لحماية البيانات (GDPR): للمواقع وكل ما تشاركه العائلة، موافقتك (المادة 6 الفقرة 1 الحرف a، وللأطفال مع المادة 8)؛ ولنقل ما ترسله، استخدام التطبيق الذي طلبته (المادة 6 الفقرة 1 الحرف b)؛ ولعدّ الطلبات لمنع إساءة الاستخدام، مصلحتنا في خادم يعمل (المادة 6 الفقرة 1 الحرف f). يمكنك سحب موافقتك في أي وقت بإيقاف المشاركة أو مغادرة العائلة. وما حدث قبل ذلك يبقى قانونيًا.</p>
+    <p>الأساس هو اللائحة العامة لحماية البيانات (GDPR): للمواقع وكل ما تشاركه العائلة، موافقتك (المادة 6 الفقرة 1 الحرف a، وللأطفال مع المادة 8)؛ ولنقل ما ترسله، استخدام التطبيق الذي طلبته (المادة 6 الفقرة 1 الحرف b)؛ ولعدّ الطلبات لمنع إساءة الاستخدام، مصلحتنا في خادم يعمل (المادة 6 الفقرة 1 الحرف f)؛ ولإحصاءات الاستخدام، موافقة من يعود إليه الهاتف من الوالدين (المادة 6 الفقرة 1 الحرف a و§ 25 الفقرة 1 من القانون الألماني TDDDG). يمكنك سحب موافقتك في أي وقت بإيقاف المشاركة أو مغادرة العائلة، وللإحصاءات ضمن الإعدادات ← خيارات الخصوصية. وما حدث قبل ذلك يبقى قانونيًا.</p>
   </section>
   <section>
     <h2>كيف تتم حمايتها</h2>
@@ -324,13 +329,14 @@ dd { margin: 0; }
   </section>
   <section>
     <h2>ما لا نفعله</h2>
-    <p>لا إعلانات، ولا عدّ لما تفعله في التطبيق، ولا ملفات شخصية، ولا تقارير أعطال إلى أي جهة. ولا يُتابَع أحد عبر تطبيقات أو مواقع أخرى. لا نبيع البيانات، ولا يُتخذ أي قرار بشأنك تلقائيًا.</p>
+    <p>لا إعلانات، ولا ملفات شخصية، ولا تقارير أعطال إلى أي جهة. لا يُعَدّ أبدًا ما يفعله طفل في التطبيق، ولا ما يفعله أحد الوالدين إلا إذا سمح بذلك. ولا يُتابَع أحد عبر تطبيقات أو مواقع أخرى. لا نبيع البيانات، ولا يُتخذ أي قرار بشأنك تلقائيًا.</p>
     <p>لا يرى التطبيق رسائلك أو مكالماتك أو صورك أو تطبيقاتك الأخرى.</p>
   </section>
   <section>
     <h2>كيف تحذف كل شيء</h2>
     <dl>
       <dt>إيقاف المشاركة مؤقتًا</dt><dd>في التطبيق ضمن الإعدادات ← مشاركة الموقع: لساعة، أو حتى الغد، أو حتى تشارك من جديد بنفسك. يرى الوالدان أن مشاركة هاتف الطفل متوقفة مؤقتًا، ولا يعلم أحد بتوقف مشاركة أحد الوالدين. من تلك اللحظة لا يغادر الموقع الهاتف إلا عندما يرسل طفل «أنا هنا» أو «أريد من يصطحبني»: عندها يُرسل المكان معها مرة واحدة. ويختفي الموقع الأخير من الخادم بعد 24 ساعة على الأكثر.</dd>
+      <dt>إيقاف إحصاءات الاستخدام</dt><dd>على هاتف أحد الوالدين في التطبيق ضمن الإعدادات ← خيارات الخصوصية. من تلك اللحظة لا يُرسل شيء بعدها، ويُحذف من الهاتف الرقم العشوائي الخاص بالإحصاءات. ويحدث الأمر نفسه عند مغادرة العائلة أو إعادة ضبط التطبيق.</dd>
       <dt>مغادرة العائلة</dt><dd>في التطبيق ضمن العائلة. يُحذف فورًا كل ما لدى خادمنا عن هذا الهاتف. وتبقى في العائلة الأسماء والصور والأماكن التي أضافها أحد الوالدين للآخرين. ومن دون شبكة يفعل التطبيق ذلك حالما تعود.</dd>
       <dt>حذف العائلة</dt><dd>يستطيع أحد الوالدين ذلك في التطبيق، ويحدث أيضًا عندما يغادر آخر الوالدين، ويقول التطبيق ذلك قبلها. يُحذف فورًا من الخادم كل ما يخص جميع هواتف العائلة.</dd>
       <dt>إعادة ضبط التطبيق</dt><dd>في التطبيق ضمن الإعدادات. يغادر هذا الهاتف العائلة، ويُحذف كل ما يخصه من خادمنا ومن الهاتف، ومعه الإعدادات. ولا يبقى على الهاتف إلا يوم أول تثبيت وإصداره.</dd>
