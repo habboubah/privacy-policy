@@ -56,3 +56,5 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
 - Tonnenplan: bin reminders (code name bin-reminder; German, English and Arabic on one page)
   - https://habboubah.github.io/privacy-policy/tonnenplan/
   - Made-up test calendar for App Review: https://habboubah.github.io/privacy-policy/tonnenplan/musterstadt-test.ics
+- Nebenkosten Vermieter-App: service charge statements for landlords (code name landlord-statement; German, English and Arabic on one page)
+  - https://habboubah.github.io/privacy-policy/landlord/
