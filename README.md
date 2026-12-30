@@ -3,7 +3,7 @@
 Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its own folder, with `/de/` for the German translation.
 
 - Impressum for all apps, the website and the profiles: https://habboubah.github.io/privacy-policy/impressum/ (every page links it: run `node impressum.mjs` after copying a page here)
-- Terms of use and liability for all apps (German, English, Arabic): https://habboubah.github.io/privacy-policy/terms/
+- Terms of use and liability (German, English, Arabic): one page for each app at `<app>/terms/`, all written by `node terms.mjs` from one text; https://habboubah.github.io/privacy-policy/terms/ lists them
 - Fahrtwerk (code name pizza-driver-log)
   - English: https://habboubah.github.io/privacy-policy/pizza-driver-log/
   - Deutsch: https://habboubah.github.io/privacy-policy/pizza-driver-log/de/
@@ -37,7 +37,6 @@ Public privacy policies for my apps, hosted via GitHub Pages. Each app gets its 
   - Deutsch: https://habboubah.github.io/privacy-policy/password-app/de/
   - العربية: https://habboubah.github.io/privacy-policy/password-app/ar/
   - Terms: https://habboubah.github.io/privacy-policy/password-app/terms/
-  - Nutzungsbedingungen: https://habboubah.github.io/privacy-policy/password-app/de/terms/
   - Support: https://habboubah.github.io/privacy-policy/password-app/support/ (+ /de/, /ar/)
 - Briefwerk, German letters app (app in German, English and Arabic; German is the main page)
   - Deutsch: https://habboubah.github.io/privacy-policy/briefwerk/
