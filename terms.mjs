@@ -9,6 +9,7 @@ const DATE = '30.12.2026';
 const EMAIL = 'ahmad.habboubah@gmail.com';
 
 // folder, the app's name in German, English and Arabic (one string when it is the same), and its note in the three languages.
+// An app can add sections of its own after the note (OWN, by folder) and the date of its own text (OWN_DATE).
 const APPS = [
   ['landlord', 'Nebenkosten Vermieter-App', [
     'Die App ist eine Rechenhilfe für die Betriebskostenabrechnung. Sie prüft nicht, was dein Mietvertrag wirksam vereinbart, ob eine Kostenart in deinem Fall umlagefähig ist oder ob eine Frist gewahrt ist. Heiz- und Warmwasserkosten berechnet sie nicht. Du verschickst jede Abrechnung in eigener Verantwortung. Die Regeln der App haben wir aus Gesetzen und Urteilen zusammengetragen; eine Anwältin oder ein Anwalt hat die App nicht geprüft.',
@@ -81,12 +82,93 @@ const APPS = [
     'التطبيق للتسلية. «الأحكام» مزاح ولا تثبت شيئًا.']],
 ];
 
+// Family on the Map shares where children are: who may use it, what parents look after and what the app can't do.
+// Written on 31 Dec 2026 from the app as it is (0.1.5), statutes and the stores' rules; not checked by a lawyer.
+const OWN_DATE = { dabina: '01.01.2027' };
+const ul = (items) => `<ul>\n${items.map((x) => `<li>${x}</li>`).join('\n')}\n</ul>`;
+const OWN = {
+  dabina: {
+    de: [
+      ['Wer die App nutzen darf', ul([
+        'Eine Familie anlegen darfst du nur, wenn du mindestens 18 Jahre alt bist und Mutter, Vater oder Vormund jedes Kindes bist, das du hinzufügst. Hat noch jemand das Sorgerecht für das Kind, sorgst du dafür, dass diese Person einverstanden ist.',
+        'Die App ist nur für Eltern und ihre eigenen Kinder da. Nutz sie nie, um zu sehen, wo ein anderer Erwachsener ist, etwa eine Partnerin, ein Ex-Partner oder Beschäftigte, und nie ohne das Wissen der Person, deren Standort geteilt wird. Das kann strafbar sein.',
+        'Versteck die App nicht, und installier sie nur auf dem Handy deines eigenen Kindes.',
+        'Kinder nutzen die App nur, weil ein Elternteil sie hinzugefügt hat. Als Elternteil stimmst du diesen Bedingungen auch für dein Kind zu und erklärst ihm, was die App tut. Dein Kind wird auf seinem Handy selbst gefragt und kann das Teilen jederzeit pausieren oder die Familie verlassen. Das ist so gewollt.',
+        'Erfahren wir, dass eine Familie gegen diese Regeln verstößt, dürfen wir sie von unserem Server entfernen.',
+      ])],
+      ['Worauf du als Elternteil achtest', ul([
+        'Die Aufsicht über dein Kind bleibt bei dir. Die App nimmt sie dir nicht ab.',
+        'Bewahr den Wiederherstellungscode sicher auf, und sperr die Handys der Familie. Wer ein entsperrtes Handy der Familie oder den Code hat, sieht, was die Familie teilt. Wir können nichts davon lesen, keinen verlorenen Code ersetzen und niemanden für dich aussperren: Ein verlorenes Handy entfernst du selbst in der App aus der Familie.',
+        'Füg nur Handys hinzu, die du kennst, und vergleich dabei das Wort, das beide Handys zeigen.',
+        'Bevor du die App löschst, verlass die Familie in der App. Sonst bleiben die verschlüsselten Daten deines Handys auf unserem Server.',
+      ])],
+      ['Was die App nicht kann', ul([
+        'Ein Standort kann falsch, alt oder gar nicht da sein, und eine Nachricht kann spät, doppelt oder gar nicht ankommen. Das passiert zum Beispiel ohne Netz, bei leerem Akku, im Stromsparmodus, in Gebäuden, wenn die App ganz beendet oder das Handy aus ist oder wenn eine Erlaubnis fehlt. Darum zeigt jeder Standort sein Alter. Sieh darauf.',
+        'Straßennamen, die Karte und Routen kommen von Apple, Google und OpenStreetMap und können falsch sein.',
+        'Unser Server und die Dienste von Apple, Google und Cloudflare können ausfallen. Wir sagen nicht zu, dass die App jederzeit erreichbar ist.',
+        '„Hol mich ab“ und „Ich bin da“ sind Nachrichten an die Familie, kein Notruf. Die App ruft nie selbst jemanden an.',
+        'Entscheide nie allein nach der App, ob es deinem Kind gut geht. Ruf im Zweifel dein Kind an oder sieh nach, und wähl im Notfall 112 oder 110.',
+      ])],
+      ['Kostenlos, Testversionen und das Ende des Dienstes', '<p>Die App kostet nichts. Du hast keinen Anspruch darauf, dass es sie oder einzelne Funktionen weiter gibt. Stellen wir den Dienst ein, sagen wir das vorher in der App oder auf ihrer Seite im Store, wenn möglich 30 Tage vorher, und löschen danach, was auf unserem Server liegt. Testversionen, etwa über TestFlight oder einen Test bei Google Play, können mehr Fehler haben als die fertige App.</p>'],
+      ['Wenn du gegen diese Regeln verstößt', '<p>Nutzt du die App entgegen diesen Bedingungen oder dem Gesetz und verlangt deshalb jemand etwas von uns, stellst du uns von diesen Ansprüchen und den angemessenen Kosten der Verteidigung frei, soweit du den Verstoß zu vertreten hast.</p>'],
+    ],
+    en: [
+      ['Who may use the app', ul([
+        'You may create a family only if you are at least 18 years old and the parent or legal guardian of every child you add. If someone else has parental responsibility for the child as well, you make sure that they agree.',
+        'The app is only for parents and their own children. Never use it to see where another adult is, such as a partner, a former partner or an employee, and never without the knowledge of the person whose location is shared. That can be a criminal offence.',
+        'Don’t hide the app, and install it only on your own child’s phone.',
+        'Children use the app only because a parent added them. As a parent you accept these terms for your child as well, and you explain to your child what the app does. Your child is asked on their own phone and can pause sharing or leave the family at any time. That is intended.',
+        'If we learn that a family breaks these rules, we may remove it from our server.',
+      ])],
+      ['What you look after as a parent', ul([
+        'Supervising your child stays with you. The app doesn’t do it for you.',
+        'Keep the recovery code safe, and lock the family’s phones. Whoever has an unlocked phone of the family, or the code, sees what the family shares. We can’t read any of it, can’t replace a lost code and can’t lock anyone out for you: you remove a lost phone from the family yourself, in the app.',
+        'Add only phones you know, and compare the word that both phones show when you do.',
+        'Before you delete the app, leave the family in the app. Otherwise your phone’s encrypted data stays on our server.',
+      ])],
+      ['What the app can’t do', ul([
+        'A location can be wrong, old or missing, and a message can come late, twice or not at all. That happens, for example, without a connection, with an empty battery, in power saving mode, inside buildings, when the app was force-closed or the phone is off, or when a permission is missing. That is why every location shows its age. Look at it.',
+        'Street names, the map and directions come from Apple, Google and OpenStreetMap and can be wrong.',
+        'Our server and the services of Apple, Google and Cloudflare can fail. We don’t promise that the app can be reached at all times.',
+        '“Pick me up” and “I’m here” are messages to the family, not an emergency call. The app never calls anyone by itself.',
+        'Never decide by the app alone whether your child is all right. If in doubt, call your child or go and look, and in an emergency call 112 or 110, or the emergency number where you are.',
+      ])],
+      ['Free of charge, test versions and the end of the service', '<p>The app costs nothing. You have no claim that it, or any feature of it, goes on. If we end the service, we say so beforehand in the app or on its store page, 30 days before where possible, and then delete what is on our server. Test versions, for example through TestFlight or a test on Google Play, can have more faults than the finished app.</p>'],
+      ['If you break these rules', '<p>If you use the app against these terms or the law and someone makes a claim against us because of it, you free us from that claim and from the reasonable costs of defending against it, as far as you are responsible for the breach.</p>'],
+    ],
+    ar: [
+      ['من يحق له استخدام التطبيق', ul([
+        'لا يحق لك إنشاء عائلة إلا إذا كان عمرك 18 عامًا على الأقل وكنت والد كل طفل تضيفه أو والدته أو الوصي القانوني عليه. وإذا كان لشخص آخر حق الحضانة أو الولاية على الطفل أيضًا، فعليك أن تتأكد من موافقته.',
+        'التطبيق للوالدين وأطفالهما فقط. لا تستخدمه أبدًا لمعرفة مكان شخص بالغ آخر، مثل الزوج أو الزوجة أو شريك سابق أو موظف، ولا من دون علم الشخص الذي يُشارَك موقعه. قد يكون ذلك جريمة يعاقب عليها القانون.',
+        'لا تُخفِ التطبيق، ولا تثبّته إلا على هاتف طفلك أنت.',
+        'يستخدم الأطفال التطبيق فقط لأن أحد الوالدين أضافهم. وبصفتك أحد الوالدين فأنت توافق على هذه الشروط عن طفلك أيضًا، وتشرح له ما يفعله التطبيق. يُسأل طفلك على هاتفه هو، ويستطيع إيقاف المشاركة مؤقتًا أو مغادرة العائلة في أي وقت. وهذا مقصود.',
+        'إذا علمنا أن عائلة تخالف هذه القواعد، يحق لنا حذفها من خادمنا.',
+      ])],
+      ['ما عليك الانتباه له بصفتك أحد الوالدين', ul([
+        'رعاية طفلك والإشراف عليه يبقيان مسؤوليتك. التطبيق لا يقوم بذلك عنك.',
+        'احفظ رمز الاسترداد في مكان آمن، واقفل هواتف العائلة. من يملك هاتفًا مفتوحًا من هواتف العائلة أو الرمز يرى ما تشاركه العائلة. لا نستطيع نحن قراءة أي شيء منه، ولا تعويض رمز مفقود، ولا منع أحد نيابةً عنك: الهاتف المفقود تزيله أنت من العائلة في التطبيق.',
+        'أضف فقط الهواتف التي تعرفها، وقارن عند الإضافة الكلمة التي يعرضها الهاتفان.',
+        'قبل أن تحذف التطبيق، غادر العائلة من داخل التطبيق. وإلا تبقى بيانات هاتفك المشفّرة على خادمنا.',
+      ])],
+      ['ما لا يستطيعه التطبيق', ul([
+        'قد يكون الموقع خاطئًا أو قديمًا أو غير موجود، وقد تصل الرسالة متأخرة أو مرتين أو لا تصل أبدًا. يحدث ذلك مثلًا عند انقطاع الشبكة أو فراغ البطارية أو في وضع توفير الطاقة أو داخل المباني أو إذا أُغلق التطبيق نهائيًا أو كان الهاتف مطفأً أو كان أحد الأذونات ناقصًا. لذلك يظهر مع كل موقع وقته. انظر إليه.',
+        'أسماء الشوارع والخريطة والطرق تأتي من Apple وGoogle وOpenStreetMap وقد تكون خاطئة.',
+        'قد يتعطل خادمنا وخدمات Apple وGoogle وCloudflare. لا نَعِد بأن يكون التطبيق متاحًا في كل وقت.',
+        '«أريد من يصطحبني» و«أنا هنا» رسالتان إلى العائلة وليستا نداء طوارئ. التطبيق لا يتصل بأحد من تلقاء نفسه أبدًا.',
+        'لا تعتمد أبدًا على التطبيق وحده لتعرف هل طفلك بخير. عند الشك اتصل بطفلك أو اذهب لتتأكد، وفي الطوارئ اتصل بـ 112 أو 110 أو برقم الطوارئ في مكانك.',
+      ])],
+      ['مجاني، والإصدارات التجريبية، ونهاية الخدمة', '<p>التطبيق مجاني. ليس لك حق في أن يستمر التطبيق أو أي ميزة فيه. إذا أوقفنا الخدمة نعلن ذلك مسبقًا في التطبيق أو في صفحته في المتجر، قبل 30 يومًا إن أمكن، ثم نحذف ما على خادمنا. الإصدارات التجريبية، مثلًا عبر TestFlight أو اختبار على Google Play، قد تحتوي على أخطاء أكثر من التطبيق النهائي.</p>'],
+      ['إذا خالفت هذه القواعد', '<p>إذا استخدمت التطبيق بما يخالف هذه الشروط أو القانون وطالبنا أحد بشيء بسبب ذلك، فإنك تعفينا من هذه المطالبة ومن التكاليف المعقولة للدفاع ضدها، بقدر ما تكون مسؤولًا عن المخالفة.</p>'],
+    ],
+  },
+};
+
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const b = (name) => `<bdi>${esc(name)}</bdi>`;
 
 // The one text: per language the title, the lead and the sections [heading, html]. `note` stands for the app's own section.
 const TEXT = {
-  de: (name) => ({
+  de: (name, DATE) => ({
     title: `Nutzungsbedingungen für ${b(name)}`,
     lead: `Stand: ${DATE}. Diese Bedingungen gelten für die App ${b(name)}, die Ahmad Habboubah („wir“) in den App-Stores anbietet.`,
     sections: [
@@ -115,7 +197,7 @@ const TEXT = {
     note: `Hinweis zu ${b(name)}`,
     provider: ['Anbieter', `Ahmad Habboubah. Anschrift und Kontakt stehen im <a href="${SITE}impressum/">Impressum</a>.`],
   }),
-  en: (name) => ({
+  en: (name, DATE) => ({
     title: `Terms of use for ${b(name)}`,
     lead: `Last updated: ${DATE}. These terms apply to the app ${b(name)}, which Ahmad Habboubah (“we”) offers in the app stores.`,
     sections: [
@@ -144,7 +226,7 @@ const TEXT = {
     note: `Note on ${b(name)}`,
     provider: ['Provider', `Ahmad Habboubah. Address and contact are in the <a href="${SITE}impressum/">legal notice (Impressum)</a>.`],
   }),
-  ar: (name) => ({
+  ar: (name, DATE) => ({
     title: `شروط استخدام ${b(name)}`,
     lead: `آخر تحديث: ${DATE}. تسري هذه الشروط على تطبيق ${b(name)} الذي يقدّمه Ahmad Habboubah («نحن») في متاجر التطبيقات.`,
     sections: [
@@ -202,10 +284,10 @@ const nameIn = (name, i) => (Array.isArray(name) ? name[i] : name);
 
 function page(folder, name, notes) {
   const articles = LANGS.map((lang, i) => {
-    const t = TEXT[lang](nameIn(name, i));
+    const t = TEXT[lang](nameIn(name, i), OWN_DATE[folder] ?? DATE);
     let n = 0;
     const sections = t.sections
-      .map((s) => (s === 'note' ? notes && [t.note, `<p>${esc(notes[i])}</p>`] : s))
+      .flatMap((s) => (s === 'note' ? [notes && [t.note, `<p>${esc(notes[i])}</p>`], ...(OWN[folder]?.[lang] ?? [])] : [s]))
       .filter(Boolean)
       .map(([heading, html]) => `<h3>${++n}. ${heading}</h3>\n${html}`);
     return article(lang, `<h2>${t.title}</h2>\n<p>${t.lead}</p>\n\n${sections.join('\n\n')}\n\n<h3>${t.provider[0]}</h3>\n<p>${t.provider[1]}</p>\n<p><a href="mailto:${EMAIL}">${EMAIL}</a></p>`);
