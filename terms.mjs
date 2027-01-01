@@ -91,6 +91,7 @@ const OWN = {
     de: [
       ['Wer die App nutzen darf', ul([
         'Eine Familie anlegen darfst du nur, wenn du mindestens 18 Jahre alt bist und Mutter, Vater oder Vormund jedes Kindes bist, das du hinzufügst. Hat noch jemand das Sorgerecht für das Kind, sorgst du dafür, dass diese Person einverstanden ist.',
+        'Du nimmst diese Bedingungen an, wenn du eine Familie anlegst oder ihr als Elternteil beitrittst. Für ein Kind nehmen die Eltern sie an.',
         'Die App ist nur für Eltern und ihre eigenen Kinder da. Nutz sie nie, um zu sehen, wo ein anderer Erwachsener ist, etwa eine Partnerin, ein Ex-Partner oder Beschäftigte, und nie ohne das Wissen der Person, deren Standort geteilt wird. Das kann strafbar sein.',
         'Versteck die App nicht, und installier sie nur auf dem Handy deines eigenen Kindes.',
         'Kinder nutzen die App nur, weil ein Elternteil sie hinzugefügt hat. Als Elternteil stimmst du diesen Bedingungen auch für dein Kind zu und erklärst ihm, was die App tut. Dein Kind wird auf seinem Handy selbst gefragt und kann das Teilen jederzeit pausieren oder die Familie verlassen. Das ist so gewollt.',
@@ -109,12 +110,13 @@ const OWN = {
         '„Hol mich ab“ und „Ich bin da“ sind Nachrichten an die Familie, kein Notruf. Die App ruft nie selbst jemanden an.',
         'Entscheide nie allein nach der App, ob es deinem Kind gut geht. Ruf im Zweifel dein Kind an oder sieh nach, und wähl im Notfall 112 oder 110.',
       ])],
-      ['Kostenlos, Testversionen und das Ende des Dienstes', '<p>Die App kostet nichts. Du hast keinen Anspruch darauf, dass es sie oder einzelne Funktionen weiter gibt. Stellen wir den Dienst ein, sagen wir das vorher in der App oder auf ihrer Seite im Store, wenn möglich 30 Tage vorher, und löschen danach, was auf unserem Server liegt. Testversionen, etwa über TestFlight oder einen Test bei Google Play, können mehr Fehler haben als die fertige App.</p>'],
+      ['Kostenlos, Testversionen und das Ende des Dienstes', '<p>Die App kostet nichts. Du hast keinen Anspruch darauf, dass es sie oder einzelne Funktionen weiter gibt. Stellen wir den Dienst ein, sagen wir das vorher in der App oder auf ihrer Seite im Store, wenn möglich 30 Tage vorher, und löschen danach, was auf unserem Server liegt. Hat sich 12 Monate lang kein Handy einer Familie beim Server gemeldet, löschen wir die Familie mit allem, was dazugehört, vom Server. Testversionen, etwa über TestFlight oder einen Test bei Google Play, können mehr Fehler haben als die fertige App.</p>'],
       ['Wenn du gegen diese Regeln verstößt', '<p>Nutzt du die App entgegen diesen Bedingungen oder dem Gesetz und verlangt deshalb jemand etwas von uns, stellst du uns von diesen Ansprüchen und den angemessenen Kosten der Verteidigung frei, soweit du den Verstoß zu vertreten hast.</p>'],
     ],
     en: [
       ['Who may use the app', ul([
         'You may create a family only if you are at least 18 years old and the parent or legal guardian of every child you add. If someone else has parental responsibility for the child as well, you make sure that they agree.',
+        'You accept these terms when you create a family or join one as a parent. For a child, the parents accept them.',
         'The app is only for parents and their own children. Never use it to see where another adult is, such as a partner, a former partner or an employee, and never without the knowledge of the person whose location is shared. That can be a criminal offence.',
         'Don’t hide the app, and install it only on your own child’s phone.',
         'Children use the app only because a parent added them. As a parent you accept these terms for your child as well, and you explain to your child what the app does. Your child is asked on their own phone and can pause sharing or leave the family at any time. That is intended.',
@@ -133,12 +135,13 @@ const OWN = {
         '“Pick me up” and “I’m here” are messages to the family, not an emergency call. The app never calls anyone by itself.',
         'Never decide by the app alone whether your child is all right. If in doubt, call your child or go and look, and in an emergency call 112 or 110, or the emergency number where you are.',
       ])],
-      ['Free of charge, test versions and the end of the service', '<p>The app costs nothing. You have no claim that it, or any feature of it, goes on. If we end the service, we say so beforehand in the app or on its store page, 30 days before where possible, and then delete what is on our server. Test versions, for example through TestFlight or a test on Google Play, can have more faults than the finished app.</p>'],
+      ['Free of charge, test versions and the end of the service', '<p>The app costs nothing. You have no claim that it, or any feature of it, goes on. If we end the service, we say so beforehand in the app or on its store page, 30 days before where possible, and then delete what is on our server. If no phone of a family has contacted the server for 12 months, we delete the family and everything that belongs to it from the server. Test versions, for example through TestFlight or a test on Google Play, can have more faults than the finished app.</p>'],
       ['If you break these rules', '<p>If you use the app against these terms or the law and someone makes a claim against us because of it, you free us from that claim and from the reasonable costs of defending against it, as far as you are responsible for the breach.</p>'],
     ],
     ar: [
       ['من يحق له استخدام التطبيق', ul([
         'لا يحق لك إنشاء عائلة إلا إذا كان عمرك 18 عامًا على الأقل وكنت والد كل طفل تضيفه أو والدته أو الوصي القانوني عليه. وإذا كان لشخص آخر حق الحضانة أو الولاية على الطفل أيضًا، فعليك أن تتأكد من موافقته.',
+        'تقبل هذه الشروط عندما تنشئ عائلة أو تنضم إليها بصفتك أحد الوالدين. أما الطفل فيقبلها عنه والداه.',
         'التطبيق للوالدين وأطفالهما فقط. لا تستخدمه أبدًا لمعرفة مكان شخص بالغ آخر، مثل الزوج أو الزوجة أو شريك سابق أو موظف، ولا من دون علم الشخص الذي يُشارَك موقعه. قد يكون ذلك جريمة يعاقب عليها القانون.',
         'لا تُخفِ التطبيق، ولا تثبّته إلا على هاتف طفلك أنت.',
         'يستخدم الأطفال التطبيق فقط لأن أحد الوالدين أضافهم. وبصفتك أحد الوالدين فأنت توافق على هذه الشروط عن طفلك أيضًا، وتشرح له ما يفعله التطبيق. يُسأل طفلك على هاتفه هو، ويستطيع إيقاف المشاركة مؤقتًا أو مغادرة العائلة في أي وقت. وهذا مقصود.',
@@ -157,7 +160,7 @@ const OWN = {
         '«أريد من يصطحبني» و«أنا هنا» رسالتان إلى العائلة وليستا نداء طوارئ. التطبيق لا يتصل بأحد من تلقاء نفسه أبدًا.',
         'لا تعتمد أبدًا على التطبيق وحده لتعرف هل طفلك بخير. عند الشك اتصل بطفلك أو اذهب لتتأكد، وفي الطوارئ اتصل بـ 112 أو 110 أو برقم الطوارئ في مكانك.',
       ])],
-      ['مجاني، والإصدارات التجريبية، ونهاية الخدمة', '<p>التطبيق مجاني. ليس لك حق في أن يستمر التطبيق أو أي ميزة فيه. إذا أوقفنا الخدمة نعلن ذلك مسبقًا في التطبيق أو في صفحته في المتجر، قبل 30 يومًا إن أمكن، ثم نحذف ما على خادمنا. الإصدارات التجريبية، مثلًا عبر TestFlight أو اختبار على Google Play، قد تحتوي على أخطاء أكثر من التطبيق النهائي.</p>'],
+      ['مجاني، والإصدارات التجريبية، ونهاية الخدمة', '<p>التطبيق مجاني. ليس لك حق في أن يستمر التطبيق أو أي ميزة فيه. إذا أوقفنا الخدمة نعلن ذلك مسبقًا في التطبيق أو في صفحته في المتجر، قبل 30 يومًا إن أمكن، ثم نحذف ما على خادمنا. وإذا لم يتصل أي هاتف من هواتف العائلة بالخادم مدة 12 شهرًا، نحذف العائلة وكل ما يخصها من الخادم. الإصدارات التجريبية، مثلًا عبر TestFlight أو اختبار على Google Play، قد تحتوي على أخطاء أكثر من التطبيق النهائي.</p>'],
       ['إذا خالفت هذه القواعد', '<p>إذا استخدمت التطبيق بما يخالف هذه الشروط أو القانون وطالبنا أحد بشيء بسبب ذلك، فإنك تعفينا من هذه المطالبة ومن التكاليف المعقولة للدفاع ضدها، بقدر ما تكون مسؤولًا عن المخالفة.</p>'],
     ],
   },
